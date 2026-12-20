@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>RUDHO — Global Export Market Intelligence Atlas</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, nocache, notranslate, max-snippet:0">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex, max-snippet:0">
+<meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet, max-snippet:0">
+<meta name="GPTBot" content="noindex, nofollow">
+<meta name="ClaudeBot" content="noindex, nofollow">
+<meta name="CCBot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Private monochrome export intelligence atlas for RUDHO Sustainable Living (Salem, Tamil Nadu).">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/decision.css">
+  <link rel="stylesheet" href="/research.css">
+  <link rel="stylesheet" href="/workflow.css">
+</head>
+<body>
+  <canvas id="globeCanvas" aria-label="Interactive 3D Export Atlas"></canvas>
+  <div class="panel-backdrop" id="panelBackdrop" aria-hidden="true"></div>
+
+  <!-- Unified Single-Row Navigation Header -->
+  <header class="hud-top">
+    <a href="/atlas" class="brand-bar" id="brandHome" title="RUDHO Export Atlas (/atlas)">
+      <div class="brand-mark" aria-hidden="true">R</div>
+      <div class="brand-copy">
+        <div class="brand-title">RUDHO ATLAS</div>
+        <div class="brand-sub" id="routeReadout">/atlas</div>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary endpoints">
+      <button type="button" class="nav-btn" data-nav="overview" data-route="/overview">Overview</button>
+      <button type="button" class="nav-btn active" data-nav="atlas" data-route="/atlas">Atlas</button>
+      <button type="button" class="nav-btn" data-nav="heatmap" data-route="/heatmap">Heatmap</button>
+      <button type="button" class="nav-btn" data-nav="vendor_rates" data-route="/imports">Vendors</button>
+      <button type="button" class="nav-btn" data-nav="families" data-route="/products">Products</button>
+      <button type="button" class="nav-btn" data-nav="directory" data-route="/buyers">Buyers</button>
+      <button type="button" class="nav-btn" data-nav="platforms" data-route="/platforms">Platforms</button>
+      <button type="button" class="nav-btn" data-nav="calendar" data-route="/calendar">Calendar</button>
+      <button type="button" class="nav-btn" data-nav="sources" data-route="/sources">Sources</button>
+      <button type="button" class="nav-btn" data-nav="audit" data-route="/audit">Audit</button>
+      <button type="button" class="nav-btn" data-nav="decision" data-route="/decision">Decision</button>
+    </nav>
+
+    <div class="top-actions">
+      <button type="button" class="cmd-btn active" id="btnToggleFilters" title="Toggle Market Sidebar" aria-controls="filterPanel" aria-expanded="true">Markets</button>
+      <button type="button" class="cmd-btn" id="btnTools" title="Decision tools, watchlist, briefs, search">Tools</button>
+      <button type="button" class="cmd-btn active" id="btnSpin" title="Toggle Auto-Rotate (Space)">Spin</button>
+      <button type="button" class="cmd-btn active" id="btnArcs" title="Toggle Route Lines">Lines</button>
+      <button type="button" class="cmd-btn" id="btnReset" title="Reset View (R)">Reset</button>
+    </div>
+  </header>
+
+  <!-- Clean Left Market Sidebar -->
+  <aside class="filter-panel" id="filterPanel" aria-label="Market Selector &amp; Region Endpoints">
+    <div class="panel-head">
+      <div class="panel-head-title">
+        <span>Markets</span>
+        <span class="mono-count" id="filterCountPill">44</span>
+      </div>
+      <div class="panel-head-actions">
+        <button type="button" class="link-btn" id="clearAllFilters" hidden>Clear</button>
+        <button type="button" class="mini-x" id="closeFilters" aria-label="Collapse sidebar" title="Collapse">&times;</button>
+      </div>
+    </div>
+
+    <!-- Real Region Endpoint Bar -->
+    <div class="region-routes" id="regionRoutes" role="group" aria-label="Region endpoints">
+      <button type="button" class="reg-route active" data-route="/atlas" data-region="all" title="/atlas">All</button>
+      <button type="button" class="reg-route" data-route="/america" data-region="North America" title="/america">America</button>
+      <button type="button" class="reg-route" data-route="/anglosphere" data-region="Anglosphere" title="/anglosphere">UK/AU</button>
+      <button type="button" class="reg-route" data-route="/europe" data-region="EU Core & CH" title="/europe">Europe</button>
+      <button type="button" class="reg-route" data-route="/gulf" data-region="Gulf & Indian Ocean" title="/gulf">Gulf</button>
+      <button type="button" class="reg-route" data-route="/apac" data-region="APAC & Africa" title="/apac">APAC</button>
+      <button type="button" class="reg-route is-wide" data-route="/emerging" data-region="Emerging 14" title="/emerging">Emerging 14 &middot; /emerging</button>
+    </div>
+
+    <div class="focus-bar" id="focusBar" role="group" aria-label="Quick Focus">
+      <button type="button" class="focus-pill active" data-focus="all">All</button>
+      <button type="button" class="focus-pill" data-focus="active_fta">0% FTA</button>
+      <button type="button" class="focus-pill" data-focus="top_p0">P0 &ge;4</button>
+      <button type="button" class="focus-pill" data-focus="fast_transit">&le;7d Sea</button>
+    </div>
+
+    <div class="simple-search-box">
+      <div class="search-wrap">
+        <svg class="search-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="globalSearch" placeholder="Search country, product, buyer..." autocomplete="off">
+      </div>
+
+      <div class="adv-toggle-row">
+        <button type="button" class="adv-btn" id="btnAdvFilters" aria-expanded="false">
+          <span>Filters &amp; Line Mode</span>
+          <span class="adv-badge" id="activeFilterBadge" hidden>0</span>
+          <span id="advArrow">&#9662;</span>
+        </button>
+        <div class="zoom-row">
+          <button type="button" class="zoom-btn" id="zoomIn" title="Zoom In" aria-label="Zoom In">+</button>
+          <button type="button" class="zoom-btn" id="zoomOut" title="Zoom Out" aria-label="Zoom Out">&minus;</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collapsible Advanced Filters -->
+    <div class="filter-controls" id="advFilterDrawer" hidden>
+      <div class="field-row">
+        <span class="field-lbl">Lines</span>
+        <div class="seg-row seg-row-4" id="colorModeRow" role="group" aria-label="Trade line color mode">
+          <button type="button" class="seg active" data-mode="fta">FTA</button>
+          <button type="button" class="seg" data-mode="demand">Demand</button>
+          <button type="button" class="seg" data-mode="p0">P0</button>
+          <button type="button" class="seg" data-mode="total">Orgs</button>
+        </div>
+      </div>
+
+      <div class="field-grid-2">
+        <label class="field">
+          <span>Region</span>
+          <select id="fRegion">
+            <option value="all">All Regions</option>
+            <option value="North America">North America</option>
+            <option value="Anglosphere">Anglosphere</option>
+            <option value="Gulf & Indian Ocean">Gulf &amp; Indian Ocean</option>
+            <option value="EU Core & CH">EU Core &amp; CH</option>
+            <option value="APAC & Africa">APAC &amp; Africa</option>
+            <option value="Emerging 14">Emerging 14</option>
+            <option value="Origin Hub">Origin Hub</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Tariff / FTA</span>
+          <select id="fFta">
+            <option value="all">All Statuses</option>
+            <option value="fta">0% / Active FTA</option>
+            <option value="pending">Signed / Pending</option>
+            <option value="caution">MFN / Caution</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="field-grid-2">
+        <label class="field">
+          <span>Priority Tier</span>
+          <select id="fTier">
+            <option value="all">All Tiers</option>
+            <option value="P0">P0 &mdash; Tamil</option>
+            <option value="P1">P1 &mdash; South Indian</option>
+            <option value="P3">P3 &mdash; Indian</option>
+            <option value="none">Mainstream</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Org Type</span>
+          <select id="fOrgType">
+            <option value="all">All Types</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="toggle-pair" role="group" aria-label="Reachability">
+        <label class="toggle-chip"><input type="checkbox" id="fHasEmail"><span>Has Email</span></label>
+        <label class="toggle-chip"><input type="checkbox" id="fHasPhone"><span>Has Phone</span></label>
+      </div>
+
+      <label class="toggle-chip" style="justify-content:space-between">
+        <span>Show Country Labels on Globe</span>
+        <input type="checkbox" id="chkLabels" checked>
+      </label>
+
+      <div class="legend" id="legendBox"></div>
+    </div>
+
+    <div class="active-chips-bar" id="activeChips" hidden></div>
+
+    <div class="panel-foot">
+      <div id="filterStatus" class="status-line">43 markets + hub</div>
+    </div>
+
+    <div class="quick-list" id="quickList" role="list"></div>
+  </aside>
+
+  <!-- Right Country Inspector -->
+  <aside class="inspector" id="inspector" aria-hidden="true" aria-label="Country Dossier">
+    <div class="insp-head">
+      <div class="insp-head-main">
+        <div class="insp-meta-line" id="inspBadges"></div>
+        <h2 id="inspTitle">Select a market</h2>
+        <div class="insp-sub" id="inspSub">Click any pin or country on the globe</div>
+      </div>
+      <button type="button" class="mini-x" id="closeInspector" aria-label="Close inspector">&times;</button>
+    </div>
+
+    <div class="insp-tabs insp-tabs-4" role="tablist">
+      <button type="button" class="it-btn active" role="tab" data-itab="play" id="tabPlay">Playbook</button>
+      <button type="button" class="it-btn" role="tab" data-itab="imports" id="tabImports">Imports</button>
+      <button type="button" class="it-btn" role="tab" data-itab="contacts" id="tabContacts">Contacts</button>
+      <button type="button" class="it-btn" role="tab" data-itab="platforms" id="tabPlatforms">Platforms</button>
+    </div>
+
+    <div class="insp-body" id="inspBody"></div>
+  </aside>
+
+  <!-- Hover Tooltip -->
+  <div class="tooltip" id="tooltip" role="tooltip"></div>
+
+  <!-- Quiet Bottom Control & Telemetry Hint -->
+  <div class="bottom-hint" id="telemetryHud">LAT 16.0&deg; N &middot; LON 62.0&deg; E &middot; 1.00&times; &middot; Drag &middot; Scroll &middot; Space = spin</div>
+
+  <!-- Full Data Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="modalTitle">Data Explorer</h2>
+          <div class="modal-sub" id="modalSub"></div>
+        </div>
+        <button type="button" class="mini-x" id="closeModal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Vendored Lightweight Earth Libraries (Root-Absolute for /endpoint SPA routes) -->
+  <script src="/vendor/d3-array.min.js"></script>
+  <script src="/vendor/d3-geo.min.js"></script>
+  <script src="/vendor/topojson-client.min.js"></script>
+  <script src="/decision.js"></script>
+  <script src="/research.js"></script>
+  <script src="/workflow.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

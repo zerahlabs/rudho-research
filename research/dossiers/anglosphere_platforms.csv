@@ -1,0 +1,49 @@
+country,category,name,url,what_it_is,notes,source_url,grade
+United Kingdom,B2C_marketplace,Amazon UK,https://www.amazon.co.uk,Largest UK B2C and Amazon Business B2B marketplace,"Deemed supplier for VAT (20%) on consignments <= £135; FBA available",https://www.amazon.co.uk,A
+United Kingdom,B2C_marketplace,eBay UK,https://www.ebay.co.uk,Major UK B2C marketplace for eco home and personal care,"Deemed supplier for <= £135 VAT collection",https://www.ebay.co.uk,A
+United Kingdom,B2C_marketplace,Etsy UK,https://www.etsy.com/uk,Artisanal and handmade/eco goods marketplace,"Strong fit for neem wood combs, coconut bowls, seed paper",https://www.etsy.com/uk,A
+United Kingdom,B2B_marketplace,Faire UK,https://www.faire.com/uk,Online wholesale marketplace connecting brands to independent UK retailers,"Net 60 terms for buyers, GBP pricing, MOQ flexibility",https://www.faire.com/uk,A
+United Kingdom,directory,Europages UK,https://www.europages.co.uk,European B2B supplier and importer directory,"Lists UK wholesalers including TRS and ethnic distributors",https://www.europages.co.uk,B
+United Kingdom,directory,Kompass UK,https://gb.kompass.com,Global B2B company directory,"Use to prospect UK homewares and personal care importers",https://gb.kompass.com,B
+United Kingdom,ethnic_grocery_online,Fudco,https://www.fudcoshop.com,"UK Indian grocery importer, wholesaler, and online store","Based in Wembley, London; supplies ethnic stores nationwide",https://www.fudcoshop.com,A
+United Kingdom,ethnic_grocery_online,Red Rickshaw,https://www.redrickshaw.com,UK online Indian & South Asian grocery marketplace,"Operated by Zingox Traders UK Ltd, Harrow",https://www.redrickshaw.com,A
+United Kingdom,ethnic_grocery_online,Quality Foods Online,https://www.qualityfoodsonline.com,UK Indian grocery wholesaler and retail store network,"Strong ethnic retail footprint",https://www.qualityfoodsonline.com,A
+United Kingdom,eco_retail,Ethical Superstore,https://www.ethicalsuperstore.com,"Leading UK online eco, fairtrade, and plastic-free retailer","Strong fit for all 14 RUDHO SKUs",https://www.ethicalsuperstore.com,A
+United Kingdom,eco_retail,Big Green Smile,https://www.biggreensmile.com,Online natural & eco-friendly household/personal care retailer,"Stockist of bamboo brushes, natural loofahs, and oral care",https://www.biggreensmile.com,A
+United Kingdom,retail_chain,Holland & Barrett,https://www.hollandandbarrett.com,UK largest health & wellness high-street chain,"New suppliers submit via Product Guru portal",https://corporate.hollandandbarrett.com/contact-us/,A
+United Kingdom,retail_chain,Boots UK,https://www.boots.com,"Major UK pharmacy, health & beauty retail chain","New supplier product discovery via RangeMe",https://www.boots-uk.com/,A
+United Kingdom,trade_show,Spring Fair,https://www.springfair.com,"Flagship UK home, gift, and lifestyle wholesale trade show","7-10 Feb 2027 at NEC Birmingham",https://www.springfair.com/,A
+United Kingdom,trade_show,Glee Birmingham,https://www.gleebirmingham.com,Leading UK garden & outdoor living trade show,"6-8 Sep 2027 at NEC Birmingham (co-located with Autumn Fair)",https://www.gleebirmingham.com/,A
+United Kingdom,trade_show,Natural & Organic Products Europe (Food/Beauty),https://www.naturalproducts.co.uk,"UK natural, organic, and sustainable retail trade show","22-23 Sep 2027 at ExCeL London",https://www.naturalproducts.co.uk,B
+Ireland,B2C_marketplace,Amazon.ie,https://www.amazon.ie,Amazon Ireland storefront serving Irish consumers,"Standard 23% Irish VAT; EU GPSR Responsible Person required",https://www.revenue.ie/en/customs/individuals/buying-online-personal/outside-eu.aspx,B
+Ireland,B2B_marketplace,Faire Ireland,https://www.faire.com/en-ie,B2B wholesale marketplace for independent Irish boutiques,"EUR pricing, popular with Irish eco/gift shops",https://www.faire.com,B
+Ireland,ethnic_grocery_online,Asia Market,https://www.asiamarket.ie,Ireland largest Asian & Indian food importer and online grocer,"Dublin-based retail + wholesale supply",https://www.asiamarket.ie,A
+Ireland,ethnic_grocery_online,Eurasia Supermarket,https://www.eurasia.ie,Major Indian & ethnic supermarket and distributor in Dublin,"Online store eurasiaonline.ie",https://www.eurasia.ie,A
+Ireland,eco_retail,Nourish,https://www.nourish.ie,Leading Irish health food & natural lifestyle retail chain,"Stocks eco personal care & sustainable homeware",https://www.nourish.ie,A
+Ireland,eco_retail,Reuzi,https://www.reuzi.ie,Dublin zero-waste and sustainable living concept store,"High brand alignment for bamboo & coir products",https://www.reuzi.ie,A
+Ireland,eco_retail,Earth Mother,https://www.earthmother.ie,Irish online eco-store for family and home,"Zero-waste and plastic-free focus",https://www.earthmother.ie,A
+Ireland,trade_show,Showcase Ireland,https://www.showcaseireland.com,"Ireland premier creative craft, home, and gift trade show","17-19 Jan 2027 at RDS Dublin",https://www.showcaseireland.com,B
+Australia,B2C_marketplace,Amazon Australia,https://www.amazon.com.au,Major Australian B2C marketplace,"10% GST collected at checkout on goods <= AUD 1,000",https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff,A
+Australia,B2C_marketplace,Kogan Marketplace,https://www.kogan.com/au/,Major Australian value-focused third-party marketplace,"Strong reach for home & kitchen essentials",https://www.kogan.com/au/,A
+Australia,B2C_marketplace,eBay Australia,https://www.ebay.com.au,High-traffic Australian B2C marketplace,"EDP collects 10% GST on <= AUD 1,000 imports",https://www.ebay.com.au,A
+Australia,B2B_marketplace,Faire Australia,https://www.faire.com/en-au,Wholesale marketplace connecting eco brands to AU retailers,"AUD pricing, growing zero-waste independent base",https://www.faire.com,B
+Australia,ethnic_grocery_online,Vel Spices,https://velspices.com.au,Major South Indian / Tamil grocery importer & chain (VIC),"Explicitly Tamil/South Indian heritage; strong P0 fit",https://velspices.com.au/,A
+Australia,ethnic_grocery_online,India at Home,https://www.indiaathome.com.au,Large Australian Indian grocery importer & retail chain,"Based in Victoria with nationwide online delivery",https://www.indiaathome.com.au/,A
+Australia,eco_retail,Biome,https://www.biome.com.au,Australia leading eco-store for personal care & kitchenware,"Ideal anchor stockist for RUDHO zero-waste line",https://www.biome.com.au/,A
+Australia,eco_retail,Flora & Fauna,https://www.floraandfauna.com.au,Major Australian online eco personal care & lifestyle retailer,"Strong vegan/plastic-free positioning",https://www.floraandfauna.com.au/,A
+Australia,retail_chain,Chemist Warehouse,https://www.chemistwarehouse.com.au,Australia largest discount pharmacy & personal care chain,"High-volume target for bamboo toothbrushes & cotton buds",https://www.chemistwarehouse.com.au,A
+Australia,retail_chain,Woolworths,https://www.woolworths.com.au,Dominant Australian supermarket chain,"Requires EDI/strict vendor onboarding",https://www.woolworths.com.au,A
+Australia,retail_chain,Coles,https://www.coles.com.au,Major Australian supermarket duopoly chain,"Requires EDI/strict vendor onboarding",https://www.coles.com.au,A
+Australia,trade_show,Fine Food Australia,https://finefoodaustralia.com.au,"Leading AU foodservice, hospitality & retail trade show","31 Aug-3 Sep 2026 Melbourne; 6-9 Sep 2027 ICC Sydney",https://finefoodaustralia.com.au/,A
+Australia,trade_show,Life Instyle,https://www.lifeinstyle.com.au,"Boutique design-led homeware, gift & lifestyle trade show","Sydney 20-23 Feb 2027 ICC; Melbourne 29 Jul-1 Aug 2027 REB",https://www.lifeinstyle.com.au/,A
+Australia,trade_show,Naturally Good Expo,https://naturallygood.com.au,Southern Hemisphere premier natural & organic trade event,"ICC Sydney; annual June cycle",https://naturallygood.com.au/,A
+New Zealand,B2C_marketplace,Trade Me,https://www.trademe.co.nz,New Zealand largest online marketplace,"15% GST collected on <= NZD 1,000 imports",https://www.customs.govt.nz/personal/duty-and-gst/whats-my-duty-estimator/,A
+New Zealand,B2C_marketplace,Kogan NZ / Dick Smith,https://www.kogan.com/nz/,Cross-border NZ marketplace owned by Kogan group,"Good reach for home & kitchen goods",https://www.kogan.com/nz/,B
+New Zealand,ethnic_grocery_online,Yogiji's Food Mart,https://www.yogijis.co.nz,Nationwide NZ Indian supermarket & importer chain,"Branches in Auckland, Wellington, Christchurch, Hamilton",https://www.yogijis.co.nz/,A
+New Zealand,ethnic_grocery_online,Lotus Supermarket,https://lotussupermarket.co.nz,Major Auckland Indian/ethnic supermarket & importer,"Mt Roskill & Manukau branches",https://lotussupermarket.co.nz,B
+New Zealand,eco_retail,Eco Warehouse,https://www.ecowarehouse.nz,"NZ eco-friendly home, kitchen & personal care distributor","Strong product alignment for bamboo & coir",https://www.ecowarehouse.nz/,A
+New Zealand,eco_retail,Commonsense Organics,https://www.commonsenseorganics.co.nz,Leading NZ organic & eco retail chain,"Strong Wellington/Auckland footprint",https://www.commonsenseorganics.co.nz/,A
+New Zealand,eco_retail,HealthPost,https://www.healthpost.co.nz,NZ largest online natural health & eco lifestyle retailer,"Ships nationwide with strong sustainability vetting",https://www.healthpost.co.nz/,A
+New Zealand,eco_retail,Bin Inn,https://www.bininn.co.nz,NZ nationwide bulk-food & eco-refill retail cooperative,"Good fit for plastic-free kitchen/cleaning tools",https://www.bininn.co.nz/,A
+New Zealand,retail_chain,Farmers,https://www.farmers.co.nz,Major NZ department store chain (homewares & beauty),"Direct brand supplier model",https://www.farmers.co.nz,A
+New Zealand,trade_show,NZ Gift & Homeware Fair (Autumn/Spring),https://www.giftfairs.co.nz,Premier NZ retail buying show for homeware & gifts,"Autumn 14-16 Mar 2027; Spring 29-31 Aug 2027 Auckland Showgrounds",https://www.giftfairs.co.nz,B

@@ -1,0 +1,6260 @@
+{
+ "961519": {
+  "USA": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_imports_kusd": 96523.84,
+   "from_india_kusd": 1096.49,
+   "india_share_pct": 1.14,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 83712.94,
+     "share_pct": 86.73
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 5103.76,
+     "share_pct": 5.29
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 1209.94,
+     "share_pct": 1.25
+    },
+    {
+     "country": "India",
+     "value_kusd": 1096.49,
+     "share_pct": 1.14
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 1094.36,
+     "share_pct": 1.13
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 1065.57,
+     "share_pct": 1.1
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 923.24,
+     "share_pct": 0.96
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 825.01,
+     "share_pct": 0.85
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_imports_kusd": 21040.92,
+   "from_india_kusd": 263.32,
+   "india_share_pct": 1.25,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 17737.18,
+     "share_pct": 84.3
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 1202.44,
+     "share_pct": 5.71
+    },
+    {
+     "country": "India",
+     "value_kusd": 263.32,
+     "share_pct": 1.25
+    },
+    {
+     "country": "Argentina",
+     "value_kusd": 248.58,
+     "share_pct": 1.18
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 246.98,
+     "share_pct": 1.17
+    },
+    {
+     "country": "France",
+     "value_kusd": 181.44,
+     "share_pct": 0.86
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 173.18,
+     "share_pct": 0.82
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 166.84,
+     "share_pct": 0.79
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_imports_kusd": 36524.42,
+   "from_india_kusd": 138.42,
+   "india_share_pct": 0.38,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 28544.61,
+     "share_pct": 78.15
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 1262.13,
+     "share_pct": 3.46
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 1104.59,
+     "share_pct": 3.02
+    },
+    {
+     "country": "France",
+     "value_kusd": 865.2,
+     "share_pct": 2.37
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 637.71,
+     "share_pct": 1.75
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 606.83,
+     "share_pct": 1.66
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 597.52,
+     "share_pct": 1.64
+    },
+    {
+     "country": "United States",
+     "value_kusd": 590.16,
+     "share_pct": 1.62
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_imports_kusd": 9831.54,
+   "from_india_kusd": 28.04,
+   "india_share_pct": 0.29,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 9375.53,
+     "share_pct": 95.36
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 141.32,
+     "share_pct": 1.44
+    },
+    {
+     "country": "France",
+     "value_kusd": 81.3,
+     "share_pct": 0.83
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 58.2,
+     "share_pct": 0.59
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 33.95,
+     "share_pct": 0.35
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 30.31,
+     "share_pct": 0.31
+    },
+    {
+     "country": "India",
+     "value_kusd": 28.04,
+     "share_pct": 0.29
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 15.46,
+     "share_pct": 0.16
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_imports_kusd": 17560.79,
+   "from_india_kusd": 43.4,
+   "india_share_pct": 0.25,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 13676.75,
+     "share_pct": 77.88
+    },
+    {
+     "country": "France",
+     "value_kusd": 1210.03,
+     "share_pct": 6.89
+    },
+    {
+     "country": "United States",
+     "value_kusd": 878.55,
+     "share_pct": 5.0
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 497.88,
+     "share_pct": 2.84
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 420.67,
+     "share_pct": 2.4
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 237.66,
+     "share_pct": 1.35
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 213.14,
+     "share_pct": 1.21
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 199.06,
+     "share_pct": 1.13
+    }
+   ]
+  },
+  "ARE": {
+   "error": "no world row"
+  },
+  "NLD": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_imports_kusd": 17140.14,
+   "from_india_kusd": 14.81,
+   "india_share_pct": 0.09,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 13308.8,
+     "share_pct": 77.65
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 987.19,
+     "share_pct": 5.76
+    },
+    {
+     "country": "France",
+     "value_kusd": 642.74,
+     "share_pct": 3.75
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 442.95,
+     "share_pct": 2.58
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 416.18,
+     "share_pct": 2.43
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 230.94,
+     "share_pct": 1.35
+    },
+    {
+     "country": "Ireland",
+     "value_kusd": 195.27,
+     "share_pct": 1.14
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 192.65,
+     "share_pct": 1.12
+    }
+   ]
+  },
+  "FRA": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_imports_kusd": 21449.92,
+   "from_india_kusd": 73.47,
+   "india_share_pct": 0.34,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 16289.34,
+     "share_pct": 75.94
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 2720.03,
+     "share_pct": 12.68
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 692.3,
+     "share_pct": 3.23
+    },
+    {
+     "country": "United States",
+     "value_kusd": 266.45,
+     "share_pct": 1.24
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 205.16,
+     "share_pct": 0.96
+    },
+    {
+     "country": "Unspecified",
+     "value_kusd": 180.35,
+     "share_pct": 0.84
+    },
+    {
+     "country": "France",
+     "value_kusd": 121.14,
+     "share_pct": 0.56
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 114.64,
+     "share_pct": 0.53
+    }
+   ]
+  }
+ },
+ "960321": {
+  "USA": {
+   "desc": "Tooth brushes, including dental-plate brushes",
+   "world_imports_kusd": 312048.76,
+   "from_india_kusd": 18612.53,
+   "india_share_pct": 5.96,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 115281.52,
+     "share_pct": 36.94
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 73478.03,
+     "share_pct": 23.55
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 34080.21,
+     "share_pct": 10.92
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 31352.79,
+     "share_pct": 10.05
+    },
+    {
+     "country": "India",
+     "value_kusd": 18612.53,
+     "share_pct": 5.96
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 11523.64,
+     "share_pct": 3.69
+    },
+    {
+     "country": "Guatemala",
+     "value_kusd": 11207.58,
+     "share_pct": 3.59
+    },
+    {
+     "country": "Hungary",
+     "value_kusd": 3919.38,
+     "share_pct": 1.26
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Tooth brushes, including dental-plate brushes",
+   "world_imports_kusd": 137974.06,
+   "from_india_kusd": 5350.81,
+   "india_share_pct": 3.88,
+   "top_sources": [
+    {
+     "country": "Germany",
+     "value_kusd": 37845.15,
+     "share_pct": 27.43
+    },
+    {
+     "country": "China",
+     "value_kusd": 31764.35,
+     "share_pct": 23.02
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 31425.83,
+     "share_pct": 22.78
+    },
+    {
+     "country": "Ireland",
+     "value_kusd": 8843.64,
+     "share_pct": 6.41
+    },
+    {
+     "country": "India",
+     "value_kusd": 5350.81,
+     "share_pct": 3.88
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 3869.53,
+     "share_pct": 2.8
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 2857.18,
+     "share_pct": 2.07
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 2830.98,
+     "share_pct": 2.05
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Tooth brushes, including dental-plate brushes",
+   "world_imports_kusd": 493373.14,
+   "from_india_kusd": 23226.99,
+   "india_share_pct": 4.71,
+   "top_sources": [
+    {
+     "country": "Switzerland",
+     "value_kusd": 142135.13,
+     "share_pct": 28.81
+    },
+    {
+     "country": "Hungary",
+     "value_kusd": 79071.21,
+     "share_pct": 16.03
+    },
+    {
+     "country": "China",
+     "value_kusd": 46297.21,
+     "share_pct": 9.38
+    },
+    {
+     "country": "Ireland",
+     "value_kusd": 36592.77,
+     "share_pct": 7.42
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 29490.74,
+     "share_pct": 5.98
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 26677.25,
+     "share_pct": 5.41
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 26600.25,
+     "share_pct": 5.39
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 24950.18,
+     "share_pct": 5.06
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Tooth brushes, including dental-plate brushes",
+   "world_imports_kusd": 55933.33,
+   "from_india_kusd": 2881.66,
+   "india_share_pct": 5.15,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 37539.78,
+     "share_pct": 67.12
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 8396.02,
+     "share_pct": 15.01
+    },
+    {
+     "country": "India",
+     "value_kusd": 2881.66,
+     "share_pct": 5.15
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 2183.81,
+     "share_pct": 3.9
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 1174.75,
+     "share_pct": 2.1
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 760.0,
+     "share_pct": 1.36
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 718.47,
+     "share_pct": 1.28
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 679.81,
+     "share_pct": 1.22
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Tooth brushes, including dental-plate brushes",
+   "world_imports_kusd": 85828.97,
+   "from_india_kusd": 4114.27,
+   "india_share_pct": 4.79,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 39045.45,
+     "share_pct": 45.49
+    },
+    {
+     "country": "China",
+     "value_kusd": 18865.29,
+     "share_pct": 21.98
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 15057.94,
+     "share_pct": 17.54
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 4264.88,
+     "share_pct": 4.97
+    },
+    {
+     "country": "India",
+     "value_kusd": 4114.27,
+     "share_pct": 4.79
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 1693.58,
+     "share_pct": 1.97
+    },
+    {
+     "country": "Hungary",
+     "value_kusd": 1183.22,
+     "share_pct": 1.38
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 621.15,
+     "share_pct": 0.72
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Tooth brushes, including dental-plate brushes",
+   "world_imports_kusd": 132779.75,
+   "from_india_kusd": 1416.34,
+   "india_share_pct": 1.07,
+   "top_sources": [
+    {
+     "country": "Poland",
+     "value_kusd": 44239.34,
+     "share_pct": 33.32
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 16764.09,
+     "share_pct": 12.63
+    },
+    {
+     "country": "China",
+     "value_kusd": 16182.39,
+     "share_pct": 12.19
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 14486.06,
+     "share_pct": 10.91
+    },
+    {
+     "country": "Romania",
+     "value_kusd": 8966.55,
+     "share_pct": 6.75
+    },
+    {
+     "country": "United Arab Emirates",
+     "value_kusd": 5378.42,
+     "share_pct": 4.05
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 4888.87,
+     "share_pct": 3.68
+    },
+    {
+     "country": "United States",
+     "value_kusd": 4083.44,
+     "share_pct": 3.08
+    }
+   ]
+  },
+  "ARE": {
+   "error": "no world row"
+  }
+ },
+ "741810": {
+  "USA": {
+   "desc": "Table, kitchen or other household articles and",
+   "world_imports_kusd": 37761.62,
+   "from_india_kusd": 10886.4,
+   "india_share_pct": 28.83,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 10886.4,
+     "share_pct": 28.83
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 7648.23,
+     "share_pct": 20.25
+    },
+    {
+     "country": "China",
+     "value_kusd": 6829.02,
+     "share_pct": 18.08
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 5138.74,
+     "share_pct": 13.61
+    },
+    {
+     "country": "France",
+     "value_kusd": 3627.47,
+     "share_pct": 9.61
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 656.23,
+     "share_pct": 1.74
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 607.05,
+     "share_pct": 1.61
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 544.41,
+     "share_pct": 1.44
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Table, kitchen or other household articles and",
+   "world_imports_kusd": 7423.38,
+   "from_india_kusd": 2239.08,
+   "india_share_pct": 30.16,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 2803.35,
+     "share_pct": 37.76
+    },
+    {
+     "country": "India",
+     "value_kusd": 2239.08,
+     "share_pct": 30.16
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 726.81,
+     "share_pct": 9.79
+    },
+    {
+     "country": "France",
+     "value_kusd": 655.38,
+     "share_pct": 8.83
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 231.29,
+     "share_pct": 3.12
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 92.52,
+     "share_pct": 1.25
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 71.84,
+     "share_pct": 0.97
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 67.26,
+     "share_pct": 0.91
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Table, kitchen or other household articles and",
+   "world_imports_kusd": 7008.81,
+   "from_india_kusd": 1293.89,
+   "india_share_pct": 18.46,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 1591.69,
+     "share_pct": 22.71
+    },
+    {
+     "country": "France",
+     "value_kusd": 1381.62,
+     "share_pct": 19.71
+    },
+    {
+     "country": "India",
+     "value_kusd": 1293.89,
+     "share_pct": 18.46
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 465.91,
+     "share_pct": 6.65
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 381.41,
+     "share_pct": 5.44
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 261.57,
+     "share_pct": 3.73
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 258.91,
+     "share_pct": 3.69
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 236.75,
+     "share_pct": 3.38
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Table, kitchen or other household articles and",
+   "world_imports_kusd": 2303.58,
+   "from_india_kusd": 1126.86,
+   "india_share_pct": 48.92,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 1126.86,
+     "share_pct": 48.92
+    },
+    {
+     "country": "China",
+     "value_kusd": 476.17,
+     "share_pct": 20.67
+    },
+    {
+     "country": "Nepal",
+     "value_kusd": 149.35,
+     "share_pct": 6.48
+    },
+    {
+     "country": "France",
+     "value_kusd": 129.18,
+     "share_pct": 5.61
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 127.54,
+     "share_pct": 5.54
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 66.9,
+     "share_pct": 2.9
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 50.16,
+     "share_pct": 2.18
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 42.96,
+     "share_pct": 1.86
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Table, kitchen or other household articles and",
+   "world_imports_kusd": 2888.9,
+   "from_india_kusd": 1193.52,
+   "india_share_pct": 41.31,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 1193.52,
+     "share_pct": 41.31
+    },
+    {
+     "country": "China",
+     "value_kusd": 469.64,
+     "share_pct": 16.26
+    },
+    {
+     "country": "France",
+     "value_kusd": 361.57,
+     "share_pct": 12.52
+    },
+    {
+     "country": "United States",
+     "value_kusd": 227.4,
+     "share_pct": 7.87
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 205.37,
+     "share_pct": 7.11
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 79.25,
+     "share_pct": 2.74
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 71.98,
+     "share_pct": 2.49
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 58.11,
+     "share_pct": 2.01
+    }
+   ]
+  },
+  "ARE": {
+   "error": "no world row"
+  },
+  "NLD": {
+   "desc": "Table, kitchen or other household articles and",
+   "world_imports_kusd": 6323.35,
+   "from_india_kusd": 615.47,
+   "india_share_pct": 9.73,
+   "top_sources": [
+    {
+     "country": "Germany",
+     "value_kusd": 3906.12,
+     "share_pct": 61.77
+    },
+    {
+     "country": "India",
+     "value_kusd": 615.47,
+     "share_pct": 9.73
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 544.34,
+     "share_pct": 8.61
+    },
+    {
+     "country": "China",
+     "value_kusd": 326.32,
+     "share_pct": 5.16
+    },
+    {
+     "country": "France",
+     "value_kusd": 319.37,
+     "share_pct": 5.05
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 119.13,
+     "share_pct": 1.88
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 110.95,
+     "share_pct": 1.75
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 64.22,
+     "share_pct": 1.02
+    }
+   ]
+  }
+ },
+ "960329": {
+  "USA": {
+   "desc": "Shaving, hair, nail, eyelash and oth toilet bru",
+   "world_imports_kusd": 185655.26,
+   "from_india_kusd": 274.44,
+   "india_share_pct": 0.15,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 130608.28,
+     "share_pct": 70.35
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 17010.89,
+     "share_pct": 9.16
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 9211.58,
+     "share_pct": 4.96
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 5285.79,
+     "share_pct": 2.85
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 5127.61,
+     "share_pct": 2.76
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 3460.0,
+     "share_pct": 1.86
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 3231.13,
+     "share_pct": 1.74
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 2514.78,
+     "share_pct": 1.35
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Shaving, hair, nail, eyelash and oth toilet bru",
+   "world_imports_kusd": 46413.97,
+   "from_india_kusd": 74.96,
+   "india_share_pct": 0.16,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 36880.52,
+     "share_pct": 79.46
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 2115.08,
+     "share_pct": 4.56
+    },
+    {
+     "country": "France",
+     "value_kusd": 1357.61,
+     "share_pct": 2.93
+    },
+    {
+     "country": "United States",
+     "value_kusd": 1024.51,
+     "share_pct": 2.21
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 789.14,
+     "share_pct": 1.7
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 737.13,
+     "share_pct": 1.59
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 557.92,
+     "share_pct": 1.2
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 503.63,
+     "share_pct": 1.09
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Shaving, hair, nail, eyelash and oth toilet bru",
+   "world_imports_kusd": 96721.96,
+   "from_india_kusd": 60.37,
+   "india_share_pct": 0.06,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 63249.31,
+     "share_pct": 65.39
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 13847.45,
+     "share_pct": 14.32
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 3245.1,
+     "share_pct": 3.36
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 3188.66,
+     "share_pct": 3.3
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 2427.64,
+     "share_pct": 2.51
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 2083.93,
+     "share_pct": 2.15
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 1347.89,
+     "share_pct": 1.39
+    },
+    {
+     "country": "United States",
+     "value_kusd": 1154.62,
+     "share_pct": 1.19
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Shaving, hair, nail, eyelash and oth toilet bru",
+   "world_imports_kusd": 21685.51,
+   "from_india_kusd": 12.36,
+   "india_share_pct": 0.06,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 16073.94,
+     "share_pct": 74.12
+    },
+    {
+     "country": "United States",
+     "value_kusd": 1688.29,
+     "share_pct": 7.79
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 1373.14,
+     "share_pct": 6.33
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 697.7,
+     "share_pct": 3.22
+    },
+    {
+     "country": "France",
+     "value_kusd": 420.33,
+     "share_pct": 1.94
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 287.16,
+     "share_pct": 1.32
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 227.2,
+     "share_pct": 1.05
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 210.31,
+     "share_pct": 0.97
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Shaving, hair, nail, eyelash and oth toilet bru",
+   "world_imports_kusd": 33782.83,
+   "from_india_kusd": 22.7,
+   "india_share_pct": 0.07,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 22622.69,
+     "share_pct": 66.97
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 3059.33,
+     "share_pct": 9.06
+    },
+    {
+     "country": "United States",
+     "value_kusd": 3031.44,
+     "share_pct": 8.97
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 1822.75,
+     "share_pct": 5.4
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 1042.77,
+     "share_pct": 3.09
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 387.76,
+     "share_pct": 1.15
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 335.71,
+     "share_pct": 0.99
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 291.74,
+     "share_pct": 0.86
+    }
+   ]
+  },
+  "ARE": {
+   "error": "no world row"
+  }
+ },
+ "4602": {
+  "USA": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_imports_kusd": 594338.1,
+   "from_india_kusd": 118645.71,
+   "india_share_pct": 19.96,
+   "top_sources": [
+    {
+     "country": "Vietnam",
+     "value_kusd": 151722.56,
+     "share_pct": 25.53
+    },
+    {
+     "country": "China",
+     "value_kusd": 122897.98,
+     "share_pct": 20.68
+    },
+    {
+     "country": "India",
+     "value_kusd": 118645.71,
+     "share_pct": 19.96
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 50810.64,
+     "share_pct": 8.55
+    },
+    {
+     "country": "Philippines",
+     "value_kusd": 33359.29,
+     "share_pct": 5.61
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 32178.21,
+     "share_pct": 5.41
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 26331.47,
+     "share_pct": 4.43
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 10722.08,
+     "share_pct": 1.8
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_imports_kusd": 105651.53,
+   "from_india_kusd": 2260.48,
+   "india_share_pct": 2.14,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 59692.73,
+     "share_pct": 56.5
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 12109.68,
+     "share_pct": 11.46
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 8582.31,
+     "share_pct": 8.12
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 5261.05,
+     "share_pct": 4.98
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 4490.9,
+     "share_pct": 4.25
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 3265.75,
+     "share_pct": 3.09
+    },
+    {
+     "country": "Madagascar",
+     "value_kusd": 3031.86,
+     "share_pct": 2.87
+    },
+    {
+     "country": "India",
+     "value_kusd": 2260.48,
+     "share_pct": 2.14
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_imports_kusd": 152047.89,
+   "from_india_kusd": 2182.19,
+   "india_share_pct": 1.44,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 62741.4,
+     "share_pct": 41.26
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 39183.37,
+     "share_pct": 25.77
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 13762.77,
+     "share_pct": 9.05
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 6546.35,
+     "share_pct": 4.31
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 6141.13,
+     "share_pct": 4.04
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 5882.94,
+     "share_pct": 3.87
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 2474.38,
+     "share_pct": 1.63
+    },
+    {
+     "country": "Madagascar",
+     "value_kusd": 2425.22,
+     "share_pct": 1.6
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_imports_kusd": 31692.51,
+   "from_india_kusd": 591.46,
+   "india_share_pct": 1.87,
+   "top_sources": [
+    {
+     "country": "Vietnam",
+     "value_kusd": 13136.3,
+     "share_pct": 41.45
+    },
+    {
+     "country": "China",
+     "value_kusd": 11207.82,
+     "share_pct": 35.36
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 1729.95,
+     "share_pct": 5.46
+    },
+    {
+     "country": "Madagascar",
+     "value_kusd": 1319.5,
+     "share_pct": 4.16
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 1002.14,
+     "share_pct": 3.16
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 844.21,
+     "share_pct": 2.66
+    },
+    {
+     "country": "India",
+     "value_kusd": 591.46,
+     "share_pct": 1.87
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 395.19,
+     "share_pct": 1.25
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_imports_kusd": 39251.54,
+   "from_india_kusd": 2278.58,
+   "india_share_pct": 5.81,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 17562.46,
+     "share_pct": 44.74
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 12392.73,
+     "share_pct": 31.57
+    },
+    {
+     "country": "India",
+     "value_kusd": 2278.58,
+     "share_pct": 5.81
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 1576.31,
+     "share_pct": 4.02
+    },
+    {
+     "country": "United States",
+     "value_kusd": 1033.37,
+     "share_pct": 2.63
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 854.89,
+     "share_pct": 2.18
+    },
+    {
+     "country": "Philippines",
+     "value_kusd": 736.4,
+     "share_pct": 1.88
+    },
+    {
+     "country": "Madagascar",
+     "value_kusd": 667.76,
+     "share_pct": 1.7
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_imports_kusd": 82684.89,
+   "from_india_kusd": 1397.39,
+   "india_share_pct": 1.69,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 32578.93,
+     "share_pct": 39.4
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 15869.39,
+     "share_pct": 19.19
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 8510.62,
+     "share_pct": 10.29
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 5195.91,
+     "share_pct": 6.28
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 3968.31,
+     "share_pct": 4.8
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 3029.72,
+     "share_pct": 3.66
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 2453.85,
+     "share_pct": 2.97
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 2072.39,
+     "share_pct": 2.51
+    }
+   ]
+  },
+  "FRA": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_imports_kusd": 124349.95,
+   "from_india_kusd": 2378.91,
+   "india_share_pct": 1.91,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 44678.28,
+     "share_pct": 35.93
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 20030.32,
+     "share_pct": 16.11
+    },
+    {
+     "country": "Madagascar",
+     "value_kusd": 17622.76,
+     "share_pct": 14.17
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 12849.95,
+     "share_pct": 10.33
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 5129.11,
+     "share_pct": 4.12
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 3537.67,
+     "share_pct": 2.84
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 3251.32,
+     "share_pct": 2.61
+    },
+    {
+     "country": "Morocco",
+     "value_kusd": 2746.83,
+     "share_pct": 2.21
+    }
+   ]
+  }
+ },
+ "140490": {
+  "USA": {
+   "desc": "Vegetable products, nes",
+   "world_imports_kusd": 202769.12,
+   "from_india_kusd": 30757.38,
+   "india_share_pct": 15.17,
+   "top_sources": [
+    {
+     "country": "Mexico",
+     "value_kusd": 108217.94,
+     "share_pct": 53.37
+    },
+    {
+     "country": "India",
+     "value_kusd": 30757.38,
+     "share_pct": 15.17
+    },
+    {
+     "country": "China",
+     "value_kusd": 11191.52,
+     "share_pct": 5.52
+    },
+    {
+     "country": "Sri Lanka",
+     "value_kusd": 9069.23,
+     "share_pct": 4.47
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 6183.37,
+     "share_pct": 3.05
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 4307.35,
+     "share_pct": 2.12
+    },
+    {
+     "country": "Canada",
+     "value_kusd": 3389.43,
+     "share_pct": 1.67
+    },
+    {
+     "country": "Cote d'Ivoire",
+     "value_kusd": 3065.94,
+     "share_pct": 1.51
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Vegetable products, nes",
+   "world_imports_kusd": 53725.34,
+   "from_india_kusd": 7587.03,
+   "india_share_pct": 14.12,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 27131.29,
+     "share_pct": 50.5
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 8391.8,
+     "share_pct": 15.62
+    },
+    {
+     "country": "India",
+     "value_kusd": 7587.03,
+     "share_pct": 14.12
+    },
+    {
+     "country": "Sri Lanka",
+     "value_kusd": 4117.49,
+     "share_pct": 7.66
+    },
+    {
+     "country": "China",
+     "value_kusd": 2825.38,
+     "share_pct": 5.26
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 632.13,
+     "share_pct": 1.18
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 614.13,
+     "share_pct": 1.14
+    },
+    {
+     "country": "Argentina",
+     "value_kusd": 479.35,
+     "share_pct": 0.89
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Vegetable products, nes",
+   "world_imports_kusd": 46002.52,
+   "from_india_kusd": 2185.3,
+   "india_share_pct": 4.75,
+   "top_sources": [
+    {
+     "country": "Netherlands",
+     "value_kusd": 17962.08,
+     "share_pct": 39.05
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 2754.69,
+     "share_pct": 5.99
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 2473.04,
+     "share_pct": 5.38
+    },
+    {
+     "country": "India",
+     "value_kusd": 2185.3,
+     "share_pct": 4.75
+    },
+    {
+     "country": "China",
+     "value_kusd": 2042.59,
+     "share_pct": 4.44
+    },
+    {
+     "country": "France",
+     "value_kusd": 2015.82,
+     "share_pct": 4.38
+    },
+    {
+     "country": "Ukraine",
+     "value_kusd": 1916.2,
+     "share_pct": 4.17
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 1883.58,
+     "share_pct": 4.09
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Vegetable products, nes",
+   "world_imports_kusd": 9903.75,
+   "from_india_kusd": 2601.44,
+   "india_share_pct": 26.27,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 5363.99,
+     "share_pct": 54.16
+    },
+    {
+     "country": "India",
+     "value_kusd": 2601.44,
+     "share_pct": 26.27
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 521.27,
+     "share_pct": 5.26
+    },
+    {
+     "country": "Sri Lanka",
+     "value_kusd": 397.83,
+     "share_pct": 4.02
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 356.54,
+     "share_pct": 3.6
+    },
+    {
+     "country": "United States",
+     "value_kusd": 115.87,
+     "share_pct": 1.17
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 100.4,
+     "share_pct": 1.01
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 96.04,
+     "share_pct": 0.97
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Vegetable products, nes",
+   "world_imports_kusd": 19622.18,
+   "from_india_kusd": 864.27,
+   "india_share_pct": 4.4,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 8414.61,
+     "share_pct": 42.88
+    },
+    {
+     "country": "China",
+     "value_kusd": 5533.06,
+     "share_pct": 28.2
+    },
+    {
+     "country": "Sri Lanka",
+     "value_kusd": 2236.81,
+     "share_pct": 11.4
+    },
+    {
+     "country": "India",
+     "value_kusd": 864.27,
+     "share_pct": 4.4
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 477.72,
+     "share_pct": 2.43
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 455.84,
+     "share_pct": 2.32
+    },
+    {
+     "country": "Philippines",
+     "value_kusd": 331.18,
+     "share_pct": 1.69
+    },
+    {
+     "country": "Brazil",
+     "value_kusd": 294.27,
+     "share_pct": 1.5
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Vegetable products, nes",
+   "world_imports_kusd": 74515.33,
+   "from_india_kusd": 46420.3,
+   "india_share_pct": 62.3,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 46420.3,
+     "share_pct": 62.3
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 8494.3,
+     "share_pct": 11.4
+    },
+    {
+     "country": "Sri Lanka",
+     "value_kusd": 4286.26,
+     "share_pct": 5.75
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 2838.93,
+     "share_pct": 3.81
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 1989.81,
+     "share_pct": 2.67
+    },
+    {
+     "country": "France",
+     "value_kusd": 1920.56,
+     "share_pct": 2.58
+    },
+    {
+     "country": "Argentina",
+     "value_kusd": 1837.72,
+     "share_pct": 2.47
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 927.21,
+     "share_pct": 1.24
+    }
+   ]
+  }
+ },
+ "560900": {
+  "USA": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_imports_kusd": 154889.72,
+   "from_india_kusd": 11493.36,
+   "india_share_pct": 7.42,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 72121.1,
+     "share_pct": 46.56
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 20316.14,
+     "share_pct": 13.12
+    },
+    {
+     "country": "India",
+     "value_kusd": 11493.36,
+     "share_pct": 7.42
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 8519.98,
+     "share_pct": 5.5
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 7023.78,
+     "share_pct": 4.53
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 5095.27,
+     "share_pct": 3.29
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 5063.01,
+     "share_pct": 3.27
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 3157.93,
+     "share_pct": 2.04
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_imports_kusd": 35517.54,
+   "from_india_kusd": 501.13,
+   "india_share_pct": 1.41,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 18230.91,
+     "share_pct": 51.33
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 3715.66,
+     "share_pct": 10.46
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 1633.33,
+     "share_pct": 4.6
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 1468.57,
+     "share_pct": 4.13
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 1161.6,
+     "share_pct": 3.27
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 1159.16,
+     "share_pct": 3.26
+    },
+    {
+     "country": "Slovak Republic",
+     "value_kusd": 1152.25,
+     "share_pct": 3.24
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 1029.09,
+     "share_pct": 2.9
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_imports_kusd": 66951.56,
+   "from_india_kusd": 1305.13,
+   "india_share_pct": 1.95,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 28802.14,
+     "share_pct": 43.02
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 6795.21,
+     "share_pct": 10.15
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 4388.59,
+     "share_pct": 6.55
+    },
+    {
+     "country": "Georgia",
+     "value_kusd": 3265.55,
+     "share_pct": 4.88
+    },
+    {
+     "country": "Hungary",
+     "value_kusd": 2514.77,
+     "share_pct": 3.76
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 2365.57,
+     "share_pct": 3.53
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 2179.95,
+     "share_pct": 3.26
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 1856.74,
+     "share_pct": 2.77
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_imports_kusd": 21616.17,
+   "from_india_kusd": 1007.07,
+   "india_share_pct": 4.66,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 14344.0,
+     "share_pct": 66.36
+    },
+    {
+     "country": "United States",
+     "value_kusd": 2576.79,
+     "share_pct": 11.92
+    },
+    {
+     "country": "India",
+     "value_kusd": 1007.07,
+     "share_pct": 4.66
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 686.85,
+     "share_pct": 3.18
+    },
+    {
+     "country": "South Africa",
+     "value_kusd": 530.82,
+     "share_pct": 2.46
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 334.8,
+     "share_pct": 1.55
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 251.16,
+     "share_pct": 1.16
+    },
+    {
+     "country": "Singapore",
+     "value_kusd": 239.92,
+     "share_pct": 1.11
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_imports_kusd": 22138.46,
+   "from_india_kusd": 275.33,
+   "india_share_pct": 1.24,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 12755.28,
+     "share_pct": 57.62
+    },
+    {
+     "country": "United States",
+     "value_kusd": 4320.47,
+     "share_pct": 19.52
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 984.1,
+     "share_pct": 4.45
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 793.15,
+     "share_pct": 3.58
+    },
+    {
+     "country": "France",
+     "value_kusd": 642.44,
+     "share_pct": 2.9
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 624.17,
+     "share_pct": 2.82
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 483.22,
+     "share_pct": 2.18
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 390.67,
+     "share_pct": 1.76
+    }
+   ]
+  },
+  "FRA": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_imports_kusd": 24626.93,
+   "from_india_kusd": 975.05,
+   "india_share_pct": 3.96,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 12210.8,
+     "share_pct": 49.58
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 1773.03,
+     "share_pct": 7.2
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 1487.44,
+     "share_pct": 6.04
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 1123.2,
+     "share_pct": 4.56
+    },
+    {
+     "country": "India",
+     "value_kusd": 975.05,
+     "share_pct": 3.96
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 897.08,
+     "share_pct": 3.64
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 671.17,
+     "share_pct": 2.73
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 447.86,
+     "share_pct": 1.82
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_imports_kusd": 24049.75,
+   "from_india_kusd": 486.61,
+   "india_share_pct": 2.02,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 14392.78,
+     "share_pct": 59.85
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 2015.62,
+     "share_pct": 8.38
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 991.69,
+     "share_pct": 4.12
+    },
+    {
+     "country": "Slovak Republic",
+     "value_kusd": 810.55,
+     "share_pct": 3.37
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 723.03,
+     "share_pct": 3.01
+    },
+    {
+     "country": "United States",
+     "value_kusd": 567.02,
+     "share_pct": 2.36
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 559.29,
+     "share_pct": 2.33
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 520.99,
+     "share_pct": 2.17
+    }
+   ]
+  }
+ },
+ "630260": {
+  "USA": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_imports_kusd": 2010977.48,
+   "from_india_kusd": 871556.29,
+   "india_share_pct": 43.34,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 871556.29,
+     "share_pct": 43.34
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 512419.31,
+     "share_pct": 25.48
+    },
+    {
+     "country": "China",
+     "value_kusd": 304289.83,
+     "share_pct": 15.13
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 143171.09,
+     "share_pct": 7.12
+    },
+    {
+     "country": "Colombia",
+     "value_kusd": 66453.35,
+     "share_pct": 3.3
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 32449.6,
+     "share_pct": 1.61
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 31186.03,
+     "share_pct": 1.55
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 24603.15,
+     "share_pct": 1.22
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_imports_kusd": 200255.58,
+   "from_india_kusd": 51486.85,
+   "india_share_pct": 25.71,
+   "top_sources": [
+    {
+     "country": "Pakistan",
+     "value_kusd": 89833.32,
+     "share_pct": 44.86
+    },
+    {
+     "country": "India",
+     "value_kusd": 51486.85,
+     "share_pct": 25.71
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 19948.9,
+     "share_pct": 9.96
+    },
+    {
+     "country": "China",
+     "value_kusd": 14603.17,
+     "share_pct": 7.29
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 10964.72,
+     "share_pct": 5.48
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 9152.92,
+     "share_pct": 4.57
+    },
+    {
+     "country": "Ireland",
+     "value_kusd": 981.53,
+     "share_pct": 0.49
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 584.45,
+     "share_pct": 0.29
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_imports_kusd": 385344.39,
+   "from_india_kusd": 47426.06,
+   "india_share_pct": 12.31,
+   "top_sources": [
+    {
+     "country": "Turkey",
+     "value_kusd": 92571.73,
+     "share_pct": 24.02
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 91396.06,
+     "share_pct": 23.72
+    },
+    {
+     "country": "India",
+     "value_kusd": 47426.06,
+     "share_pct": 12.31
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 33401.97,
+     "share_pct": 8.67
+    },
+    {
+     "country": "China",
+     "value_kusd": 25080.42,
+     "share_pct": 6.51
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 19558.07,
+     "share_pct": 5.08
+    },
+    {
+     "country": "Hungary",
+     "value_kusd": 12640.69,
+     "share_pct": 3.28
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 12625.15,
+     "share_pct": 3.28
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_imports_kusd": 150434.38,
+   "from_india_kusd": 55242.23,
+   "india_share_pct": 36.72,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 65601.37,
+     "share_pct": 43.61
+    },
+    {
+     "country": "India",
+     "value_kusd": 55242.23,
+     "share_pct": 36.72
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 14318.1,
+     "share_pct": 9.52
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 7151.15,
+     "share_pct": 4.75
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 4857.33,
+     "share_pct": 3.23
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 1519.13,
+     "share_pct": 1.01
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 776.4,
+     "share_pct": 0.52
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 269.77,
+     "share_pct": 0.18
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_imports_kusd": 147114.19,
+   "from_india_kusd": 35993.69,
+   "india_share_pct": 24.47,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 48295.42,
+     "share_pct": 32.83
+    },
+    {
+     "country": "India",
+     "value_kusd": 35993.69,
+     "share_pct": 24.47
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 29875.37,
+     "share_pct": 20.31
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 13160.26,
+     "share_pct": 8.95
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 8381.96,
+     "share_pct": 5.7
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 5638.08,
+     "share_pct": 3.83
+    },
+    {
+     "country": "United States",
+     "value_kusd": 2207.68,
+     "share_pct": 1.5
+    },
+    {
+     "country": "Colombia",
+     "value_kusd": 1624.14,
+     "share_pct": 1.1
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_imports_kusd": 157097.2,
+   "from_india_kusd": 19501.68,
+   "india_share_pct": 12.41,
+   "top_sources": [
+    {
+     "country": "Pakistan",
+     "value_kusd": 59224.81,
+     "share_pct": 37.7
+    },
+    {
+     "country": "India",
+     "value_kusd": 19501.68,
+     "share_pct": 12.41
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 16545.47,
+     "share_pct": 10.53
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 11506.55,
+     "share_pct": 7.32
+    },
+    {
+     "country": "China",
+     "value_kusd": 8890.05,
+     "share_pct": 5.66
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 8713.29,
+     "share_pct": 5.55
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 7338.06,
+     "share_pct": 4.67
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 5313.2,
+     "share_pct": 3.38
+    }
+   ]
+  },
+  "JPN": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_imports_kusd": 521642.11,
+   "from_india_kusd": 27779.51,
+   "india_share_pct": 5.33,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 280790.77,
+     "share_pct": 53.83
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 197771.02,
+     "share_pct": 37.91
+    },
+    {
+     "country": "India",
+     "value_kusd": 27779.51,
+     "share_pct": 5.33
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 3924.04,
+     "share_pct": 0.75
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 3530.46,
+     "share_pct": 0.68
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 2765.33,
+     "share_pct": 0.53
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 1399.16,
+     "share_pct": 0.27
+    },
+    {
+     "country": "France",
+     "value_kusd": 866.73,
+     "share_pct": 0.17
+    }
+   ]
+  }
+ },
+ "630293": {
+  "USA": {
+   "desc": "Toilet linen and kitchen linen of man-made fibr",
+   "world_imports_kusd": 156191.38,
+   "from_india_kusd": 3611.18,
+   "india_share_pct": 2.31,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 138340.93,
+     "share_pct": 88.57
+    },
+    {
+     "country": "India",
+     "value_kusd": 3611.18,
+     "share_pct": 2.31
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 2485.16,
+     "share_pct": 1.59
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 2097.83,
+     "share_pct": 1.34
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 2075.65,
+     "share_pct": 1.33
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 1982.44,
+     "share_pct": 1.27
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 1680.19,
+     "share_pct": 1.08
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 914.29,
+     "share_pct": 0.59
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Toilet linen and kitchen linen of man-made fibr",
+   "world_imports_kusd": 20092.14,
+   "from_india_kusd": 1083.1,
+   "india_share_pct": 5.39,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 15355.98,
+     "share_pct": 76.43
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 1324.08,
+     "share_pct": 6.59
+    },
+    {
+     "country": "India",
+     "value_kusd": 1083.1,
+     "share_pct": 5.39
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 982.46,
+     "share_pct": 4.89
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 260.36,
+     "share_pct": 1.3
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 238.11,
+     "share_pct": 1.19
+    },
+    {
+     "country": "France",
+     "value_kusd": 102.7,
+     "share_pct": 0.51
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 102.28,
+     "share_pct": 0.51
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Toilet linen and kitchen linen of man-made fibr",
+   "world_imports_kusd": 61627.18,
+   "from_india_kusd": 224.98,
+   "india_share_pct": 0.37,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 47848.31,
+     "share_pct": 77.64
+    },
+    {
+     "country": "Morocco",
+     "value_kusd": 4110.49,
+     "share_pct": 6.67
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 2478.06,
+     "share_pct": 4.02
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 2403.4,
+     "share_pct": 3.9
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 1117.39,
+     "share_pct": 1.81
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 578.95,
+     "share_pct": 0.94
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 442.25,
+     "share_pct": 0.72
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 381.74,
+     "share_pct": 0.62
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Toilet linen and kitchen linen of man-made fibr",
+   "world_imports_kusd": 15117.82,
+   "from_india_kusd": 64.0,
+   "india_share_pct": 0.42,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 13502.05,
+     "share_pct": 89.31
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 631.85,
+     "share_pct": 4.18
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 504.78,
+     "share_pct": 3.34
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 169.03,
+     "share_pct": 1.12
+    },
+    {
+     "country": "India",
+     "value_kusd": 64.0,
+     "share_pct": 0.42
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 36.06,
+     "share_pct": 0.24
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 29.43,
+     "share_pct": 0.19
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 27.5,
+     "share_pct": 0.18
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Toilet linen and kitchen linen of man-made fibr",
+   "world_imports_kusd": 16353.09,
+   "from_india_kusd": 117.01,
+   "india_share_pct": 0.72,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 14775.38,
+     "share_pct": 90.35
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 237.54,
+     "share_pct": 1.45
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 222.97,
+     "share_pct": 1.36
+    },
+    {
+     "country": "United States",
+     "value_kusd": 197.33,
+     "share_pct": 1.21
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 176.77,
+     "share_pct": 1.08
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 166.81,
+     "share_pct": 1.02
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 155.7,
+     "share_pct": 0.95
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 121.25,
+     "share_pct": 0.74
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Toilet linen and kitchen linen of man-made fibr",
+   "world_imports_kusd": 57539.16,
+   "from_india_kusd": 28.05,
+   "india_share_pct": 0.05,
+   "top_sources": [
+    {
+     "country": "Germany",
+     "value_kusd": 31571.54,
+     "share_pct": 54.87
+    },
+    {
+     "country": "China",
+     "value_kusd": 16422.61,
+     "share_pct": 28.54
+    },
+    {
+     "country": "Bulgaria",
+     "value_kusd": 2389.98,
+     "share_pct": 4.15
+    },
+    {
+     "country": "France",
+     "value_kusd": 1717.71,
+     "share_pct": 2.99
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 1387.52,
+     "share_pct": 2.41
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 1023.08,
+     "share_pct": 1.78
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 614.0,
+     "share_pct": 1.07
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 398.19,
+     "share_pct": 0.69
+    }
+   ]
+  }
+ },
+ "630291": {
+  "USA": {
+   "desc": "Toilet linen and kitchen linen of cotton, nes",
+   "world_imports_kusd": 143719.69,
+   "from_india_kusd": 66185.55,
+   "india_share_pct": 46.05,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 66185.55,
+     "share_pct": 46.05
+    },
+    {
+     "country": "China",
+     "value_kusd": 22907.64,
+     "share_pct": 15.94
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 19523.71,
+     "share_pct": 13.58
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 17958.62,
+     "share_pct": 12.5
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 4927.82,
+     "share_pct": 3.43
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 2798.88,
+     "share_pct": 1.95
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 2533.39,
+     "share_pct": 1.76
+    },
+    {
+     "country": "Tunisia",
+     "value_kusd": 1371.89,
+     "share_pct": 0.95
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Toilet linen and kitchen linen of cotton, nes",
+   "world_imports_kusd": 73028.29,
+   "from_india_kusd": 15889.04,
+   "india_share_pct": 21.76,
+   "top_sources": [
+    {
+     "country": "Pakistan",
+     "value_kusd": 24404.86,
+     "share_pct": 33.42
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 19958.02,
+     "share_pct": 27.33
+    },
+    {
+     "country": "India",
+     "value_kusd": 15889.04,
+     "share_pct": 21.76
+    },
+    {
+     "country": "China",
+     "value_kusd": 8319.72,
+     "share_pct": 11.39
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 2247.9,
+     "share_pct": 3.08
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 912.91,
+     "share_pct": 1.25
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 490.08,
+     "share_pct": 0.67
+    },
+    {
+     "country": "France",
+     "value_kusd": 171.46,
+     "share_pct": 0.23
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Toilet linen and kitchen linen of cotton, nes",
+   "world_imports_kusd": 66222.64,
+   "from_india_kusd": 16506.12,
+   "india_share_pct": 24.93,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 16506.12,
+     "share_pct": 24.93
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 13464.08,
+     "share_pct": 20.33
+    },
+    {
+     "country": "China",
+     "value_kusd": 9169.14,
+     "share_pct": 13.85
+    },
+    {
+     "country": "Egypt, Arab Rep.",
+     "value_kusd": 6507.82,
+     "share_pct": 9.83
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 4349.25,
+     "share_pct": 6.57
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 4254.05,
+     "share_pct": 6.42
+    },
+    {
+     "country": "France",
+     "value_kusd": 1841.03,
+     "share_pct": 2.78
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 1840.41,
+     "share_pct": 2.78
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Toilet linen and kitchen linen of cotton, nes",
+   "world_imports_kusd": 22961.78,
+   "from_india_kusd": 7354.2,
+   "india_share_pct": 32.03,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 12683.01,
+     "share_pct": 55.24
+    },
+    {
+     "country": "India",
+     "value_kusd": 7354.2,
+     "share_pct": 32.03
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 1160.98,
+     "share_pct": 5.06
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 648.38,
+     "share_pct": 2.82
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 483.16,
+     "share_pct": 2.1
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 123.62,
+     "share_pct": 0.54
+    },
+    {
+     "country": "Egypt, Arab Rep.",
+     "value_kusd": 92.11,
+     "share_pct": 0.4
+    },
+    {
+     "country": "France",
+     "value_kusd": 77.7,
+     "share_pct": 0.34
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Toilet linen and kitchen linen of cotton, nes",
+   "world_imports_kusd": 22828.72,
+   "from_india_kusd": 9639.63,
+   "india_share_pct": 42.23,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 9639.63,
+     "share_pct": 42.23
+    },
+    {
+     "country": "China",
+     "value_kusd": 4591.53,
+     "share_pct": 20.11
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 3040.94,
+     "share_pct": 13.32
+    },
+    {
+     "country": "Egypt, Arab Rep.",
+     "value_kusd": 3006.1,
+     "share_pct": 13.17
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 1052.93,
+     "share_pct": 4.61
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 683.46,
+     "share_pct": 2.99
+    },
+    {
+     "country": "United States",
+     "value_kusd": 293.3,
+     "share_pct": 1.28
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 159.01,
+     "share_pct": 0.7
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Toilet linen and kitchen linen of cotton, nes",
+   "world_imports_kusd": 33228.57,
+   "from_india_kusd": 9243.0,
+   "india_share_pct": 27.82,
+   "top_sources": [
+    {
+     "country": "Pakistan",
+     "value_kusd": 9344.85,
+     "share_pct": 28.12
+    },
+    {
+     "country": "India",
+     "value_kusd": 9243.0,
+     "share_pct": 27.82
+    },
+    {
+     "country": "Egypt, Arab Rep.",
+     "value_kusd": 3606.27,
+     "share_pct": 10.85
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 2791.6,
+     "share_pct": 8.4
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 2120.11,
+     "share_pct": 6.38
+    },
+    {
+     "country": "China",
+     "value_kusd": 1935.58,
+     "share_pct": 5.83
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 1043.68,
+     "share_pct": 3.14
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 726.28,
+     "share_pct": 2.19
+    }
+   ]
+  }
+ },
+ "481810": {
+  "USA": {
+   "desc": "Toilet paper",
+   "world_imports_kusd": 621300.5,
+   "from_india_kusd": 539.78,
+   "india_share_pct": 0.09,
+   "top_sources": [
+    {
+     "country": "Canada",
+     "value_kusd": 388913.31,
+     "share_pct": 62.6
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 74864.2,
+     "share_pct": 12.05
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 64195.94,
+     "share_pct": 10.33
+    },
+    {
+     "country": "China",
+     "value_kusd": 45206.45,
+     "share_pct": 7.28
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 13071.84,
+     "share_pct": 2.1
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 8882.49,
+     "share_pct": 1.43
+    },
+    {
+     "country": "Trinidad and Tobago",
+     "value_kusd": 5137.87,
+     "share_pct": 0.83
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 4719.95,
+     "share_pct": 0.76
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Toilet paper",
+   "world_imports_kusd": 99082.61,
+   "from_india_kusd": 15.65,
+   "india_share_pct": 0.02,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 30142.63,
+     "share_pct": 30.42
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 14704.41,
+     "share_pct": 14.84
+    },
+    {
+     "country": "France",
+     "value_kusd": 11689.57,
+     "share_pct": 11.8
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 10918.17,
+     "share_pct": 11.02
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 8443.43,
+     "share_pct": 8.52
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 5910.75,
+     "share_pct": 5.97
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 5421.81,
+     "share_pct": 5.47
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 3588.41,
+     "share_pct": 3.62
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Toilet paper",
+   "world_imports_kusd": 489440.11,
+   "from_india_kusd": 20.17,
+   "india_share_pct": 0.0,
+   "top_sources": [
+    {
+     "country": "Poland",
+     "value_kusd": 183378.96,
+     "share_pct": 37.47
+    },
+    {
+     "country": "France",
+     "value_kusd": 84344.19,
+     "share_pct": 17.23
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 50428.68,
+     "share_pct": 10.3
+    },
+    {
+     "country": "Slovenia",
+     "value_kusd": 42231.24,
+     "share_pct": 8.63
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 28159.48,
+     "share_pct": 5.75
+    },
+    {
+     "country": "Slovak Republic",
+     "value_kusd": 24177.45,
+     "share_pct": 4.94
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 13087.06,
+     "share_pct": 2.67
+    },
+    {
+     "country": "Croatia",
+     "value_kusd": 11876.49,
+     "share_pct": 2.43
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Toilet paper",
+   "world_imports_kusd": 134119.36,
+   "from_india_kusd": 13.99,
+   "india_share_pct": 0.01,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 74462.68,
+     "share_pct": 55.52
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 34747.86,
+     "share_pct": 25.91
+    },
+    {
+     "country": "New Zealand",
+     "value_kusd": 14588.45,
+     "share_pct": 10.88
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 2891.61,
+     "share_pct": 2.16
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 2580.37,
+     "share_pct": 1.92
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 1904.97,
+     "share_pct": 1.42
+    },
+    {
+     "country": "Singapore",
+     "value_kusd": 1722.84,
+     "share_pct": 1.28
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 261.04,
+     "share_pct": 0.19
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Toilet paper",
+   "world_imports_kusd": 194244.65,
+   "from_india_kusd": 11.04,
+   "india_share_pct": 0.01,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 173324.37,
+     "share_pct": 89.23
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 12304.87,
+     "share_pct": 6.33
+    },
+    {
+     "country": "China",
+     "value_kusd": 6408.05,
+     "share_pct": 3.3
+    },
+    {
+     "country": "Canada",
+     "value_kusd": 605.1,
+     "share_pct": 0.31
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 441.28,
+     "share_pct": 0.23
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 247.07,
+     "share_pct": 0.13
+    },
+    {
+     "country": "Greece",
+     "value_kusd": 242.91,
+     "share_pct": 0.13
+    },
+    {
+     "country": "France",
+     "value_kusd": 205.44,
+     "share_pct": 0.11
+    }
+   ]
+  },
+  "MDV": {
+   "desc": "Toilet paper",
+   "world_imports_kusd": 1845.31,
+   "from_india_kusd": 100.24,
+   "india_share_pct": 5.43,
+   "top_sources": [
+    {
+     "country": "Malaysia",
+     "value_kusd": 771.15,
+     "share_pct": 41.79
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 236.46,
+     "share_pct": 12.81
+    },
+    {
+     "country": "China",
+     "value_kusd": 228.42,
+     "share_pct": 12.38
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 168.46,
+     "share_pct": 9.13
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 144.01,
+     "share_pct": 7.8
+    },
+    {
+     "country": "United Arab Emirates",
+     "value_kusd": 129.07,
+     "share_pct": 6.99
+    },
+    {
+     "country": "India",
+     "value_kusd": 100.24,
+     "share_pct": 5.43
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 28.76,
+     "share_pct": 1.56
+    }
+   ]
+  },
+  "LKA": {
+   "desc": "Toilet paper",
+   "world_imports_kusd": 187.56,
+   "from_india_kusd": 11.61,
+   "india_share_pct": 6.19,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 65.65,
+     "share_pct": 35.0
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 58.55,
+     "share_pct": 31.22
+    },
+    {
+     "country": "United Arab Emirates",
+     "value_kusd": 31.75,
+     "share_pct": 16.93
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 19.16,
+     "share_pct": 10.22
+    },
+    {
+     "country": "India",
+     "value_kusd": 11.61,
+     "share_pct": 6.19
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 0.43,
+     "share_pct": 0.23
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 0.34,
+     "share_pct": 0.18
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 0.03,
+     "share_pct": 0.02
+    }
+   ]
+  }
+ },
+ "481820": {
+  "USA": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_imports_kusd": 666700.64,
+   "from_india_kusd": 442.07,
+   "india_share_pct": 0.07,
+   "top_sources": [
+    {
+     "country": "Canada",
+     "value_kusd": 441076.35,
+     "share_pct": 66.16
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 60559.07,
+     "share_pct": 9.08
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 48717.26,
+     "share_pct": 7.31
+    },
+    {
+     "country": "China",
+     "value_kusd": 32417.43,
+     "share_pct": 4.86
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 22379.83,
+     "share_pct": 3.36
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 14547.95,
+     "share_pct": 2.18
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 11266.51,
+     "share_pct": 1.69
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 6232.34,
+     "share_pct": 0.93
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_imports_kusd": 245374.27,
+   "from_india_kusd": 291.09,
+   "india_share_pct": 0.12,
+   "top_sources": [
+    {
+     "country": "Italy",
+     "value_kusd": 63945.3,
+     "share_pct": 26.06
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 45251.55,
+     "share_pct": 18.44
+    },
+    {
+     "country": "France",
+     "value_kusd": 27779.04,
+     "share_pct": 11.32
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 23976.24,
+     "share_pct": 9.77
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 22028.26,
+     "share_pct": 8.98
+    },
+    {
+     "country": "China",
+     "value_kusd": 16035.82,
+     "share_pct": 6.54
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 8781.63,
+     "share_pct": 3.58
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 7898.55,
+     "share_pct": 3.22
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_imports_kusd": 585160.84,
+   "from_india_kusd": 24.42,
+   "india_share_pct": 0.0,
+   "top_sources": [
+    {
+     "country": "Poland",
+     "value_kusd": 199067.89,
+     "share_pct": 34.02
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 123116.24,
+     "share_pct": 21.04
+    },
+    {
+     "country": "France",
+     "value_kusd": 106725.97,
+     "share_pct": 18.24
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 29909.26,
+     "share_pct": 5.11
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 19527.76,
+     "share_pct": 3.34
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 15179.98,
+     "share_pct": 2.59
+    },
+    {
+     "country": "United States",
+     "value_kusd": 10500.46,
+     "share_pct": 1.79
+    },
+    {
+     "country": "Croatia",
+     "value_kusd": 10375.93,
+     "share_pct": 1.77
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_imports_kusd": 146569.04,
+   "from_india_kusd": 36.78,
+   "india_share_pct": 0.03,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 78238.26,
+     "share_pct": 53.38
+    },
+    {
+     "country": "New Zealand",
+     "value_kusd": 17616.95,
+     "share_pct": 12.02
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 11034.54,
+     "share_pct": 7.53
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 6732.99,
+     "share_pct": 4.59
+    },
+    {
+     "country": "United States",
+     "value_kusd": 6318.26,
+     "share_pct": 4.31
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 5340.59,
+     "share_pct": 3.64
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 4611.82,
+     "share_pct": 3.15
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 3656.76,
+     "share_pct": 2.49
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_imports_kusd": 349055.31,
+   "from_india_kusd": 132.05,
+   "india_share_pct": 0.04,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 320542.59,
+     "share_pct": 91.83
+    },
+    {
+     "country": "China",
+     "value_kusd": 18678.94,
+     "share_pct": 5.35
+    },
+    {
+     "country": "Canada",
+     "value_kusd": 3467.89,
+     "share_pct": 0.99
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 1528.75,
+     "share_pct": 0.44
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 945.19,
+     "share_pct": 0.27
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 506.45,
+     "share_pct": 0.15
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 393.14,
+     "share_pct": 0.11
+    },
+    {
+     "country": "Colombia",
+     "value_kusd": 322.11,
+     "share_pct": 0.09
+    }
+   ]
+  },
+  "MDV": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_imports_kusd": 6992.82,
+   "from_india_kusd": 479.11,
+   "india_share_pct": 6.85,
+   "top_sources": [
+    {
+     "country": "Turkey",
+     "value_kusd": 1523.33,
+     "share_pct": 21.78
+    },
+    {
+     "country": "China",
+     "value_kusd": 1323.53,
+     "share_pct": 18.93
+    },
+    {
+     "country": "United Arab Emirates",
+     "value_kusd": 1318.72,
+     "share_pct": 18.86
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 836.1,
+     "share_pct": 11.96
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 590.1,
+     "share_pct": 8.44
+    },
+    {
+     "country": "Sri Lanka",
+     "value_kusd": 485.79,
+     "share_pct": 6.95
+    },
+    {
+     "country": "India",
+     "value_kusd": 479.11,
+     "share_pct": 6.85
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 149.14,
+     "share_pct": 2.13
+    }
+   ]
+  },
+  "LKA": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_imports_kusd": 255.69,
+   "from_india_kusd": 43.94,
+   "india_share_pct": 17.18,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 133.66,
+     "share_pct": 52.27
+    },
+    {
+     "country": "India",
+     "value_kusd": 43.94,
+     "share_pct": 17.18
+    },
+    {
+     "country": "Pakistan",
+     "value_kusd": 33.14,
+     "share_pct": 12.96
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 21.0,
+     "share_pct": 8.21
+    },
+    {
+     "country": "United Arab Emirates",
+     "value_kusd": 10.62,
+     "share_pct": 4.15
+    },
+    {
+     "country": "Singapore",
+     "value_kusd": 3.11,
+     "share_pct": 1.22
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 2.95,
+     "share_pct": 1.15
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 2.56,
+     "share_pct": 1.0
+    }
+   ]
+  }
+ },
+ "481830": {
+  "USA": {
+   "desc": "Tablecloths and serviettes of paper",
+   "world_imports_kusd": 328561.3,
+   "from_india_kusd": 812.7,
+   "india_share_pct": 0.25,
+   "top_sources": [
+    {
+     "country": "Indonesia",
+     "value_kusd": 86229.36,
+     "share_pct": 26.24
+    },
+    {
+     "country": "Canada",
+     "value_kusd": 48510.08,
+     "share_pct": 14.76
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 47744.42,
+     "share_pct": 14.53
+    },
+    {
+     "country": "China",
+     "value_kusd": 42598.17,
+     "share_pct": 12.97
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 40937.99,
+     "share_pct": 12.46
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 20252.67,
+     "share_pct": 6.16
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 13662.97,
+     "share_pct": 4.16
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 6904.67,
+     "share_pct": 2.1
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Tablecloths and serviettes of paper",
+   "world_imports_kusd": 72056.76,
+   "from_india_kusd": 197.8,
+   "india_share_pct": 0.27,
+   "top_sources": [
+    {
+     "country": "Italy",
+     "value_kusd": 21985.62,
+     "share_pct": 30.51
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 14833.81,
+     "share_pct": 20.59
+    },
+    {
+     "country": "China",
+     "value_kusd": 11864.91,
+     "share_pct": 16.47
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 7922.7,
+     "share_pct": 11.0
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 4626.61,
+     "share_pct": 6.42
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 3365.1,
+     "share_pct": 4.67
+    },
+    {
+     "country": "Slovak Republic",
+     "value_kusd": 3221.91,
+     "share_pct": 4.47
+    },
+    {
+     "country": "Ireland",
+     "value_kusd": 883.64,
+     "share_pct": 1.23
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Tablecloths and serviettes of paper",
+   "world_imports_kusd": 154933.45,
+   "from_india_kusd": 8.79,
+   "india_share_pct": 0.01,
+   "top_sources": [
+    {
+     "country": "Poland",
+     "value_kusd": 49425.3,
+     "share_pct": 31.9
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 27001.25,
+     "share_pct": 17.43
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 17855.12,
+     "share_pct": 11.52
+    },
+    {
+     "country": "Slovak Republic",
+     "value_kusd": 13190.18,
+     "share_pct": 8.51
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 12979.35,
+     "share_pct": 8.38
+    },
+    {
+     "country": "France",
+     "value_kusd": 8945.57,
+     "share_pct": 5.77
+    },
+    {
+     "country": "China",
+     "value_kusd": 4792.9,
+     "share_pct": 3.09
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 3909.14,
+     "share_pct": 2.52
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Tablecloths and serviettes of paper",
+   "world_imports_kusd": 34029.94,
+   "from_india_kusd": 15.09,
+   "india_share_pct": 0.04,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 24408.49,
+     "share_pct": 71.73
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 3885.76,
+     "share_pct": 11.42
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 1953.03,
+     "share_pct": 5.74
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 934.47,
+     "share_pct": 2.75
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 629.18,
+     "share_pct": 1.85
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 538.63,
+     "share_pct": 1.58
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 452.47,
+     "share_pct": 1.33
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 447.84,
+     "share_pct": 1.32
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Tablecloths and serviettes of paper",
+   "world_imports_kusd": 67482.12,
+   "from_india_kusd": 21.16,
+   "india_share_pct": 0.03,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 38756.67,
+     "share_pct": 57.43
+    },
+    {
+     "country": "China",
+     "value_kusd": 20257.84,
+     "share_pct": 30.02
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 2801.21,
+     "share_pct": 4.15
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 1072.31,
+     "share_pct": 1.59
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 762.54,
+     "share_pct": 1.13
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 716.68,
+     "share_pct": 1.06
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 615.19,
+     "share_pct": 0.91
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 577.07,
+     "share_pct": 0.86
+    }
+   ]
+  },
+  "ARE": {
+   "error": "no world row"
+  }
+ },
+ "481890": {
+  "USA": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_imports_kusd": 696418.32,
+   "from_india_kusd": 705.99,
+   "india_share_pct": 0.1,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 443101.52,
+     "share_pct": 63.63
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 62513.21,
+     "share_pct": 8.98
+    },
+    {
+     "country": "Canada",
+     "value_kusd": 52378.5,
+     "share_pct": 7.52
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 31084.7,
+     "share_pct": 4.46
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 28527.52,
+     "share_pct": 4.1
+    },
+    {
+     "country": "Dominican Republic",
+     "value_kusd": 22539.7,
+     "share_pct": 3.24
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 15365.52,
+     "share_pct": 2.21
+    },
+    {
+     "country": "Cambodia",
+     "value_kusd": 8283.45,
+     "share_pct": 1.19
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_imports_kusd": 73395.86,
+   "from_india_kusd": 138.23,
+   "india_share_pct": 0.19,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 32398.71,
+     "share_pct": 44.14
+    },
+    {
+     "country": "France",
+     "value_kusd": 9560.82,
+     "share_pct": 13.03
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 6611.53,
+     "share_pct": 9.01
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 6186.79,
+     "share_pct": 8.43
+    },
+    {
+     "country": "Finland",
+     "value_kusd": 4482.94,
+     "share_pct": 6.11
+    },
+    {
+     "country": "United States",
+     "value_kusd": 4404.47,
+     "share_pct": 6.0
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 2115.41,
+     "share_pct": 2.88
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 1118.9,
+     "share_pct": 1.52
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_imports_kusd": 166164.87,
+   "from_india_kusd": 6.13,
+   "india_share_pct": 0.0,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 23560.44,
+     "share_pct": 14.18
+    },
+    {
+     "country": "France",
+     "value_kusd": 21008.11,
+     "share_pct": 12.64
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 19450.06,
+     "share_pct": 11.71
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 18964.39,
+     "share_pct": 11.41
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 16128.17,
+     "share_pct": 9.71
+    },
+    {
+     "country": "United States",
+     "value_kusd": 13168.37,
+     "share_pct": 7.92
+    },
+    {
+     "country": "Finland",
+     "value_kusd": 7842.6,
+     "share_pct": 4.72
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 6187.34,
+     "share_pct": 3.72
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_imports_kusd": 27825.55,
+   "from_india_kusd": 17.09,
+   "india_share_pct": 0.06,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 19961.19,
+     "share_pct": 71.74
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 1722.54,
+     "share_pct": 6.19
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 1387.88,
+     "share_pct": 4.99
+    },
+    {
+     "country": "United States",
+     "value_kusd": 1241.99,
+     "share_pct": 4.46
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 987.96,
+     "share_pct": 3.55
+    },
+    {
+     "country": "Sweden",
+     "value_kusd": 515.13,
+     "share_pct": 1.85
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 490.93,
+     "share_pct": 1.76
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 406.29,
+     "share_pct": 1.46
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_imports_kusd": 75187.38,
+   "from_india_kusd": 35.29,
+   "india_share_pct": 0.05,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 34297.48,
+     "share_pct": 45.62
+    },
+    {
+     "country": "China",
+     "value_kusd": 33507.26,
+     "share_pct": 44.57
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 2431.09,
+     "share_pct": 3.23
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 1775.44,
+     "share_pct": 2.36
+    },
+    {
+     "country": "Colombia",
+     "value_kusd": 553.04,
+     "share_pct": 0.74
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 372.11,
+     "share_pct": 0.49
+    },
+    {
+     "country": "France",
+     "value_kusd": 353.69,
+     "share_pct": 0.47
+    },
+    {
+     "country": "Finland",
+     "value_kusd": 201.23,
+     "share_pct": 0.27
+    }
+   ]
+  },
+  "LKA": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_imports_kusd": 5726.39,
+   "from_india_kusd": 4933.5,
+   "india_share_pct": 86.15,
+   "top_sources": [
+    {
+     "country": "India",
+     "value_kusd": 4933.5,
+     "share_pct": 86.15
+    },
+    {
+     "country": "China",
+     "value_kusd": 312.43,
+     "share_pct": 5.46
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 223.84,
+     "share_pct": 3.91
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 178.68,
+     "share_pct": 3.12
+    },
+    {
+     "country": "United Arab Emirates",
+     "value_kusd": 34.33,
+     "share_pct": 0.6
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 16.82,
+     "share_pct": 0.29
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 5.81,
+     "share_pct": 0.1
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 5.49,
+     "share_pct": 0.1
+    }
+   ]
+  },
+  "MDV": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_imports_kusd": 77.92,
+   "from_india_kusd": 19.7,
+   "india_share_pct": 25.28,
+   "top_sources": [
+    {
+     "country": "Spain",
+     "value_kusd": 53.56,
+     "share_pct": 68.74
+    },
+    {
+     "country": "India",
+     "value_kusd": 19.7,
+     "share_pct": 25.28
+    },
+    {
+     "country": "China",
+     "value_kusd": 4.15,
+     "share_pct": 5.33
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 0.3,
+     "share_pct": 0.39
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 0.09,
+     "share_pct": 0.12
+    },
+    {
+     "country": "Singapore",
+     "value_kusd": 0.08,
+     "share_pct": 0.1
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 0.04,
+     "share_pct": 0.05
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 0.01,
+     "share_pct": 0.01
+    }
+   ]
+  }
+ },
+ "560121": {
+  "USA": {
+   "desc": "Cotton wadding and articles thereof",
+   "world_imports_kusd": 108022.74,
+   "from_india_kusd": 6930.82,
+   "india_share_pct": 6.42,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 35568.75,
+     "share_pct": 32.93
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 30688.86,
+     "share_pct": 28.41
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 25201.81,
+     "share_pct": 23.33
+    },
+    {
+     "country": "India",
+     "value_kusd": 6930.82,
+     "share_pct": 6.42
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 2253.24,
+     "share_pct": 2.09
+    },
+    {
+     "country": "Canada",
+     "value_kusd": 2089.15,
+     "share_pct": 1.93
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 804.08,
+     "share_pct": 0.74
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 794.31,
+     "share_pct": 0.74
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Cotton wadding and articles thereof",
+   "world_imports_kusd": 64726.64,
+   "from_india_kusd": 9241.48,
+   "india_share_pct": 14.28,
+   "top_sources": [
+    {
+     "country": "Italy",
+     "value_kusd": 16703.96,
+     "share_pct": 25.81
+    },
+    {
+     "country": "India",
+     "value_kusd": 9241.48,
+     "share_pct": 14.28
+    },
+    {
+     "country": "Bulgaria",
+     "value_kusd": 8837.96,
+     "share_pct": 13.65
+    },
+    {
+     "country": "China",
+     "value_kusd": 6045.34,
+     "share_pct": 9.34
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 5320.21,
+     "share_pct": 8.22
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 5096.49,
+     "share_pct": 7.87
+    },
+    {
+     "country": "France",
+     "value_kusd": 4750.05,
+     "share_pct": 7.34
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 3636.41,
+     "share_pct": 5.62
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Cotton wadding and articles thereof",
+   "world_imports_kusd": 65532.54,
+   "from_india_kusd": 677.31,
+   "india_share_pct": 1.03,
+   "top_sources": [
+    {
+     "country": "Turkey",
+     "value_kusd": 30815.8,
+     "share_pct": 47.02
+    },
+    {
+     "country": "Bulgaria",
+     "value_kusd": 7147.25,
+     "share_pct": 10.91
+    },
+    {
+     "country": "France",
+     "value_kusd": 6379.18,
+     "share_pct": 9.73
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 5646.1,
+     "share_pct": 8.62
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 4323.18,
+     "share_pct": 6.6
+    },
+    {
+     "country": "China",
+     "value_kusd": 3197.97,
+     "share_pct": 4.88
+    },
+    {
+     "country": "Estonia",
+     "value_kusd": 2809.09,
+     "share_pct": 4.29
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 2293.07,
+     "share_pct": 3.5
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Cotton wadding and articles thereof",
+   "world_imports_kusd": 17564.95,
+   "from_india_kusd": 4520.7,
+   "india_share_pct": 25.74,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 11173.71,
+     "share_pct": 63.61
+    },
+    {
+     "country": "India",
+     "value_kusd": 4520.7,
+     "share_pct": 25.74
+    },
+    {
+     "country": "United States",
+     "value_kusd": 827.19,
+     "share_pct": 4.71
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 530.48,
+     "share_pct": 3.02
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 131.51,
+     "share_pct": 0.75
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 125.86,
+     "share_pct": 0.72
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 107.79,
+     "share_pct": 0.61
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 36.07,
+     "share_pct": 0.21
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Cotton wadding and articles thereof",
+   "world_imports_kusd": 31329.63,
+   "from_india_kusd": 1851.03,
+   "india_share_pct": 5.91,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 17185.63,
+     "share_pct": 54.85
+    },
+    {
+     "country": "China",
+     "value_kusd": 7359.85,
+     "share_pct": 23.49
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 2328.14,
+     "share_pct": 7.43
+    },
+    {
+     "country": "India",
+     "value_kusd": 1851.03,
+     "share_pct": 5.91
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 1419.94,
+     "share_pct": 4.53
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 320.54,
+     "share_pct": 1.02
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 289.81,
+     "share_pct": 0.93
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 239.43,
+     "share_pct": 0.76
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Cotton wadding and articles thereof",
+   "world_imports_kusd": 21052.69,
+   "from_india_kusd": 107.65,
+   "india_share_pct": 0.51,
+   "top_sources": [
+    {
+     "country": "France",
+     "value_kusd": 6749.99,
+     "share_pct": 32.06
+    },
+    {
+     "country": "Estonia",
+     "value_kusd": 5036.44,
+     "share_pct": 23.92
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 3798.99,
+     "share_pct": 18.05
+    },
+    {
+     "country": "Greece",
+     "value_kusd": 985.73,
+     "share_pct": 4.68
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 867.97,
+     "share_pct": 4.12
+    },
+    {
+     "country": "China",
+     "value_kusd": 700.09,
+     "share_pct": 3.33
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 324.15,
+     "share_pct": 1.54
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 317.98,
+     "share_pct": 1.51
+    }
+   ]
+  }
+ },
+ "960810": {
+  "USA": {
+   "desc": "Ball point pens",
+   "world_imports_kusd": 441231.23,
+   "from_india_kusd": 16379.53,
+   "india_share_pct": 3.71,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 163172.96,
+     "share_pct": 36.98
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 128745.37,
+     "share_pct": 29.18
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 77415.59,
+     "share_pct": 17.55
+    },
+    {
+     "country": "India",
+     "value_kusd": 16379.53,
+     "share_pct": 3.71
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 13089.07,
+     "share_pct": 2.97
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 12054.71,
+     "share_pct": 2.73
+    },
+    {
+     "country": "France",
+     "value_kusd": 6187.91,
+     "share_pct": 1.4
+    },
+    {
+     "country": "Tunisia",
+     "value_kusd": 5591.79,
+     "share_pct": 1.27
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Ball point pens",
+   "world_imports_kusd": 103658.76,
+   "from_india_kusd": 3474.9,
+   "india_share_pct": 3.35,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 58322.48,
+     "share_pct": 56.26
+    },
+    {
+     "country": "France",
+     "value_kusd": 13110.3,
+     "share_pct": 12.65
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 10150.45,
+     "share_pct": 9.79
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 5988.76,
+     "share_pct": 5.78
+    },
+    {
+     "country": "India",
+     "value_kusd": 3474.9,
+     "share_pct": 3.35
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 3050.63,
+     "share_pct": 2.94
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 2183.67,
+     "share_pct": 2.11
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 1602.29,
+     "share_pct": 1.55
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Ball point pens",
+   "world_imports_kusd": 187574.47,
+   "from_india_kusd": 3668.35,
+   "india_share_pct": 1.96,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 95856.16,
+     "share_pct": 51.1
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 19949.17,
+     "share_pct": 10.64
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 14546.56,
+     "share_pct": 7.76
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 11001.41,
+     "share_pct": 5.87
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 8705.28,
+     "share_pct": 4.64
+    },
+    {
+     "country": "France",
+     "value_kusd": 7042.14,
+     "share_pct": 3.75
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 6402.39,
+     "share_pct": 3.41
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 6389.28,
+     "share_pct": 3.41
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Ball point pens",
+   "world_imports_kusd": 39804.11,
+   "from_india_kusd": 1499.36,
+   "india_share_pct": 3.77,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 20036.47,
+     "share_pct": 50.34
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 6464.78,
+     "share_pct": 16.24
+    },
+    {
+     "country": "France",
+     "value_kusd": 4409.17,
+     "share_pct": 11.08
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 2179.36,
+     "share_pct": 5.48
+    },
+    {
+     "country": "United States",
+     "value_kusd": 1587.59,
+     "share_pct": 3.99
+    },
+    {
+     "country": "India",
+     "value_kusd": 1499.36,
+     "share_pct": 3.77
+    },
+    {
+     "country": "Tunisia",
+     "value_kusd": 1088.42,
+     "share_pct": 2.73
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 813.2,
+     "share_pct": 2.04
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Ball point pens",
+   "world_imports_kusd": 71640.33,
+   "from_india_kusd": 1896.63,
+   "india_share_pct": 2.65,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 40046.43,
+     "share_pct": 55.9
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 9362.63,
+     "share_pct": 13.07
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 6656.05,
+     "share_pct": 9.29
+    },
+    {
+     "country": "United States",
+     "value_kusd": 6495.78,
+     "share_pct": 9.07
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 2671.27,
+     "share_pct": 3.73
+    },
+    {
+     "country": "India",
+     "value_kusd": 1896.63,
+     "share_pct": 2.65
+    },
+    {
+     "country": "Tunisia",
+     "value_kusd": 1636.32,
+     "share_pct": 2.28
+    },
+    {
+     "country": "France",
+     "value_kusd": 973.32,
+     "share_pct": 1.36
+    }
+   ]
+  },
+  "ARE": {
+   "error": "no world row"
+  }
+ },
+ "491000": {
+  "USA": {
+   "desc": "Calendars of any kind, printed, including calen",
+   "world_imports_kusd": 108327.83,
+   "from_india_kusd": 5381.93,
+   "india_share_pct": 4.97,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 55222.48,
+     "share_pct": 50.98
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 14041.54,
+     "share_pct": 12.96
+    },
+    {
+     "country": "Canada",
+     "value_kusd": 11268.77,
+     "share_pct": 10.4
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 10942.84,
+     "share_pct": 10.1
+    },
+    {
+     "country": "India",
+     "value_kusd": 5381.93,
+     "share_pct": 4.97
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 2483.3,
+     "share_pct": 2.29
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 1877.11,
+     "share_pct": 1.73
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 1292.24,
+     "share_pct": 1.19
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Calendars of any kind, printed, including calen",
+   "world_imports_kusd": 28958.01,
+   "from_india_kusd": 762.5,
+   "india_share_pct": 2.63,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 17122.05,
+     "share_pct": 59.13
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 4925.33,
+     "share_pct": 17.01
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 1035.73,
+     "share_pct": 3.58
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 830.0,
+     "share_pct": 2.87
+    },
+    {
+     "country": "India",
+     "value_kusd": 762.5,
+     "share_pct": 2.63
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 743.01,
+     "share_pct": 2.57
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 612.37,
+     "share_pct": 2.11
+    },
+    {
+     "country": "United States",
+     "value_kusd": 468.44,
+     "share_pct": 1.62
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Calendars of any kind, printed, including calen",
+   "world_imports_kusd": 74166.58,
+   "from_india_kusd": 575.73,
+   "india_share_pct": 0.78,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 18380.11,
+     "share_pct": 24.78
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 16778.29,
+     "share_pct": 22.62
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 10047.51,
+     "share_pct": 13.55
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 7838.92,
+     "share_pct": 10.57
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 3993.38,
+     "share_pct": 5.38
+    },
+    {
+     "country": "Switzerland",
+     "value_kusd": 2996.49,
+     "share_pct": 4.04
+    },
+    {
+     "country": "Hungary",
+     "value_kusd": 2578.68,
+     "share_pct": 3.48
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 2098.61,
+     "share_pct": 2.83
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Calendars of any kind, printed, including calen",
+   "world_imports_kusd": 11119.49,
+   "from_india_kusd": 53.13,
+   "india_share_pct": 0.48,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 6164.45,
+     "share_pct": 55.44
+    },
+    {
+     "country": "New Zealand",
+     "value_kusd": 2083.68,
+     "share_pct": 18.74
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 1200.41,
+     "share_pct": 10.8
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 300.65,
+     "share_pct": 2.7
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 176.19,
+     "share_pct": 1.58
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 173.88,
+     "share_pct": 1.56
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 172.88,
+     "share_pct": 1.55
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 135.08,
+     "share_pct": 1.21
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Calendars of any kind, printed, including calen",
+   "world_imports_kusd": 22368.41,
+   "from_india_kusd": 121.8,
+   "india_share_pct": 0.54,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 10495.55,
+     "share_pct": 46.92
+    },
+    {
+     "country": "United States",
+     "value_kusd": 6902.19,
+     "share_pct": 30.86
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 2242.27,
+     "share_pct": 10.02
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 617.68,
+     "share_pct": 2.76
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 246.53,
+     "share_pct": 1.1
+    },
+    {
+     "country": "Bangladesh",
+     "value_kusd": 242.73,
+     "share_pct": 1.09
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 216.8,
+     "share_pct": 0.97
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 202.84,
+     "share_pct": 0.91
+    }
+   ]
+  }
+ },
+ "120999": {
+  "USA": {
+   "desc": "Other seeds, fruit and spores, of a kind used f",
+   "world_imports_kusd": 15888.73,
+   "from_india_kusd": 1089.42,
+   "india_share_pct": 6.86,
+   "top_sources": [
+    {
+     "country": "Netherlands",
+     "value_kusd": 2631.29,
+     "share_pct": 16.56
+    },
+    {
+     "country": "Israel",
+     "value_kusd": 1402.55,
+     "share_pct": 8.83
+    },
+    {
+     "country": "Tanzania",
+     "value_kusd": 1336.54,
+     "share_pct": 8.41
+    },
+    {
+     "country": "Chile",
+     "value_kusd": 1318.33,
+     "share_pct": 8.3
+    },
+    {
+     "country": "Brazil",
+     "value_kusd": 1313.6,
+     "share_pct": 8.27
+    },
+    {
+     "country": "India",
+     "value_kusd": 1089.42,
+     "share_pct": 6.86
+    },
+    {
+     "country": "China",
+     "value_kusd": 1068.81,
+     "share_pct": 6.73
+    },
+    {
+     "country": "Peru",
+     "value_kusd": 765.64,
+     "share_pct": 4.82
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Other seeds, fruit and spores, of a kind used f",
+   "world_imports_kusd": 9536.7,
+   "from_india_kusd": 220.18,
+   "india_share_pct": 2.31,
+   "top_sources": [
+    {
+     "country": "France",
+     "value_kusd": 1530.89,
+     "share_pct": 16.05
+    },
+    {
+     "country": "China",
+     "value_kusd": 1094.02,
+     "share_pct": 11.47
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 1008.96,
+     "share_pct": 10.58
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 963.81,
+     "share_pct": 10.11
+    },
+    {
+     "country": "United States",
+     "value_kusd": 665.32,
+     "share_pct": 6.98
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 580.95,
+     "share_pct": 6.09
+    },
+    {
+     "country": "New Zealand",
+     "value_kusd": 497.35,
+     "share_pct": 5.22
+    },
+    {
+     "country": "Israel",
+     "value_kusd": 495.81,
+     "share_pct": 5.2
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Other seeds, fruit and spores, of a kind used f",
+   "world_imports_kusd": 26901.41,
+   "from_india_kusd": 292.26,
+   "india_share_pct": 1.09,
+   "top_sources": [
+    {
+     "country": "Poland",
+     "value_kusd": 6839.74,
+     "share_pct": 25.43
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 6223.64,
+     "share_pct": 23.13
+    },
+    {
+     "country": "Austria",
+     "value_kusd": 2380.57,
+     "share_pct": 8.85
+    },
+    {
+     "country": "Hungary",
+     "value_kusd": 2299.23,
+     "share_pct": 8.55
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 1105.87,
+     "share_pct": 4.11
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 1002.79,
+     "share_pct": 3.73
+    },
+    {
+     "country": "France",
+     "value_kusd": 910.51,
+     "share_pct": 3.38
+    },
+    {
+     "country": "United States",
+     "value_kusd": 638.0,
+     "share_pct": 2.37
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Other seeds, fruit and spores, of a kind used f",
+   "world_imports_kusd": 22436.29,
+   "from_india_kusd": 1252.11,
+   "india_share_pct": 5.58,
+   "top_sources": [
+    {
+     "country": "Honduras",
+     "value_kusd": 4602.39,
+     "share_pct": 20.51
+    },
+    {
+     "country": "Peru",
+     "value_kusd": 3410.77,
+     "share_pct": 15.2
+    },
+    {
+     "country": "Guatemala",
+     "value_kusd": 2162.75,
+     "share_pct": 9.64
+    },
+    {
+     "country": "United States",
+     "value_kusd": 1664.69,
+     "share_pct": 7.42
+    },
+    {
+     "country": "Kenya",
+     "value_kusd": 1467.35,
+     "share_pct": 6.54
+    },
+    {
+     "country": "New Zealand",
+     "value_kusd": 1449.17,
+     "share_pct": 6.46
+    },
+    {
+     "country": "Chile",
+     "value_kusd": 1372.72,
+     "share_pct": 6.12
+    },
+    {
+     "country": "India",
+     "value_kusd": 1252.11,
+     "share_pct": 5.58
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Other seeds, fruit and spores, of a kind used f",
+   "world_imports_kusd": 2453.46,
+   "from_india_kusd": 3.06,
+   "india_share_pct": 0.12,
+   "top_sources": [
+    {
+     "country": "United States",
+     "value_kusd": 1515.33,
+     "share_pct": 61.76
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 379.77,
+     "share_pct": 15.48
+    },
+    {
+     "country": "Tanzania",
+     "value_kusd": 241.74,
+     "share_pct": 9.85
+    },
+    {
+     "country": "China",
+     "value_kusd": 148.59,
+     "share_pct": 6.06
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 66.58,
+     "share_pct": 2.71
+    },
+    {
+     "country": "Chile",
+     "value_kusd": 26.3,
+     "share_pct": 1.07
+    },
+    {
+     "country": "Costa Rica",
+     "value_kusd": 19.11,
+     "share_pct": 0.78
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 7.37,
+     "share_pct": 0.3
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Other seeds, fruit and spores, of a kind used f",
+   "world_imports_kusd": 33379.11,
+   "from_india_kusd": 99.73,
+   "india_share_pct": 0.3,
+   "top_sources": [
+    {
+     "country": "Guatemala",
+     "value_kusd": 4681.96,
+     "share_pct": 14.03
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 4394.96,
+     "share_pct": 13.17
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 4184.58,
+     "share_pct": 12.54
+    },
+    {
+     "country": "United States",
+     "value_kusd": 2994.73,
+     "share_pct": 8.97
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 2964.65,
+     "share_pct": 8.88
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 1528.08,
+     "share_pct": 4.58
+    },
+    {
+     "country": "United Kingdom",
+     "value_kusd": 1399.04,
+     "share_pct": 4.19
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 1326.12,
+     "share_pct": 3.97
+    }
+   ]
+  }
+ },
+ "4419": {
+  "USA": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_imports_kusd": 447163.28,
+   "from_india_kusd": 88388.38,
+   "india_share_pct": 19.77,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 265297.6,
+     "share_pct": 59.33
+    },
+    {
+     "country": "India",
+     "value_kusd": 88388.38,
+     "share_pct": 19.77
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 28843.99,
+     "share_pct": 6.45
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 13022.99,
+     "share_pct": 2.91
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 12515.06,
+     "share_pct": 2.8
+    },
+    {
+     "country": "Tunisia",
+     "value_kusd": 6830.37,
+     "share_pct": 1.53
+    },
+    {
+     "country": "Canada",
+     "value_kusd": 6042.72,
+     "share_pct": 1.35
+    },
+    {
+     "country": "Philippines",
+     "value_kusd": 3834.59,
+     "share_pct": 0.86
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_imports_kusd": 98399.19,
+   "from_india_kusd": 8763.68,
+   "india_share_pct": 8.91,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 68420.53,
+     "share_pct": 69.53
+    },
+    {
+     "country": "India",
+     "value_kusd": 8763.68,
+     "share_pct": 8.91
+    },
+    {
+     "country": "Ireland",
+     "value_kusd": 3890.35,
+     "share_pct": 3.95
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 3725.35,
+     "share_pct": 3.79
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 2533.99,
+     "share_pct": 2.58
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 2208.95,
+     "share_pct": 2.24
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 1224.7,
+     "share_pct": 1.24
+    },
+    {
+     "country": "Tunisia",
+     "value_kusd": 811.97,
+     "share_pct": 0.83
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_imports_kusd": 176629.3,
+   "from_india_kusd": 10386.03,
+   "india_share_pct": 5.88,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 112226.29,
+     "share_pct": 63.54
+    },
+    {
+     "country": "India",
+     "value_kusd": 10386.03,
+     "share_pct": 5.88
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 9667.73,
+     "share_pct": 5.47
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 7757.43,
+     "share_pct": 4.39
+    },
+    {
+     "country": "Tunisia",
+     "value_kusd": 4732.75,
+     "share_pct": 2.68
+    },
+    {
+     "country": "Romania",
+     "value_kusd": 4085.31,
+     "share_pct": 2.31
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 4020.18,
+     "share_pct": 2.28
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 3800.27,
+     "share_pct": 2.15
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_imports_kusd": 59903.35,
+   "from_india_kusd": 6277.04,
+   "india_share_pct": 10.48,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 45148.2,
+     "share_pct": 75.37
+    },
+    {
+     "country": "India",
+     "value_kusd": 6277.04,
+     "share_pct": 10.48
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 2713.29,
+     "share_pct": 4.53
+    },
+    {
+     "country": "New Zealand",
+     "value_kusd": 2300.57,
+     "share_pct": 3.84
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 1859.19,
+     "share_pct": 3.1
+    },
+    {
+     "country": "United States",
+     "value_kusd": 245.84,
+     "share_pct": 0.41
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 175.41,
+     "share_pct": 0.29
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 167.32,
+     "share_pct": 0.28
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_imports_kusd": 71701.52,
+   "from_india_kusd": 6744.68,
+   "india_share_pct": 9.41,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 50541.59,
+     "share_pct": 70.49
+    },
+    {
+     "country": "India",
+     "value_kusd": 6744.68,
+     "share_pct": 9.41
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 2760.12,
+     "share_pct": 3.85
+    },
+    {
+     "country": "United States",
+     "value_kusd": 2703.88,
+     "share_pct": 3.77
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 2275.35,
+     "share_pct": 3.17
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 2235.53,
+     "share_pct": 3.12
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 587.14,
+     "share_pct": 0.82
+    },
+    {
+     "country": "Tunisia",
+     "value_kusd": 557.14,
+     "share_pct": 0.78
+    }
+   ]
+  },
+  "NLD": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_imports_kusd": 92297.25,
+   "from_india_kusd": 5588.58,
+   "india_share_pct": 6.05,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 52549.91,
+     "share_pct": 56.94
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 9799.08,
+     "share_pct": 10.62
+    },
+    {
+     "country": "India",
+     "value_kusd": 5588.58,
+     "share_pct": 6.05
+    },
+    {
+     "country": "Belgium",
+     "value_kusd": 5098.66,
+     "share_pct": 5.52
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 3939.31,
+     "share_pct": 4.27
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 2091.72,
+     "share_pct": 2.27
+    },
+    {
+     "country": "Romania",
+     "value_kusd": 1705.11,
+     "share_pct": 1.85
+    },
+    {
+     "country": "France",
+     "value_kusd": 1520.98,
+     "share_pct": 1.65
+    }
+   ]
+  },
+  "FRA": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_imports_kusd": 118463.87,
+   "from_india_kusd": 9221.08,
+   "india_share_pct": 7.78,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 72070.01,
+     "share_pct": 60.84
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 12785.55,
+     "share_pct": 10.79
+    },
+    {
+     "country": "India",
+     "value_kusd": 9221.08,
+     "share_pct": 7.78
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 3520.2,
+     "share_pct": 2.97
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 3439.32,
+     "share_pct": 2.9
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 1619.5,
+     "share_pct": 1.37
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 1606.19,
+     "share_pct": 1.36
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 1482.65,
+     "share_pct": 1.25
+    }
+   ]
+  }
+ },
+ "961700": {
+  "USA": {
+   "desc": "Vacuum flasks/vacuum vessels complete w/cases;",
+   "world_imports_kusd": 1470016.07,
+   "from_india_kusd": 467.74,
+   "india_share_pct": 0.03,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 1298276.51,
+     "share_pct": 88.32
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 68652.77,
+     "share_pct": 4.67
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 68149.42,
+     "share_pct": 4.64
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 19511.59,
+     "share_pct": 1.33
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 5249.98,
+     "share_pct": 0.36
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 3998.61,
+     "share_pct": 0.27
+    },
+    {
+     "country": "Macao",
+     "value_kusd": 1084.05,
+     "share_pct": 0.07
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 589.22,
+     "share_pct": 0.04
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Vacuum flasks/vacuum vessels complete w/cases;",
+   "world_imports_kusd": 179923.13,
+   "from_india_kusd": 204.31,
+   "india_share_pct": 0.11,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 166008.58,
+     "share_pct": 92.27
+    },
+    {
+     "country": "United States",
+     "value_kusd": 6870.89,
+     "share_pct": 3.82
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 1018.68,
+     "share_pct": 0.57
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 941.19,
+     "share_pct": 0.52
+    },
+    {
+     "country": "Spain",
+     "value_kusd": 796.3,
+     "share_pct": 0.44
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 724.97,
+     "share_pct": 0.4
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 714.11,
+     "share_pct": 0.4
+    },
+    {
+     "country": "Ireland",
+     "value_kusd": 507.69,
+     "share_pct": 0.28
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Vacuum flasks/vacuum vessels complete w/cases;",
+   "world_imports_kusd": 237582.14,
+   "from_india_kusd": 760.82,
+   "india_share_pct": 0.32,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 200170.2,
+     "share_pct": 84.25
+    },
+    {
+     "country": "United States",
+     "value_kusd": 9033.21,
+     "share_pct": 3.8
+    },
+    {
+     "country": "Netherlands",
+     "value_kusd": 8614.66,
+     "share_pct": 3.63
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 4265.51,
+     "share_pct": 1.8
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 3968.47,
+     "share_pct": 1.67
+    },
+    {
+     "country": "Denmark",
+     "value_kusd": 1128.12,
+     "share_pct": 0.47
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 1095.4,
+     "share_pct": 0.46
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 909.91,
+     "share_pct": 0.38
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Vacuum flasks/vacuum vessels complete w/cases;",
+   "world_imports_kusd": 146050.82,
+   "from_india_kusd": 181.64,
+   "india_share_pct": 0.12,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 142491.54,
+     "share_pct": 97.56
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 1444.42,
+     "share_pct": 0.99
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 406.37,
+     "share_pct": 0.28
+    },
+    {
+     "country": "New Zealand",
+     "value_kusd": 290.74,
+     "share_pct": 0.2
+    },
+    {
+     "country": "United States",
+     "value_kusd": 286.68,
+     "share_pct": 0.2
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 280.57,
+     "share_pct": 0.19
+    },
+    {
+     "country": "India",
+     "value_kusd": 181.64,
+     "share_pct": 0.12
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 106.68,
+     "share_pct": 0.07
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Vacuum flasks/vacuum vessels complete w/cases;",
+   "world_imports_kusd": 217838.29,
+   "from_india_kusd": 156.89,
+   "india_share_pct": 0.07,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 209308.96,
+     "share_pct": 96.08
+    },
+    {
+     "country": "United States",
+     "value_kusd": 3172.84,
+     "share_pct": 1.46
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 2139.79,
+     "share_pct": 0.98
+    },
+    {
+     "country": "Malaysia",
+     "value_kusd": 1105.75,
+     "share_pct": 0.51
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 914.71,
+     "share_pct": 0.42
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 492.44,
+     "share_pct": 0.23
+    },
+    {
+     "country": "Hong Kong, China",
+     "value_kusd": 158.55,
+     "share_pct": 0.07
+    },
+    {
+     "country": "India",
+     "value_kusd": 156.89,
+     "share_pct": 0.07
+    }
+   ]
+  },
+  "ARE": {
+   "error": "no world row"
+  },
+  "SAU": {
+   "desc": "Vacuum flasks/vacuum vessels complete w/cases;",
+   "world_imports_kusd": 146829.35,
+   "from_india_kusd": 1197.22,
+   "india_share_pct": 0.82,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 131714.78,
+     "share_pct": 89.71
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 7039.96,
+     "share_pct": 4.79
+    },
+    {
+     "country": "United States",
+     "value_kusd": 1800.13,
+     "share_pct": 1.23
+    },
+    {
+     "country": "Japan",
+     "value_kusd": 1310.65,
+     "share_pct": 0.89
+    },
+    {
+     "country": "India",
+     "value_kusd": 1197.22,
+     "share_pct": 0.82
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 1080.72,
+     "share_pct": 0.74
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 562.41,
+     "share_pct": 0.38
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 491.98,
+     "share_pct": 0.34
+    }
+   ]
+  }
+ },
+ "732393": {
+  "USA": {
+   "desc": "Table, kitchen or oth household art&parts there",
+   "world_imports_kusd": 1631281.34,
+   "from_india_kusd": 150667.31,
+   "india_share_pct": 9.24,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 1278032.83,
+     "share_pct": 78.35
+    },
+    {
+     "country": "India",
+     "value_kusd": 150667.31,
+     "share_pct": 9.24
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 53815.7,
+     "share_pct": 3.3
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 36253.7,
+     "share_pct": 2.22
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 29925.56,
+     "share_pct": 1.83
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 24371.04,
+     "share_pct": 1.49
+    },
+    {
+     "country": "Brazil",
+     "value_kusd": 9503.39,
+     "share_pct": 0.58
+    },
+    {
+     "country": "Mexico",
+     "value_kusd": 6330.52,
+     "share_pct": 0.39
+    }
+   ]
+  },
+  "GBR": {
+   "desc": "Table, kitchen or oth household art&parts there",
+   "world_imports_kusd": 268663.4,
+   "from_india_kusd": 18424.92,
+   "india_share_pct": 6.86,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 213060.34,
+     "share_pct": 79.3
+    },
+    {
+     "country": "India",
+     "value_kusd": 18424.92,
+     "share_pct": 6.86
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 4506.81,
+     "share_pct": 1.68
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 3536.13,
+     "share_pct": 1.32
+    },
+    {
+     "country": "France",
+     "value_kusd": 3322.75,
+     "share_pct": 1.24
+    },
+    {
+     "country": "United States",
+     "value_kusd": 3266.59,
+     "share_pct": 1.22
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 3142.89,
+     "share_pct": 1.17
+    },
+    {
+     "country": "Portugal",
+     "value_kusd": 2284.92,
+     "share_pct": 0.85
+    }
+   ]
+  },
+  "DEU": {
+   "desc": "Table, kitchen or oth household art&parts there",
+   "world_imports_kusd": 704785.42,
+   "from_india_kusd": 24373.29,
+   "india_share_pct": 3.46,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 508766.16,
+     "share_pct": 72.19
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 42162.34,
+     "share_pct": 5.98
+    },
+    {
+     "country": "India",
+     "value_kusd": 24373.29,
+     "share_pct": 3.46
+    },
+    {
+     "country": "France",
+     "value_kusd": 23083.01,
+     "share_pct": 3.28
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 17286.33,
+     "share_pct": 2.45
+    },
+    {
+     "country": "Poland",
+     "value_kusd": 16231.07,
+     "share_pct": 2.3
+    },
+    {
+     "country": "Turkey",
+     "value_kusd": 15882.61,
+     "share_pct": 2.25
+    },
+    {
+     "country": "Czech Republic",
+     "value_kusd": 8285.18,
+     "share_pct": 1.18
+    }
+   ]
+  },
+  "AUS": {
+   "desc": "Table, kitchen or oth household art&parts there",
+   "world_imports_kusd": 157863.03,
+   "from_india_kusd": 12146.3,
+   "india_share_pct": 7.69,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 126889.79,
+     "share_pct": 80.38
+    },
+    {
+     "country": "India",
+     "value_kusd": 12146.3,
+     "share_pct": 7.69
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 6070.29,
+     "share_pct": 3.85
+    },
+    {
+     "country": "United States",
+     "value_kusd": 2822.95,
+     "share_pct": 1.79
+    },
+    {
+     "country": "Thailand",
+     "value_kusd": 1841.29,
+     "share_pct": 1.17
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 1719.07,
+     "share_pct": 1.09
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 776.87,
+     "share_pct": 0.49
+    },
+    {
+     "country": "Indonesia",
+     "value_kusd": 620.85,
+     "share_pct": 0.39
+    }
+   ]
+  },
+  "CAN": {
+   "desc": "Table, kitchen or oth household art&parts there",
+   "world_imports_kusd": 240929.02,
+   "from_india_kusd": 14558.59,
+   "india_share_pct": 6.04,
+   "top_sources": [
+    {
+     "country": "China",
+     "value_kusd": 188438.2,
+     "share_pct": 78.21
+    },
+    {
+     "country": "United States",
+     "value_kusd": 15177.54,
+     "share_pct": 6.3
+    },
+    {
+     "country": "India",
+     "value_kusd": 14558.59,
+     "share_pct": 6.04
+    },
+    {
+     "country": "Italy",
+     "value_kusd": 4168.97,
+     "share_pct": 1.73
+    },
+    {
+     "country": "Vietnam",
+     "value_kusd": 3254.79,
+     "share_pct": 1.35
+    },
+    {
+     "country": "Other Asia, nes",
+     "value_kusd": 3174.09,
+     "share_pct": 1.32
+    },
+    {
+     "country": "Germany",
+     "value_kusd": 2612.45,
+     "share_pct": 1.08
+    },
+    {
+     "country": "Korea, Rep.",
+     "value_kusd": 1408.61,
+     "share_pct": 0.58
+    }
+   ]
+  },
+  "ARE": {
+   "error": "no world row"
+  }
+ }
+}

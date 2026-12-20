@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RUDHO Sustainable Living — Global Export Demand &amp; Product Movement Intelligence (All Products × 10 Countries, Dec 2026)</title>
+  <style>
+    :root {
+      --emerald-950: #072a1c;
+      --emerald-900: #0b3b26;
+      --emerald-800: #0f4c31;
+      --emerald-700: #15803d;
+      --emerald-100: #dcfce7;
+      --emerald-50: #f0fdf4;
+
+      --amber-700: #b45309;
+      --amber-600: #d97706;
+      --amber-100: #fef3c7;
+      --amber-50: #fffbeb;
+
+      --blue-700: #1d4ed8;
+      --blue-100: #dbeafe;
+      --blue-50: #eff6ff;
+
+      --orange-700: #c2410c;
+      --orange-100: #ffedd5;
+      --orange-50: #fff7ed;
+
+      --red-700: #b91c1c;
+      --red-100: #fee2e2;
+      --red-50: #fef2f2;
+
+      --slate-950: #0f172a;
+      --slate-900: #1e293b;
+      --slate-700: #334155;
+      --slate-500: #64748b;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --bg: #f4f6f8;
+      --white: #ffffff;
+
+      --radius: 14px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow: 0 6px 20px rgba(7, 42, 28, 0.08);
+      --shadow-lg: 0 12px 30px rgba(7, 42, 28, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--slate-900);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 56px;
+    }
+
+    .container { width: 100%; max-width: 1320px; margin: 0 auto; }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, var(--emerald-950) 0%, var(--emerald-900) 55%, var(--emerald-800) 100%);
+      color: #ffffff;
+      padding: 20px 16px 18px;
+      border-bottom: 3px solid var(--amber-600);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .hero h1 {
+      font-size: 1.28rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .hero .subtitle {
+      font-size: 0.82rem;
+      color: #a7f3d0;
+      margin-top: 3px;
+    }
+
+    .evidence-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 0.74rem;
+      color: #e2e8f0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.69rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      vertical-align: middle;
+    }
+    .tag-v { background: var(--emerald-100); color: var(--emerald-700); }
+    .tag-c { background: var(--blue-100); color: var(--blue-700); }
+    .tag-e { background: var(--amber-100); color: var(--amber-700); }
+    .tag-u { background: var(--red-100); color: var(--red-700); }
+    .tag-proxy { background: #e0e7ff; color: #3730a3; }
+    .tag-eco { background: #ccfbf1; color: #0f766e; }
+
+    /* Sticky Tabs */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: var(--white);
+      border-bottom: 1px solid var(--slate-200);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 10px 16px;
+      scrollbar-width: none;
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      flex: 0 0 auto;
+      border: 1px solid var(--slate-200);
+      background: var(--slate-100);
+      color: var(--slate-700);
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      white-space: nowrap;
+    }
+    .tab-btn:hover { background: var(--emerald-50); color: var(--emerald-800); border-color: var(--emerald-700); }
+    .tab-btn.active { background: var(--emerald-900); color: #ffffff; border-color: var(--emerald-900); }
+
+    main { padding: 18px 16px; }
+    .tab-panel { display: none; animation: fadeIn 0.2s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Cards & KPIs */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .kpi-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-top: 4px solid var(--emerald-700);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-card.amber { border-top-color: var(--amber-700); }
+    .kpi-card.red { border-top-color: var(--red-700); }
+    .kpi-card.blue { border-top-color: var(--blue-700); }
+
+    .kpi-label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--slate-500);
+    }
+    .kpi-value {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--slate-950);
+      margin: 4px 0 3px;
+    }
+    .kpi-note { font-size: 0.78rem; color: var(--slate-700); }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .card-title { font-size: 1.04rem; font-weight: 800; color: var(--emerald-900); }
+    .card-sub { font-size: 0.81rem; color: var(--slate-500); }
+
+    /* Filter Toolbar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .pill-group { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .pill-btn {
+      border: 1px solid var(--slate-300);
+      background: var(--white);
+      color: var(--slate-700);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill-btn:hover { border-color: var(--emerald-800); color: var(--emerald-900); }
+    .pill-btn.active { background: var(--emerald-900); color: #ffffff; border-color: var(--emerald-900); }
+
+    .search-input {
+      flex: 1 1 220px;
+      max-width: 340px;
+      padding: 8px 12px;
+      border: 1px solid var(--slate-300);
+      border-radius: 9px;
+      font-size: 0.84rem;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--emerald-800); box-shadow: 0 0 0 3px rgba(15, 76, 49, 0.12); }
+
+    /* Matrix Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 10px;
+      border: 1px solid var(--slate-200);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.81rem;
+    }
+
+    thead th {
+      background: var(--emerald-900);
+      color: #ffffff;
+      padding: 10px 8px;
+      text-align: left;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    tbody td {
+      padding: 7px 6px;
+      border-bottom: 1px solid var(--slate-200);
+      vertical-align: middle;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+
+    /* Sticky first column for matrix */
+    .matrix-table { min-width: 1080px; }
+    .matrix-table th:first-child,
+    .matrix-table td:first-child {
+      position: sticky;
+      left: 0;
+      z-index: 5;
+      min-width: 235px;
+      max-width: 260px;
+      box-shadow: 2px 0 6px rgba(15, 23, 42, 0.06);
+    }
+    .matrix-table th:first-child { background: var(--emerald-950); z-index: 6; }
+    .matrix-table td:first-child { background: #ffffff; }
+
+    .prod-name { font-weight: 800; color: var(--slate-950); font-size: 0.8rem; line-height: 1.25; }
+    .prod-meta { font-size: 0.7rem; color: var(--slate-500); margin-top: 2px; }
+
+    .hm-cell {
+      border-radius: 8px;
+      padding: 7px 6px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 0.71rem;
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.15s ease;
+      border: 1px solid transparent;
+      user-select: none;
+    }
+    .hm-cell:hover { transform: translateY(-1px); box-shadow: 0 3px 8px rgba(15, 23, 42, 0.12); }
+    .hm-cell.selected { outline: 2.5px solid var(--slate-950); outline-offset: 1px; }
+    .hm-cell.dimmed { opacity: 0.16; }
+
+    .st-fast { background: var(--emerald-100); color: var(--emerald-700); border-color: #86efac; }
+    .st-niche { background: var(--blue-100); color: var(--blue-700); border-color: #93c5fd; }
+    .st-caution { background: var(--orange-100); color: var(--orange-700); border-color: #fdba74; }
+    .st-blocked { background: var(--red-100); color: var(--red-700); border-color: #fca5a5; }
+
+    /* Inspector Drawer */
+    .inspector {
+      margin-top: 16px;
+      border: 1px solid var(--slate-200);
+      border-left: 5px solid var(--emerald-700);
+      border-radius: 12px;
+      background: #f8fafc;
+      padding: 16px;
+    }
+    .inspector.st-niche-b { border-left-color: var(--blue-700); }
+    .inspector.st-caution-b { border-left-color: var(--orange-700); }
+    .inspector.st-blocked-b { border-left-color: var(--red-700); }
+
+    .insp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .insp-box {
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+      border-radius: 10px;
+      padding: 11px 12px;
+      font-size: 0.81rem;
+    }
+    .insp-box h4 {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--slate-500);
+      margin-bottom: 5px;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .b-fast { background: var(--emerald-100); color: var(--emerald-700); }
+    .b-niche { background: var(--blue-100); color: var(--blue-700); }
+    .b-caution { background: var(--orange-100); color: var(--orange-700); }
+    .b-blocked { background: var(--red-100); color: var(--red-700); }
+    .b-amber { background: var(--amber-100); color: var(--amber-700); }
+
+    /* SVG Charts */
+    .svg-box {
+      width: 100%;
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+    .svg-box svg { display: block; width: 100%; height: auto; }
+
+    .toggle-group {
+      display: inline-flex;
+      background: var(--slate-100);
+      padding: 3px;
+      border-radius: 9px;
+      border: 1px solid var(--slate-200);
+      gap: 3px;
+    }
+    .toggle-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 11px;
+      border-radius: 7px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--slate-700);
+      cursor: pointer;
+    }
+    .toggle-btn.active { background: var(--emerald-900); color: #ffffff; }
+
+    /* Playbooks */
+    .playbook-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .pb-card {
+      background: #f8fafc;
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 0.83rem;
+    }
+    .pb-card h4 {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--emerald-900);
+      margin-bottom: 8px;
+    }
+    .pb-card ul { padding-left: 18px; }
+    .pb-card li { margin-bottom: 5px; }
+
+    /* Sortable Master Table */
+    .sort-th { cursor: pointer; user-select: none; }
+    .sort-th:hover { background: var(--emerald-800); }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 1.06rem; }
+      .card { padding: 14px; }
+      .matrix-table th:first-child,
+      .matrix-table td:first-child { min-width: 175px; max-width: 190px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <h1>RUDHO Sustainable Living — Global Export Demand &amp; Product Movement Intelligence</h1>
+          <div class="subtitle">All 11 Product Families &times; 10 Global Markets &bull; Salem, Tamil Nadu, India &bull; Verified as of Dec 17, 2026</div>
+        </div>
+        <span class="badge b-amber" style="font-size:0.75rem;padding:6px 12px;">EXECUTIVE INTELLIGENCE BRIEF</span>
+      </div>
+      <div class="evidence-legend">
+        <strong>Evidence Tags:</strong>
+        <span><span class="tag tag-v">[V]</span> Verified Primary Source</span>
+        <span><span class="tag tag-c">[C]</span> Calculated</span>
+        <span><span class="tag tag-e">[E]</span> Estimate</span>
+        <span><span class="tag tag-u">[U]</span> Unknown / Paywalled</span>
+        <span>&bull;</span>
+        <span><span class="tag tag-proxy">HS Proxy</span> Conventional + Eco Trade Line</span>
+        <span><span class="tag tag-eco">Eco Segment</span> Niche / Sustainable Sub-Segment</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation -->
+  <nav class="nav-wrap" aria-label="Dashboard tabs">
+    <div class="container">
+      <div class="nav-tabs" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-heatmap">1. Global Movement Heatmap (11 &times; 10)</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-strength">2. India vs. China/Vietnam Analytics</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-playbooks">3. 10-Country Market Playbooks</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-audit">4. Master Register &amp; Evidence Log</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ==================== TAB 1: GLOBAL HEATMAP ==================== -->
+    <section id="tab-heatmap" class="tab-panel active" role="tabpanel">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">India's #2/#3 World Export Lines in RUDHO <span class="tag tag-v">[V]</span></div>
+          <div class="kpi-value">4 Global Powerhouse Lines</div>
+          <div class="kpi-note">Towels 63.02 (#3, $2.68B) &bull; Wood Kitchen 44.19 (#2, $156M) &bull; Basket/Loofah 46.02 (#3, $114M) &bull; Copper 74.18 (#3, $67.8M) <span class="tag tag-proxy">HS Proxy</span></div>
+        </div>
+        <div class="kpi-card blue">
+          <div class="kpi-label">Safest Fast-Mover Corridors (Dec 2026) <span class="tag tag-v">[V]</span></div>
+          <div class="kpi-value">UK &middot; Australia &middot; Germany</div>
+          <div class="kpi-note">UK CETA (0% est.) &bull; AU ECTA (0% Copper/Coir/Towels) &bull; Germany (EU #1 Wood Comb &amp; Eco Wholesale)</div>
+        </div>
+        <div class="kpi-card red">
+          <div class="kpi-label">Major Capital Traps Flagged <span class="tag tag-v">[V]</span></div>
+          <div class="kpi-value">4 Instant Killers</div>
+          <div class="kpi-note">US Copper 53% Tariff &bull; US Oral Care $13,785/yr FDA Fee &bull; Seed Quarantine &bull; Tissue Air-Freight</div>
+        </div>
+        <div class="kpi-card amber">
+          <div class="kpi-label">Active Matrix Coverage <span class="tag tag-c">[C]</span></div>
+          <div class="kpi-value">110 Product–Country Pairs</div>
+          <div class="kpi-note">11 RUDHO Product Families &times; 10 Global Markets. Click any cell below for full trade &amp; duty breakdown.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Global Product &times; Country Movement Matrix</h2>
+            <p class="card-sub">Click any cell to open the Inspector Drawer with verified demand signals, Dec 2026 duties, rivals, and entry channel.</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="pill-group" id="hmStatusFilter">
+            <button class="pill-btn active" data-status="all">All (110)</button>
+            <button class="pill-btn" data-status="fast">Fast Mover</button>
+            <button class="pill-btn" data-status="niche">Niche &amp; Bundle</button>
+            <button class="pill-btn" data-status="caution">Caution</button>
+            <button class="pill-btn" data-status="blocked">Blocked / Kill</button>
+          </div>
+          <input type="text" id="hmSearch" class="search-input" placeholder="Search product, HS code, or country..." />
+        </div>
+
+        <div class="table-wrap">
+          <table class="matrix-table" id="matrixTable"></table>
+        </div>
+
+        <div id="cellInspector" class="inspector"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: INDIA VS CHINA/VIETNAM ANALYTICS ==================== -->
+    <section id="tab-strength" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">India's Verified Global Export Value vs. Main Rival <span class="tag tag-v">[V]</span> <span class="tag tag-proxy">HS Proxy</span></h2>
+            <p class="card-sub">OEC 2024 &amp; Coir Board FY26 data. Reveals where India holds a #2/#3 global moat vs. where India is a net importer.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <div class="toggle-group" id="scaleToggle">
+              <button class="toggle-btn active" data-scale="log">Log Scale</button>
+              <button class="toggle-btn" data-scale="linear">Linear Scale</button>
+            </div>
+            <div class="toggle-group" id="rivalToggle">
+              <button class="toggle-btn active" data-rival="both">India vs. Main Rival</button>
+              <button class="toggle-btn" data-rival="india">India Only</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="svg-box">
+          <svg id="exportBarSvg" viewBox="0 0 820 430" role="img" aria-label="India Export Value vs Main Rival"></svg>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Freight Density vs. Export Margin Quadrant <span class="tag tag-c">[C]</span> <span class="tag tag-e">[E]</span></h2>
+            <p class="card-sub">Products in the top-right ship high value per cubic meter (CBM); bottom-left products pay ocean/air freight to ship "expensive air".</p>
+          </div>
+        </div>
+        <div class="svg-box">
+          <svg id="densitySvg" viewBox="0 0 820 340" role="img" aria-label="Freight Density vs Margin Quadrant"></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: 10-COUNTRY MARKET PLAYBOOKS ==================== -->
+    <section id="tab-playbooks" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Country-by-Country Market Playbooks (10 Markets)</h2>
+            <p class="card-sub">Select a destination market to view FTA status, port routing from Salem/Tuticorin, fast movers, and payment/compliance rules.</p>
+          </div>
+        </div>
+
+        <div class="pill-group" id="countryPills" style="margin-bottom:16px;"></div>
+        <div id="playbookView"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: MASTER REGISTER & EVIDENCE LOG ==================== -->
+    <section id="tab-audit" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Master Product Movement Register (All 11 Families)</h2>
+            <p class="card-sub">Click any column header to sort. Red badges highlight mandatory HS code fixes before filing shipping bills.</p>
+          </div>
+          <input type="text" id="masterSearch" class="search-input" placeholder="Filter by product, HS code, or tier..." />
+        </div>
+        <div class="table-wrap">
+          <table id="masterTable" style="min-width:960px;"></table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Sources Opened <span class="tag tag-v">[V]</span></h2>
+            <p class="card-sub">Primary official and public trade datasets verified for this Dec 17, 2026 intelligence brief.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table style="min-width:760px;">
+            <thead>
+              <tr>
+                <th>Source</th>
+                <th>Category / Data Type</th>
+                <th>Key Verified Facts Extracted</th>
+                <th>Paywalled?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>OEC (Observatory of Economic Complexity) 2024</strong></td><td><span class="tag tag-proxy">HS Proxy</span> Global Trade</td><td>India export value, world rank &amp; net balance for HS 63.02 ($2.68B #3), 44.19 ($156M #2), 96.03 ($151M #13), 46.02 ($114M #3), 74.18 ($67.8M #3), 48.18 ($14.2M #57, net importer), 96.15.11 ($5.03M, net importer).</td><td>No (Public)</td></tr>
+              <tr><td><strong>Coir Board / Min. of MSME / IBEF</strong></td><td><span class="tag tag-proxy">HS Proxy</span> Coir Sector</td><td>India coir exports $748M FY26 ($434M FY25); 79.5% cocopeat; +86% value vs +30% volume growth (price-driven warning).</td><td>No (Public)</td></tr>
+              <tr><td><strong>Volza Public Shipment Summaries</strong></td><td><span class="tag tag-eco">Eco Segment</span> Shipments</td><td>Directional shipment counts for India copper tongue cleaners, bamboo toothbrushes, and natural loofah.</td><td>Partial (Names Masked)</td></tr>
+              <tr><td><strong>US FDA MDUFA FY2027 Fee Schedule</strong></td><td>US Medical Device Reg.</td><td>Manual toothbrushes &amp; tongue scrapers (21 CFR 872.6855) Class I devices; $13,785/yr foreign establishment fee (no small-business waiver).</td><td>No (Official)</td></tr>
+              <tr><td><strong>US Federal Register / HTSUS (Sec. 232 &amp; 301)</strong></td><td>US Tariffs</td><td>US copper housewares (7418.10) 53% duty stack (3% MFN + 50% Sec. 232); 10% Sec. 301 general; Dec 14 IBTA 17% not yet in force.</td><td>No (Official)</td></tr>
+              <tr><td><strong>UK–India CETA &amp; HMRC / DEFRA</strong></td><td>UK Trade &amp; Tax</td><td>CETA in force Jul 15, 2026 (0% est. preferential duty); £0 VAT threshold for overseas FBA; UK Packaging EPR exempt &lt;£1M &amp; &lt;25t.</td><td>No (Official)</td></tr>
+              <tr><td><strong>DGFT RoDTEP Appendix 4R / 4RE</strong></td><td>India Export Incentives</td><td>74181022 (0.3% / 0.2%), 56090010 (0.9% / 0.5–0.6% vs 3rd-party 1.5% conflict).</td><td>No (Official)</td></tr>
+              <tr><td><strong>RBI–MMA Local Currency Framework &amp; Maldives President's Office</strong></td><td>Maldives Trade &amp; FX</td><td>RBI INR/MVR settlement live Mar 18, 2025; Maldives SUP bottle ban delayed to 2029–2031; usable reserves $170M &amp; 40% resort USD conversion.</td><td>No (Official)</td></tr>
+              <tr><td><strong>Cogoport / GoComet Freight Benchmarks</strong></td><td>Ocean Freight</td><td>Tuticorin&rarr;Maldives 1–5 days ($646–$673 / 20ft FCL); India&rarr;UK/EU ~$3,008 / 20ft FCL; Maersk Hormuz surcharge $1,800/$3,000.</td><td>No (Public)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Sources Not Opened / Paywalled <span class="tag tag-u">[U]</span> &amp; How RUDHO Can Verify</h2>
+            <p class="card-sub">Transparent gaps where paid databases or direct quotes are required before committing capital.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table style="min-width:740px;">
+            <thead>
+              <tr>
+                <th>Unopened Source</th>
+                <th>Reason</th>
+                <th>Exact Action for RUDHO to Verify</th>
+                <th>Est. Cost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Volza / Panjiva / ImportGenius (Full)</strong></td><td>Paywalled</td><td>Buy 1-month trial or ask FIEO (Coimbatore/Chennai chapter) for HS 74181022 &amp; 96151900 buyer lists.</td><td>₹8,000–₹25,000/mo</td></tr>
+              <tr><td><strong>ITC Trade Map / OEC PRO Monthly</strong></td><td>Login / Paid</td><td>Register free Indian exporter account on ITC Trade Map to pull 8-digit monthly volume vs. unit-value trends.</td><td>Free (Registration)</td></tr>
+              <tr><td><strong>Written Supplier EXW &amp; Carton Specs</strong></td><td>Missing in Catalog</td><td>Send RFQs to Karur towel mills, Moradabad copper factories, and Pollachi coir units for L&times;W&times;H &amp; gross kg.</td><td>₹0 (Email/Call)</td></tr>
+              <tr><td><strong>UK CETA / AU ECTA Rules of Origin</strong></td><td>SKU-Specific</td><td>Confirm with CHA / FIEO whether Chinese-bristle bamboo toothbrushes meet UK CETA origin rules.</td><td>₹2,000–₹5,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ================= TAB NAVIGATION =================
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const target = btn.getAttribute('data-tab');
+          tabBtns.forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+            b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+          });
+          tabPanels.forEach(function (p) {
+            p.classList.toggle('active', p.id === target);
+          });
+        });
+      });
+
+      // ================= DATA: 10 COUNTRIES =================
+      const countries = [
+        { id: 'UK', name: 'UK', fta: 'India–UK CETA (in force Jul 15, 2026; 0% est. preferential duty — verify RoO)', pay: 'High Safety (GBP / ECGC 95% SEP)', port: 'Tuticorin/Chennai → Felixstowe (24–30d sea)', gates: '£0 VAT threshold for overseas Amazon FBA (20% VAT + MTD); UK Packaging EPR EXEMPT <£1M & <25t.', top3: ['Copper Tongue Cleaners (2-Pack + Pouch @ £9.99)', 'Neem Wood Combs (Trio Gift Set @ £13.99)', 'Bamboo Hand/Face Towels (Karur 450 GSM B2B)'], avoid: ['Standalone Bamboo Toothbrushes (re:gn 10-pk £7.99)', 'Bamboo Paper Tissues (Volumetric air)', 'Live Seed Items (DEFRA quarantine)'], stats: 'UK eco-retailers (Essential Trading, Suma, Plastic Freedom) & Amazon UK £9.99 Beauty/HPC 8% referral cliff [V].' },
+        { id: 'DE', name: 'Germany', fta: 'No India–EU FTA (Standard EU MFN applies)', pay: 'High Safety (EUR / LC / ECGC)', port: 'Tuticorin/JNPT → Hamburg (26–32d sea)', gates: 'EU GPSR (EU Responsible Person on every box); EUDR (Dec 30, 2026 — pure bamboo/coir OUT, virgin paper IN); PPWR PFAS limits.', top3: ['Neem Wood Combs (EU #1 Wood Comb Importer)', 'Coconut Coir Scrubbers (EUDR-out, zero-waste)', 'Bamboo Hand/Face Towels (HS 6302 B2B)'], avoid: ['Direct Amazon DE without EU GPSR Rep', 'Bamboo Paper Tissues (EUDR + freight)', 'Live Seed Items'], stats: 'Forrest & Love benchmark (€5.25 EK / €10.90 UVP) proves strong German eco wholesale margin [V].' },
+        { id: 'US', name: 'USA', fta: 'MFN + 10% Sec. 301 (Dec 14 IBTA 17% NOT yet in force)', pay: 'High Safety (USD)', port: 'JNPT/Tuticorin → NY/NJ or LA (30–38d sea)', gates: '53% Sec. 232 tariff on Copper (7418.10); $13,785/yr FDA MDUFA FY2027 fee on manual toothbrushes & tongue scrapers (21 CFR 872.6855).', top3: ['Bamboo Hand & Face Towels (HS 6302 — India #3)', 'Neem Wood Spatulas & Spoons (HS 4419 — India #2)', 'Neem Wood Combs (No FDA medical barrier)'], avoid: ['Copper Tongue Cleaners & Bottles (53% duty + FDA)', 'Bamboo Toothbrushes ($13,785/yr FDA fee)', 'Paper Bags (AD/CVD) & Seed Items (USDA)'], stats: 'US is India’s #1 market for HS 63.02 towels & HS 44.19 wood kitchenware, but oral care & copper are blocked [V].' },
+        { id: 'AU', name: 'Australia', fta: 'India–Australia ECTA (0% duty on Copper, Coir, Towels)', pay: 'High Safety (AUD / USD)', port: 'Chennai/Tuticorin → Sydney/Melbourne (20–26d)', gates: 'DAFF BICON strict biosecurity on timber (neem combs/spatulas), coconut shells, and near-total ban on live seeds.', top3: ['Copper Tongue Cleaners (0% ECTA, $9.40–$12 AUD retail)', 'Coconut Coir Scrubbers (0% ECTA)', 'Bamboo Hand & Face Towels (0% ECTA)'], avoid: ['Plantable Seed Calendar/Balls (BICON banned)', 'Unverified Neem Timber/Coconut Bowls without BICON cert', 'Bamboo Paper Tissues'], stats: 'Strong wellness retail (Flora & Fauna, Nourished Life, Mr Vitamins) with 0% ECTA on copper [V].' },
+        { id: 'CA', name: 'Canada', fta: 'No FTA (Standard MFN)', pay: 'High Safety (CAD / USD)', port: 'JNPT → Vancouver/Montreal (28–36d)', gates: 'Bilingual English/French retail labelling required for consumer goods; CFIA plant/seed rules.', top3: ['Copper Tongue Cleaners (No US 53% tariff!)', 'Bamboo Hand & Face Towels (HS 6302)', 'Neem Wood Combs & Spatulas'], avoid: ['Bamboo Paper Tissues (Volumetric)', 'Live Seed Items (CFIA)', 'Standalone Bamboo Toothbrushes'], stats: 'Clean North American alternative to USA for copper oral care without Sec. 232 or FDA $13,785 fee [E].' },
+        { id: 'NL', name: 'Netherlands', fta: 'No India–EU FTA (EU MFN; Rotterdam EU gateway)', pay: 'High Safety (EUR)', port: 'Tuticorin/JNPT → Rotterdam (24–30d)', gates: 'EU GPSR Responsible Person; EUDR (Dec 30, 2026); PPWR PFAS food-contact rules.', top3: ['Coconut Coir Scrubbers (EU distribution hub)', 'Neem Wood Combs & Spatulas', 'Bamboo Hand & Face Towels'], avoid: ['Direct retail without EU GPSR Rep', 'Bamboo Paper Tissues', 'Live Seed Items'], stats: 'Rotterdam serves as primary EU eco-wholesaler redistribution hub for Benelux & DACH [E].' },
+        { id: 'UAE', name: 'UAE / GCC', fta: 'India–UAE CEPA (0% on many lines) — BUT Hormuz disrupted', pay: 'Medium (Verify LC / Advance)', port: 'JNPT/Tuticorin → Jebel Ali (Hormuz war-risk!)', gates: 'Strait of Hormuz disruption: Maersk emergency surcharges $1,800/20ft & $3,000/40ft [V].', top3: ['Neem Wood Combs (UAE is #1 India comb buyer ~$3.41M [E])', 'Bamboo Hand/Face Towels (Hospitality)', 'Copper Tongue Cleaners (Ayurvedic diaspora)'], avoid: ['Pre-2026 freight pricing (must add war-risk)', 'Low-margin volumetric tissues', 'Open credit terms'], stats: 'Strong historical demand, but route surcharges & war-risk insurance must be priced live before quoting [V].' },
+        { id: 'MV', name: 'Maldives', fta: 'No 0% FTA (15–20% typical duty + GST on CIF)', pay: 'HIGH RISK: $170M reserves, 40% USD conversion. Use Advance or RBI INR Vostro [V]', port: 'Tuticorin → Malé (1–5 days, $646–$673 / 20ft FCL [V])', gates: 'SUP water-bottle ban delayed to Dec 2029; straw ban to Jun 2031 [V]. Severe USD liquidity crunch.', top3: ['Bamboo Face/Hand Towels (Karur Oshibori welcome towels)', 'Bamboo Dental & Neem Comb Resort OS&E Kits', 'Copper Wellness Gift Sets (Spa Boutiques)'], avoid: ['Open-account USD credit (high default/delay risk)', 'Standalone Bamboo Toilet Paper Rolls', 'Live Seed Items'], stats: '67,807 tourist beds; Tuticorin 2-day sea link is Salem’s unfair logistics edge for resort replenishment [V].' },
+        { id: 'LK', name: 'Sri Lanka', fta: 'India–Sri Lanka FTA (ISFTA)', pay: 'Medium (Use LC / Advance / INR)', port: 'Tuticorin → Colombo (1–2 days sea!)', gates: 'Standard Sri Lanka customs & SLSI checks; strong southern-coast Ayurvedic/eco tourism.', top3: ['Bamboo Hand & Face Towels (Boutique Resorts)', 'Neem Wood Combs & Copper Spa Kits', 'Mixed-FCL Bamboo Tissues (Sri Lanka is India’s #1 48.18 market $3.34M [V])'], avoid: ['Unverified open credit', 'Live Seed Items'], stats: 'India’s #1 export market for HS 48.18 ($3.34M) & 1-day ferry/feeder from Tuticorin [V].' },
+        { id: 'SG', name: 'Singapore / MY', fta: 'ASEAN–India FTA / CECA', pay: 'High Safety (SGD / USD)', port: 'Chennai/Tuticorin → Singapore (7–10 days)', gates: 'Strict Singapore NParks/SFA rules on live seeds & food-contact claims; high quality bar.', top3: ['Copper Tongue Cleaners (Wellness / Eco Boutiques)', 'Bamboo Hand & Face Towels (Hospitality)', 'Neem Wood Combs & Spatulas'], avoid: ['Bamboo Paper Tissues (China/Indonesia mills dominate)', 'Live Seed Items (NParks)', 'Cheap single bamboo toothbrushes'], stats: 'Fast 7–10 day sea link from Chennai/Tuticorin; strong regional hospitality procurement hub [E].' }
+      ];
+
+      // ================= DATA: 11 PRODUCT FAMILIES =================
+      // Status codes: 'fast' (Fast Mover), 'niche' (Niche & Bundle), 'caution' (Caution), 'blocked' (Blocked/Kill)
+      const products = [
+        {
+          id: 'p1', name: 'Copper Tongue Cleaners', hs: '7418.10 / 7419.80', hsFix: false,
+          exw: '₹107.90 / ₹84.50', rank: '#3 ($67.8M)', rival: 'China ($385M), Germany ($127M)',
+          tier: 'Fast Mover', best3: 'UK, Australia, Canada', fix: 'Bundle 2-Pack + Cotton Pouch (<=2.2cm); remove "Prevents Bacteria" & fix "Breathe" typo',
+          signal: 'India #3 globally in HS 74.18 ($67.8M, +$42.8M surplus) [V OEC 2024 HS Proxy]; ~33% of India tongue-cleaner shipments go to US/West [E Eco Segment].',
+          cells: { UK:'fast', DE:'fast', US:'blocked', AU:'fast', CA:'fast', NL:'niche', UAE:'caution', MV:'niche', LK:'niche', SG:'fast' }
+        },
+        {
+          id: 'p2', name: 'Bamboo Hand & Face Towels', hs: '6302 (FIX from 6304!)', hsFix: true,
+          exw: '₹162.50–₹240.50 (Karur ₹35+)', rank: '#3 ($2.68B)', rival: 'China ($7.72B), Pakistan',
+          tier: 'Fast Mover', best3: 'UK, USA, Maldives', fix: 'Fix HS 6304→6302; source 350–450 GSM bamboo terry direct from Karur/Coimbatore mills',
+          signal: 'India #3 globally in HS 63.02 House Linens ($2.68B, 12.4% share) [V OEC 2024 HS Proxy]. Salem is 1–2 hrs from Karur towel cluster [V].',
+          cells: { UK:'fast', DE:'fast', US:'fast', AU:'fast', CA:'fast', NL:'fast', UAE:'caution', MV:'fast', LK:'fast', SG:'fast' }
+        },
+        {
+          id: 'p3', name: 'Neem Wood Combs', hs: '9615.19', hsFix: false,
+          exw: '₹58.50–₹84.50', rank: 'Niche Wood Moat', rival: 'China ($1.02B plastic 9615.11)',
+          tier: 'Fast Mover', best3: 'UK, Germany, UAE/Canada', fix: 'Double-sand every tooth; bundle 2-Pack / Trio Gift Set to beat ₹35 overhead trap',
+          signal: 'India is a net importer in plastic combs 9615.11 (-$60.1M) [V OEC 2024 HS Proxy], proving Neem Wood (9615.19) is India’s only defensible comb moat [C].',
+          cells: { UK:'fast', DE:'fast', US:'niche', AU:'caution', CA:'fast', NL:'fast', UAE:'caution', MV:'fast', LK:'fast', SG:'niche' }
+        },
+        {
+          id: 'p4', name: 'Neem Wood Spatulas & Spoons', hs: '4419.90', hsFix: false,
+          exw: 'Wholesale PDF (Quote TBD)', rank: '#2 ($156M)', rival: 'China ($1.5B), Vietnam',
+          tier: 'Fast Mover', best3: 'USA, UK, Germany', fix: 'Fix PDF footer ("100% Pure Copper" bug); get food-contact safe oil finish certificate',
+          signal: 'India #2 globally in HS 44.19 Wood Kitchenware ($156M, 6.72% global share) [V OEC 2024 HS Proxy]. Strong B2B & hospitality demand.',
+          cells: { UK:'fast', DE:'fast', US:'fast', AU:'caution', CA:'fast', NL:'fast', UAE:'caution', MV:'niche', LK:'niche', SG:'niche' }
+        },
+        {
+          id: 'p5', name: 'Coconut Coir Scrubbers (P5)', hs: '5609.00.10', hsFix: false,
+          exw: '₹84.50 ($0.92)', rank: 'Coir $748M FY26', rival: 'Sri Lanka, Vietnam',
+          tier: 'Fast Mover', best3: 'UK, Germany, Australia', fix: 'Vacuum-compress sleeves to cut CBM; list in Amazon UK Home (8%) not Kitchen (15%)',
+          signal: 'India Coir exports $748M FY26 ($434M FY25; 79.5% cocopeat; +86% val vs +30% vol) [V Coir Board HS Proxy]. Local Pollachi/Coimbatore cluster.',
+          cells: { UK:'fast', DE:'fast', US:'niche', AU:'fast', CA:'niche', NL:'fast', UAE:'caution', MV:'niche', LK:'caution', SG:'niche' }
+        },
+        {
+          id: 'p6', name: 'Copper Water Bottles', hs: '7418.10', hsFix: false,
+          exw: 'Est. ₹480 ($5.22)', rank: '#3 ($67.8M)', rival: 'China ($385M), Local Glass',
+          tier: 'Niche & Bundle', best3: 'UK, Australia, Maldives Spa', fix: 'Leak-proof silicone seal QC; fix PDF copy ("Bamboo Bottle" bug); pitch Spa Boutiques',
+          signal: 'India #3 in HS 74.18 ($67.8M) [V OEC 2024 HS Proxy]. High dent/return rate on Amazon FBA; best for B2B spa & wellness gifting [E].',
+          cells: { UK:'niche', DE:'niche', US:'blocked', AU:'niche', CA:'niche', NL:'niche', UAE:'caution', MV:'niche', LK:'niche', SG:'niche' }
+        },
+        {
+          id: 'p7', name: 'Bamboo Hair Brushes', hs: '9603.29', hsFix: false,
+          exw: '₹227.50–₹253.50', rank: '#13 ($151M)', rival: 'China ($6.33B)',
+          tier: 'Niche & Bundle', best3: 'UK, Germany, Canada', fix: 'Fix PDF copy ("pure neem wood" bug); use as B2B catalog filler only',
+          signal: 'India #13 in HS 96.03 ($151M, 1.2% share) vs China $6.33B [V OEC 2024 HS Proxy]. High EXW & parcel weight limit standalone competitiveness.',
+          cells: { UK:'niche', DE:'niche', US:'caution', AU:'caution', CA:'niche', NL:'niche', UAE:'caution', MV:'niche', LK:'niche', SG:'niche' }
+        },
+        {
+          id: 'p8', name: 'Coconut Shell Bowls & Tableware', hs: '1404.90.60 / 4419', hsFix: false,
+          exw: 'Wholesale PDF (Quote TBD)', rank: '#2 Wood / Craft', rival: 'Vietnam, Indonesia',
+          tier: 'Niche & Bundle', best3: 'UK, Netherlands, Maldives', fix: 'Food-safe coconut-oil finish docs; pitch B2B boutiques/resorts (avoid FBA breakage)',
+          signal: 'South India craft cluster; strong resort/boutique visual appeal but fragile for parcel e-commerce & BICON-checked in Australia [E Eco Segment].',
+          cells: { UK:'niche', DE:'niche', US:'niche', AU:'caution', CA:'niche', NL:'niche', UAE:'caution', MV:'niche', LK:'caution', SG:'niche' }
+        },
+        {
+          id: 'p9', name: 'Bamboo Toothbrushes & Earbuds', hs: '9603.21 / 5601.21', hsFix: true,
+          exw: '₹54.34–₹65.00', rank: '#13 ($151M)', rival: 'China ($6.33B; £7.99 10-pk)',
+          tier: 'Caution', best3: 'Maldives OS&E, UK Kits, LK', fix: 'Fix Earbuds HS 5602→5601; NEVER sell singles — bundle 4-pack or Resort Dental Kits',
+          signal: 'India bamboo toothbrush exports fell -69% YoY (~56 shipments) [E Volza Eco Segment]; China dominates standalone retail [V].',
+          cells: { UK:'caution', DE:'caution', US:'blocked', AU:'caution', CA:'caution', NL:'caution', UAE:'caution', MV:'fast', LK:'niche', SG:'caution' }
+        },
+        {
+          id: 'p10', name: 'Bamboo Baskets, Trays & Loofah', hs: '4602 (FIX Loofah 1209!)', hsFix: true,
+          exw: '₹91.00 (Loofah P2)', rank: '#3 ($114M)', rival: 'China ($820M), Vietnam ($357M)',
+          tier: 'Niche & Bundle', best3: 'UK, Germany, Netherlands', fix: 'CRITICAL: Fix Loofah HS from 1209 (seeds!) to 4602/1404; nest baskets tightly to save CBM',
+          signal: 'India #3 globally in HS 46.02 Basketwork ($114M, +$107M surplus) [V OEC 2024 HS Proxy]. Loofah buyer universe is very small [E].',
+          cells: { UK:'niche', DE:'niche', US:'niche', AU:'caution', CA:'niche', NL:'niche', UAE:'caution', MV:'niche', LK:'niche', SG:'niche' }
+        },
+        {
+          id: 'p11', name: 'Bamboo Paper Tissues & Seed Items', hs: '4818 & 1209/4910', hsFix: true,
+          exw: '₹51.35–₹169.00', rank: '#57 ($14.2M Net Imp)', rival: 'China ($2.76B), Indonesia',
+          tier: 'Blocked / Kill', best3: 'Sri Lanka (4818 FCL filler only)', fix: 'KILL live seeds for ALL export; drop standalone tissues (55–397% freight ratio)',
+          signal: 'India is a NET IMPORTER of HS 48.18 (-$6.51M; #57 globally) [V OEC 2024 HS Proxy]. Live seeds face global phytosanitary seizure [V].',
+          cells: { UK:'blocked', DE:'blocked', US:'blocked', AU:'blocked', CA:'blocked', NL:'blocked', UAE:'blocked', MV:'blocked', LK:'caution', SG:'blocked' }
+        }
+      ];
+
+      const statusMeta = {
+        fast:    { label: 'FAST MOVER',     cls: 'st-fast',    badge: 'b-fast',    border: '' },
+        niche:   { label: 'NICHE & BUNDLE', cls: 'st-niche',   badge: 'b-niche',   border: 'st-niche-b' },
+        caution: { label: 'CAUTION',        cls: 'st-caution', badge: 'b-caution', border: 'st-caution-b' },
+        blocked: { label: 'BLOCKED / KILL', cls: 'st-blocked', badge: 'b-blocked', border: 'st-blocked-b' }
+      };
+
+      // ================= TAB 1: HEATMAP RENDERING =================
+      let activeStatus = 'all';
+      let selectedPair = { pIdx: 0, cId: 'UK' };
+
+      function renderMatrix() {
+        const q = document.getElementById('hmSearch').value.trim().toLowerCase();
+        const tbl = document.getElementById('matrixTable');
+
+        let html = '<thead><tr><th>RUDHO Product Family &amp; HS</th>';
+        countries.forEach(function (c) { html += '<th style="text-align:center;">' + c.name + '</th>'; });
+        html += '</tr></thead><tbody>';
+
+        products.forEach(function (p, pIdx) {
+          const prodMatch = !q || (p.name + ' ' + p.hs + ' ' + p.tier).toLowerCase().indexOf(q) !== -1;
+          const countryMatches = countries.some(function (c) { return c.name.toLowerCase().indexOf(q) !== -1; });
+          if (q && !prodMatch && !countryMatches) return;
+
+          html += '<tr><td><div class="prod-name">' + (pIdx + 1) + '. ' + p.name + '</div>' +
+            '<div class="prod-meta">HS: <strong style="color:' + (p.hsFix ? '#b91c1c' : '#334155') + '">' + p.hs + '</strong> &middot; ' + p.exw + '</div></td>';
+
+          countries.forEach(function (c) {
+            const st = p.cells[c.id];
+            const meta = statusMeta[st];
+            const isSel = (selectedPair.pIdx === pIdx && selectedPair.cId === c.id);
+            const dimByStatus = (activeStatus !== 'all' && st !== activeStatus);
+            const dimBySearch = (q && !prodMatch && c.name.toLowerCase().indexOf(q) === -1);
+            const dim = dimByStatus || dimBySearch;
+
+            html += '<td><div class="hm-cell ' + meta.cls + (isSel ? ' selected' : '') + (dim ? ' dimmed' : '') + '" data-p="' + pIdx + '" data-c="' + c.id + '">' +
+              (st === 'fast' ? 'FAST' : st === 'niche' ? 'NICHE' : st === 'caution' ? 'CAUTION' : 'BLOCKED') +
+            '</div></td>';
+          });
+          html += '</tr>';
+        });
+        html += '</tbody>';
+        tbl.innerHTML = html;
+
+        tbl.querySelectorAll('.hm-cell').forEach(function (el) {
+          el.addEventListener('click', function () {
+            selectedPair = { pIdx: parseInt(el.getAttribute('data-p'), 10), cId: el.getAttribute('data-c') };
+            renderMatrix();
+            renderCellInspector();
+          });
+        });
+      }
+
+      function renderCellInspector() {
+        const p = products[selectedPair.pIdx];
+        const c = countries.find(function (x) { return x.id === selectedPair.cId; });
+        const st = p.cells[c.id];
+        const meta = statusMeta[st];
+
+        let channelRec = 'B2B Eco-Wholesale / Private Label';
+        if (st === 'blocked') channelRec = 'DO NOT ENTER — Capital destruction or legal/customs block.';
+        else if (c.id === 'MV' && (p.id === 'p2' || p.id === 'p3' || p.id === 'p9')) channelRec = 'Resort OS&E Distributors (Ecolux / SIMDI) — 100% Advance or RBI INR Vostro.';
+        else if (c.id === 'UK' && (p.id === 'p1' || p.id === 'p3')) channelRec = 'UK B2B Eco-Distributors first; Amazon UK FBA only as slim £9.99 / £13.99 bundles.';
+        else if (st === 'niche') channelRec = 'B2B Add-On / Spa Boutique / Curated Gift Box (avoid standalone parcel FBA).';
+        else if (st === 'caution') channelRec = 'Conditional: Verify freight surcharges, BICON/RoO, or bundle pricing before quoting.';
+
+        const insp = document.getElementById('cellInspector');
+        insp.className = 'inspector ' + meta.border;
+        insp.innerHTML =
+          '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">' +
+            '<div><strong style="font-size:1.02rem;color:#0f172a;">' + p.name + ' &rarr; ' + c.name + '</strong> ' +
+            '<span class="tag tag-proxy">HS ' + p.hs + '</span></div>' +
+            '<span class="badge ' + meta.badge + '">' + meta.label + '</span>' +
+          '</div>' +
+          '<div class="insp-grid">' +
+            '<div class="insp-box"><h4>Verified Trade &amp; Demand Signal</h4><p>' + p.signal + '</p></div>' +
+            '<div class="insp-box"><h4>Duty &amp; Regulatory Reality (Dec 17, 2026)</h4><p><strong>FTA:</strong> ' + c.fta + '<br/><strong>Gates:</strong> ' + c.gates + '</p></div>' +
+            '<div class="insp-box"><h4>Who You Fight &amp; Entry Channel</h4><p><strong>Main Rivals:</strong> ' + p.rival + '<br/><strong>Recommended Channel:</strong> ' + channelRec + '</p></div>' +
+            '<div class="insp-box"><h4>Pre-Export Action &amp; Routing</h4><p><strong>Route:</strong> ' + c.port + '<br/><strong>Action:</strong> ' + p.fix + '</p></div>' +
+          '</div>';
+      }
+
+      document.querySelectorAll('#hmStatusFilter .pill-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#hmStatusFilter .pill-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          activeStatus = btn.getAttribute('data-status');
+          renderMatrix();
+        });
+      });
+      document.getElementById('hmSearch').addEventListener('input', renderMatrix);
+      renderMatrix();
+      renderCellInspector();
+
+      // ================= TAB 2: SVG ANALYTICS =================
+      const exportBars = [
+        { label: 'House Linens / Towels (63.02)', india: 2680, rival: 7720, rName: 'China $7.72B', rank: '#3 (12.4%)', status: 'strong' },
+        { label: 'Coir Sector (FY26 Coir Board)', india: 748, rival: 434, rName: 'FY25 $434M (Price-led)', rank: 'Global Leader', status: 'strong' },
+        { label: 'Wood Kitchenware (44.19)', india: 156, rival: 1500, rName: 'China $1.50B', rank: '#2 (6.72%)', status: 'strong' },
+        { label: 'Brushes / Toothbrushes (96.03)', india: 151, rival: 6330, rName: 'China $6.33B', rank: '#13 (1.2%)', status: 'caution' },
+        { label: 'Basketwork / Loofah (46.02)', india: 114, rival: 820, rName: 'China $820M / VN $357M', rank: '#3 (+$107M)', status: 'strong' },
+        { label: 'Copper Housewares (74.18)', india: 67.8, rival: 385, rName: 'China $385M / DE $127M', rank: '#3 (+$42.8M)', status: 'strong' },
+        { label: 'Tissue & Toilet Paper (48.18)', india: 14.2, rival: 2760, rName: 'China $2.76B', rank: '#57 NET IMP', status: 'weak' },
+        { label: 'Plastic/Rubber Combs (9615.11)', india: 5.03, rival: 1020, rName: 'China $1.02B', rank: '#14 NET IMP', status: 'weak' }
+      ];
+
+      let barScale = 'log';
+      let barRival = 'both';
+
+      function renderExportBars() {
+        const svg = document.getElementById('exportBarSvg');
+        const padL = 220, padR = 135, padT = 32, rowH = 48;
+        const chartW = 820 - padL - padR;
+        const maxVal = barRival === 'both' ? 7720 : 2680;
+
+        function mapW(v) {
+          if (barScale === 'log') {
+            return (Math.log10(Math.max(v, 1) + 1) / Math.log10(maxVal + 1)) * chartW;
+          }
+          return (v / maxVal) * chartW;
+        }
+
+        let out = '';
+        // Legend
+        out += '<rect x="' + padL + '" y="8" width="12" height="12" rx="3" fill="#15803d" /><text x="' + (padL + 17) + '" y="18" font-size="11" font-weight="700" fill="#1e293b">India Export ($M) — Strong</text>';
+        out += '<rect x="' + (padL + 185) + '" y="8" width="12" height="12" rx="3" fill="#b91c1c" /><text x="' + (padL + 202) + '" y="18" font-size="11" font-weight="700" fill="#1e293b">India Net Importer</text>';
+        if (barRival === 'both') {
+          out += '<rect x="' + (padL + 330) + '" y="8" width="12" height="12" rx="3" fill="#cbd5e1" /><text x="' + (padL + 347) + '" y="18" font-size="11" font-weight="700" fill="#475569">Main Rival ($M)</text>';
+        }
+
+        exportBars.forEach(function (d, i) {
+          const y = padT + i * rowH;
+          const inCol = d.status === 'weak' ? '#b91c1c' : (d.status === 'caution' ? '#c2410c' : '#15803d');
+          const inW = Math.max(4, mapW(d.india));
+
+          out += '<text x="' + (padL - 10) + '" y="' + (y + 15) + '" text-anchor="end" font-size="11" font-weight="800" fill="#0f172a">' + d.label + '</text>';
+          out += '<text x="' + (padL - 10) + '" y="' + (y + 29) + '" text-anchor="end" font-size="9.5" font-weight="700" fill="' + inCol + '">' + d.rank + '</text>';
+
+          if (barRival === 'both') {
+            const rvW = Math.max(4, mapW(d.rival));
+            out += '<rect x="' + padL + '" y="' + (y + 2) + '" width="' + rvW.toFixed(1) + '" height="14" rx="4" fill="#cbd5e1" />';
+            out += '<text x="' + (padL + rvW + 6).toFixed(1) + '" y="' + (y + 13) + '" font-size="9.5" font-weight="700" fill="#64748b">' + d.rName + '</text>';
+            out += '<rect x="' + padL + '" y="' + (y + 19) + '" width="' + inW.toFixed(1) + '" height="15" rx="4" fill="' + inCol + '" />';
+            out += '<text x="' + (padL + inW + 6).toFixed(1) + '" y="' + (y + 30) + '" font-size="10.5" font-weight="800" fill="' + inCol + '">$' + d.india + 'M</text>';
+          } else {
+            out += '<rect x="' + padL + '" y="' + (y + 8) + '" width="' + inW.toFixed(1) + '" height="20" rx="5" fill="' + inCol + '" />';
+            out += '<text x="' + (padL + inW + 8).toFixed(1) + '" y="' + (y + 22) + '" font-size="11" font-weight="800" fill="' + inCol + '">$' + d.india + 'M</text>';
+          }
+          out += '<line x1="12" y1="' + (y + rowH - 4) + '" x2="808" y2="' + (y + rowH - 4) + '" stroke="#f1f5f9" />';
+        });
+        svg.innerHTML = out;
+      }
+
+      document.querySelectorAll('#scaleToggle .toggle-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          document.querySelectorAll('#scaleToggle .toggle-btn').forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          barScale = b.getAttribute('data-scale');
+          renderExportBars();
+        });
+      });
+      document.querySelectorAll('#rivalToggle .toggle-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          document.querySelectorAll('#rivalToggle .toggle-btn').forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          barRival = b.getAttribute('data-rival');
+          renderExportBars();
+        });
+      });
+      renderExportBars();
+
+      // Freight Density SVG Quadrant
+      function renderDensityQuadrant() {
+        const svg = document.getElementById('densitySvg');
+        const padL = 64, padR = 28, padT = 24, padB = 46;
+        const w = 820 - padL - padR, h = 340 - padT - padB;
+        const midX = padL + w / 2, midY = padT + h / 2;
+
+        const pts = [
+          { n: 'Copper Tongue Cleaner', x: 92, y: 88, col: '#15803d' },
+          { n: 'Neem Wood Combs', x: 84, y: 82, col: '#15803d' },
+          { n: 'Bamboo Face/Hand Towels', x: 76, y: 78, col: '#15803d' },
+          { n: 'Copper Water Bottles', x: 70, y: 60, col: '#1d4ed8' },
+          { n: 'Neem Spatulas', x: 64, y: 70, col: '#15803d' },
+          { n: 'Compressed Coir P5', x: 58, y: 72, col: '#15803d' },
+          { n: 'Bamboo TB 4-Pack', x: 68, y: 40, col: '#c2410c' },
+          { n: 'Uncompressed Coir', x: 30, y: 42, col: '#c2410c' },
+          { n: 'Non-Nested Baskets', x: 24, y: 34, col: '#c2410c' },
+          { n: 'Bamboo Paper Tissues (4818)', x: 14, y: 16, col: '#b91c1c' }
+        ];
+
+        let out = '';
+        out += '<rect x="' + midX + '" y="' + padT + '" width="' + (w / 2) + '" height="' + (h / 2) + '" fill="#f0fdf4" />';
+        out += '<rect x="' + padL + '" y="' + midY + '" width="' + (w / 2) + '" height="' + (h / 2) + '" fill="#fef2f2" />';
+        out += '<rect x="' + padL + '" y="' + padT + '" width="' + w + '" height="' + h + '" fill="none" stroke="#cbd5e1" />';
+        out += '<line x1="' + midX + '" y1="' + padT + '" x2="' + midX + '" y2="' + (padT + h) + '" stroke="#94a3b8" stroke-dasharray="4,4" />';
+        out += '<line x1="' + padL + '" y1="' + midY + '" x2="' + (padL + w) + '" y2="' + midY + '" stroke="#94a3b8" stroke-dasharray="4,4" />';
+        out += '<text x="' + (padL + w - 10) + '" y="' + (padT + 18) + '" text-anchor="end" font-size="10.5" font-weight="800" fill="#15803d">HIGH VALUE / CBM (IDEAL FOR EXPORT)</text>';
+        out += '<text x="' + (padL + 10) + '" y="' + (padT + h - 10) + '" text-anchor="start" font-size="10.5" font-weight="800" fill="#b91c1c">SHIPS "EXPENSIVE AIR" (FREIGHT KILLER)</text>';
+        out += '<text x="' + (padL + w / 2) + '" y="328" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Value-to-Volume Freight Density (0–100) &rarr;</text>';
+        out += '<text x="18" y="' + (padT + h / 2) + '" text-anchor="middle" font-size="11" font-weight="700" fill="#334155" transform="rotate(-90 18 ' + (padT + h / 2) + ')">Export Margin Survival (0–100) &rarr;</text>';
+
+        pts.forEach(function (pt) {
+          const cx = padL + (pt.x / 100) * w;
+          const cy = padT + h - (pt.y / 100) * h;
+          out += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="8" fill="' + pt.col + '" stroke="#ffffff" stroke-width="2" />';
+          out += '<text x="' + cx.toFixed(1) + '" y="' + (cy - 12).toFixed(1) + '" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">' + pt.n + '</text>';
+        });
+        svg.innerHTML = out;
+      }
+      renderDensityQuadrant();
+
+      // ================= TAB 3: 10-COUNTRY PLAYBOOKS =================
+      let activeCountry = 'UK';
+      function renderCountryPills() {
+        const wrap = document.getElementById('countryPills');
+        wrap.innerHTML = countries.map(function (c) {
+          return '<button class="pill-btn' + (c.id === activeCountry ? ' active' : '') + '" data-cid="' + c.id + '">' + c.name + '</button>';
+        }).join('');
+        wrap.querySelectorAll('.pill-btn').forEach(function (b) {
+          b.addEventListener('click', function () {
+            activeCountry = b.getAttribute('data-cid');
+            renderCountryPills();
+            renderPlaybook();
+          });
+        });
+      }
+
+      function renderPlaybook() {
+        const c = countries.find(function (x) { return x.id === activeCountry; });
+        document.getElementById('playbookView').innerHTML =
+          '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid #e2e8f0;">' +
+            '<h3 style="font-size:1.15rem;font-weight:800;color:#072a1c;">' + c.name + ' — Export Market Playbook</h3>' +
+            '<span class="badge b-amber">Dec 17, 2026 Verified</span>' +
+          '</div>' +
+          '<div class="playbook-grid">' +
+            '<div class="pb-card"><h4>Macro &amp; Trade Access Snapshot</h4>' +
+              '<p><strong>FTA / Duty:</strong> ' + c.fta + '</p>' +
+              '<p style="margin-top:6px;"><strong>Payment Safety:</strong> ' + c.pay + '</p>' +
+              '<p style="margin-top:6px;"><strong>Port Route:</strong> ' + c.port + '</p>' +
+              '<p style="margin-top:6px;"><strong>Active Compliance Gates:</strong> ' + c.gates + '</p>' +
+            '</div>' +
+            '<div class="pb-card" style="border-top:3px solid #15803d;"><h4>What Moves Fastest Here (Top 3 RUDHO SKUs)</h4>' +
+              '<ul>' + c.top3.map(function (x) { return '<li><strong>' + x + '</strong></li>'; }).join('') + '</ul>' +
+            '</div>' +
+            '<div class="pb-card" style="border-top:3px solid #b91c1c;"><h4>What to Avoid Here</h4>' +
+              '<ul>' + c.avoid.map(function (x) { return '<li style="color:#b91c1c;">' + x + '</li>'; }).join('') + '</ul>' +
+            '</div>' +
+          '</div>' +
+          '<div class="pb-card" style="margin-top:14px;background:#f0fdf4;border-color:#bbf7d0;">' +
+            '<h4>Verified Import Signal &amp; Channel Strategy</h4><p>' + c.stats + '</p>' +
+          '</div>';
+      }
+      renderCountryPills();
+      renderPlaybook();
+
+      // ================= TAB 4: SORTABLE MASTER REGISTER =================
+      let sortCol = 'name';
+      let sortAsc = true;
+
+      function renderMasterTable() {
+        const q = document.getElementById('masterSearch').value.trim().toLowerCase();
+        const list = products.filter(function (p) {
+          return !q || (p.name + ' ' + p.hs + ' ' + p.tier + ' ' + p.best3 + ' ' + p.fix).toLowerCase().indexOf(q) !== -1;
+        }).slice().sort(function (a, b) {
+          const va = (a[sortCol] || '').toString().toLowerCase();
+          const vb = (b[sortCol] || '').toString().toLowerCase();
+          return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+        });
+
+        const cols = [
+          { k: 'name', l: 'Product Family' },
+          { k: 'hs', l: 'HS Code (Red = Fix)' },
+          { k: 'exw', l: 'RUDHO EXW' },
+          { k: 'rank', l: 'India Global Rank [V]' },
+          { k: 'best3', l: 'Best 3 Countries' },
+          { k: 'rival', l: 'Main Rival' },
+          { k: 'tier', l: 'Movement Tier' },
+          { k: 'fix', l: 'Required Pre-Export Fix' }
+        ];
+
+        let html = '<thead><tr>' + cols.map(function (c) {
+          const arrow = sortCol === c.k ? (sortAsc ? ' ▲' : ' ▼') : '';
+          return '<th class="sort-th" data-col="' + c.k + '">' + c.l + arrow + '</th>';
+        }).join('') + '</tr></thead><tbody>';
+
+        list.forEach(function (p) {
+          const tCls = p.tier === 'Fast Mover' ? 'b-fast' : (p.tier === 'Niche & Bundle' ? 'b-niche' : (p.tier === 'Caution' ? 'b-caution' : 'b-blocked'));
+          html += '<tr>' +
+            '<td><strong>' + p.name + '</strong></td>' +
+            '<td><span class="badge ' + (p.hsFix ? 'b-blocked' : 'b-amber') + '">' + p.hs + '</span></td>' +
+            '<td>' + p.exw + '</td>' +
+            '<td><strong>' + p.rank + '</strong></td>' +
+            '<td>' + p.best3 + '</td>' +
+            '<td>' + p.rival + '</td>' +
+            '<td><span class="badge ' + tCls + '">' + p.tier + '</span></td>' +
+            '<td>' + p.fix + '</td>' +
+          '</tr>';
+        });
+        html += '</tbody>';
+
+        const tbl = document.getElementById('masterTable');
+        tbl.innerHTML = html;
+        tbl.querySelectorAll('.sort-th').forEach(function (th) {
+          th.addEventListener('click', function () {
+            const col = th.getAttribute('data-col');
+            if (sortCol === col) sortAsc = !sortAsc;
+            else { sortCol = col; sortAsc = true; }
+            renderMasterTable();
+          });
+        });
+      }
+
+      document.getElementById('masterSearch').addEventListener('input', renderMasterTable);
+      renderMasterTable();
+    })();
+  </script>
+</body>
+</html>

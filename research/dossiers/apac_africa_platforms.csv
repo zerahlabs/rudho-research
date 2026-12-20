@@ -1,0 +1,53 @@
+country,category,name,url,what_it_is,notes,source_url,grade
+Japan,B2C_marketplace,Amazon.co.jp,https://www.amazon.co.jp,Largest foreign-accessible B2C marketplace in Japan,Strong for eco personal care and bamboo household items; requires Japanese listing and JCT compliance,https://www.vatcalc.com,B
+Japan,B2C_marketplace,Rakuten Ichiba,https://www.rakuten.co.jp,Leading domestic Japanese e-commerce mall,High consumer trust for home/kitchen goods; typically requires Japan entity or authorized local partner,https://www.mofa.go.jp,B
+Japan,B2C_marketplace,Yahoo! Shopping Japan,https://shopping.yahoo.co.jp,Major Japanese B2C marketplace,Integrated with PayPay ecosystem; strong for daily consumables and zakka,https://www.mofa.go.jp,B
+Japan,B2C_marketplace,Qoo10 Japan,https://www.qoo10.jp,eBay-owned beauty and lifestyle marketplace,Popular with younger shoppers for affordable oral/personal care,https://www.mofa.go.jp,B
+Japan,retail_chain,MUJI (Ryohin Keikaku),https://www.muji.com/jp/,Minimalist sustainable lifestyle retail chain,Benchmark aesthetic for eco home/personal care in Japan,https://www.messefrankfurt.com,B
+Japan,retail_chain,LOFT,https://www.loft.co.jp,Multi-floor lifestyle and variety store chain,"Key buyer for trendy gifts, cosmetics, and seasonal home goods",https://www.giftshow.co.jp,B
+Japan,retail_chain,Hands (formerly Tokyu Hands),https://hands.net,Creative home center and practical goods chain,"Strong fit for bamboo toothbrushes, neem combs, and kitchen tools",https://www.giftshow.co.jp,B
+Japan,eco_retail,Natural House,https://www.naturalhouse.co.jp,Legacy organic and natural supermarket chain,Multiple Tokyo branches; accepts B2B product proposals via corporate form,https://www.naturalhouse.co.jp,A
+Japan,eco_retail,Minimal Living Tokyo,https://minimal-living-tokyo.com,Zero-waste minimalist lifestyle store,Offers B2B wholesale portal for sustainable brands,https://minimal-living-tokyo.com,A
+Japan,eco_retail,myMizu,https://www.mymizu.co,Sustainability platform and eco-refill network,Anti-single-use-plastic advocacy plus brand partnerships,https://www.mymizu.co,A
+Japan,trade_show,Tokyo International Gift Show (TIGS),https://www.giftshow.co.jp,Japan's largest B2B gift and lifestyle trade show,103rd Spring Feb 24-26 2027; 104th Autumn Sep 8-10 2027 at Tokyo Big Sight,https://www.giftshow.co.jp,A
+Japan,trade_show,Beautyworld Japan,https://www.messefrankfurt.com,"Premier beauty, spa, and wellness trade fair",Tokyo edition in May (Tokyo Big Sight); Osaka edition in Oct (INTEX Osaka),https://www.messefrankfurt.com,A
+Japan,trade_show,Interior Lifestyle Tokyo,https://www.messefrankfurt.com,Ambiente-affiliated design and home goods fair,June 23-25 2027 at Tokyo Big Sight; Dining/Living/Giving zones,https://www.messefrankfurt.com,A
+Singapore,B2C_marketplace,Amazon.sg,https://www.amazon.sg,Major international B2C marketplace in Singapore,Strong English-language onboarding; subject to 9% GST/OVR rules,https://www.iras.gov.sg,A
+Singapore,B2C_marketplace,Shopee Singapore,https://shopee.sg,Dominant mobile-first B2C marketplace,Huge reach for personal care and household bundles,https://www.bdo.global,B
+Singapore,B2C_marketplace,Lazada Singapore,https://www.lazada.sg,Major regional B2C marketplace (Alibaba),Includes RedMart grocery/household vertical,https://www.bdo.global,B
+Singapore,B2C_marketplace,Qoo10 Singapore,https://www.qoo10.sg,Established local value marketplace,Cross-border friendly for small personal-care SKUs,https://www.bdo.global,B
+Singapore,ethnic_grocery_online,Mustafa Centre,https://www.mustafaonline.com.sg,24-hour landmark department store in Little India,High-volume importer/retailer of Indian FMCG and household items,https://www.mustafaonline.com.sg,A
+Singapore,eco_retail,The Green Collective SG,https://www.thegreencollective.sg,Curated multi-brand sustainable retail hub,Located at Funan Mall; carries eco oral care and home essentials,https://www.thegreencollective.sg,A
+Singapore,eco_retail,UnPackt,https://unpackt.com.sg,Pioneer zero-waste bulk grocery and lifestyle store,Carries adult and kids bamboo toothbrushes,https://unpackt.com.sg,A
+Singapore,eco_retail,Scoop Wholefoods,https://www.scoopwholefoodsshop.com,Zero-waste bulk wholefoods chain,"Multiple mall outlets (Tanglin Mall, Raffles City)",https://www.scoopwholefoodsshop.com,A
+Singapore,trade_show,Singapore Gifts & Premiums Fair (SGPFair),https://www.singaporecorporategiftshow.com,Regional corporate gifts and lifestyle trade show,Typically July/Aug at Marina Bay Sands / Suntec Singapore,https://www.singaporecorporategiftshow.com,B
+Singapore,trade_show,Cosmoprof Asia (Regional Hub),https://www.cosmoprof-asia.com,Premier APAC beauty trade show (Hong Kong),Nov 16-19 2027; attended by Singapore/ASEAN beauty buyers,https://www.cosmoprof-asia.com,A
+Singapore,association_platform,SICCI Business Network,https://sicci.com,Singapore Indian Chamber of Commerce & Industry,SME Centre and India-Singapore trade matchmaking,https://sicci.com,A
+Malaysia,B2C_marketplace,Shopee Malaysia,https://shopee.com.my,Largest B2C e-commerce marketplace in Malaysia,10% LVG sales tax applies to overseas goods <= MYR 500,https://www.ey.com,B
+Malaysia,B2C_marketplace,Lazada Malaysia,https://www.lazada.com.my,Major regional B2C marketplace,Strong LazMall tier for branded eco personal care,https://www.ey.com,B
+Malaysia,retail_chain,Mydin Hypermarket,https://www.mydin.com.my,Major Malaysian wholesale/hypermarket chain,Strong Indian-Muslim/diaspora customer base; bulk buyer,https://www.mydin.com.my,A
+Malaysia,eco_retail,The Hive Bulk Foods,https://www.thehiveecostore.com,Malaysia's first major zero-waste store chain,"Multiple Klang Valley outlets (Bangsar, TTDI, Ampang, PJ)",https://www.thehiveecostore.com,A
+Malaysia,eco_retail,NUDE The Zero Waste Store,https://earthheir.com,Package-free neighborhood eco store in PJ,Personal care and home cleaning alternatives,https://earthheir.com,B
+Malaysia,eco_retail,Frangipani Bulk,https://www.theedgemalaysia.com,Boutique zero-waste personal care store,Located at The Linc KL; handmade/natural focus,https://www.theedgemalaysia.com,B
+Malaysia,trade_show,HOMEDEC Malaysia,https://www.showsbee.com,Malaysia's leading home design & living expo,April 22-25 2027 at Kuala Lumpur Convention Centre (KLCC),https://www.showsbee.com,B
+South Africa,B2C_marketplace,Takealot,https://www.takealot.com/sell,South Africa's largest B2C marketplace,Approx. R400/month seller fee plus category success & FBT fees,https://www.takealot.com/sell,A
+South Africa,eco_retail,Faithful to Nature,https://www.faithful-to-nature.co.za,South Africa's top online eco/natural retailer,Strict ingredient/packaging curation; ideal fit for RUDHO,https://www.faithful-to-nature.co.za,A
+South Africa,eco_retail,Wellness Warehouse,https://www.wellnesswarehouse.com,Leading natural health and eco retail chain,Strong omnichannel footprint across SA cities,https://www.wellnesswarehouse.com,A
+South Africa,eco_retail,Shop Zero,https://www.shopzero.co,Zero-waste online eco hub (Cape Town),Curated plastic-free home and oral care swaps,https://www.shopzero.co,A
+South Africa,eco_retail,The Refillery,https://www.bizcommunity.com,Zero-waste refill grocery & lifestyle chain,Outlets in Fourways (Cedar Square) and Sandton (Morningside),https://www.bizcommunity.com,B
+South Africa,ethnic_grocery_online,The Spice Emporium,https://www.spiceemporium.co.za,Major Indian grocery importer/retailer/wholesaler,Durban CBD & Reservoir Hills; wholesale division semart.co.za,https://www.spiceemporium.co.za,A
+South Africa,trade_show,Decorex Africa,https://www.decorex.co.za,"Africa's top decor, design, and eco-living show",Cape Town June 3-6 2027; Joburg July 29-Aug 1 2027,https://www.decorex.co.za,A
+Mauritius,retail_chain,Super U Mauritius,https://coeurdeville.mu,Major supermarket chain across Mauritius,Grand Bay and Flacq hypermarket hubs,https://coeurdeville.mu,A
+Mauritius,retail_chain,Winner's Supermarkets,https://www.winners.mu,Largest supermarket chain in Mauritius,"Head office at Tribeca Mall, Trianon",https://www.winners.mu,A
+Mauritius,retail_chain,Lolo Hyper / Supermarket,https://www.lolo.mu,Established local supermarket chain,Head office at Morcellement St Andre,https://www.lolo.mu,A
+Mauritius,retail_chain,Intermart Mauritius,https://www.intermartmauritius.com,Major supermarket chain,Head office in Curepipe,https://www.intermartmauritius.com,A
+Mauritius,retail_chain,Dreamprice Supermarket,https://www.dreamprice.mu,Value-oriented supermarket chain,Head office in Rose Belle,https://www.dreamprice.mu,A
+Mauritius,eco_retail,Ecolife Mauritius,https://www.ecolifeltd.com,Dedicated zero-waste reusable products retailer,Strong local alignment with plastic-free island mandate,https://www.ecolifeltd.com,A
+Mauritius,directory,EcoMauritius.mu,https://ecomauritius.mu,Green business and eco-products directory,Useful for finding niche island eco distributors,https://ecomauritius.mu,B
+Kenya,B2C_marketplace,Jumia Kenya,https://vendorhub.jumia.co.ke,Leading pan-African B2C marketplace in Kenya,Free registration; category commissions and Jumia Express fees,https://vendorhub.jumia.co.ke,A
+Kenya,B2C_marketplace,Kilimall Kenya,https://seller.kilimall.ke,Major Kenya-focused B2C marketplace,Supports Fulfilled by Kilimall (FBK) warehousing,https://seller.kilimall.ke,A
+Kenya,eco_retail,Healthy U Kenya,https://www.healthyu.co.ke,Leading natural health & personal care retail chain,"Prime mall locations (Sarit Centre, The Junction, Capital Centre)",https://www.healthyu.co.ke,A
+Kenya,retail_chain,Naivas Supermarket,https://naivas.info,Kenya's largest supermarket chain,Dedicated digital supplier onboarding portal at naivas.info/suppliers,https://naivas.info,A
+Kenya,retail_chain,Chandarana Foodplus,https://www.kenyatradeportal.go.ke,Upscale supermarket chain (Indian-origin founders),"Carries organic, specialty, and imported household goods",https://www.kenyatradeportal.go.ke,A
+Kenya,retail_chain,Carrefour Kenya,https://www.carrefour.ke,Major hypermarket chain (Majid Al Futtaim),Strong sustainability positioning in Nairobi malls,https://www.kenyatradeportal.go.ke,A
+Kenya,retail_chain,Quickmart Supermarket,https://www.kenyatradeportal.go.ke,Major nationwide Kenyan supermarket chain,Rapidly expanded into former Tuskys locations,https://www.kenyatradeportal.go.ke,A

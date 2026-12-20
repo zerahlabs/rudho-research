@@ -1,0 +1,50 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "niche-reddit-mcp": {
+      "type": "local",
+      "command": ["uvx", "niche-reddit-mcp"],
+      "enabled": true,
+      "environment": {
+        "REDDIT_CLIENT_ID": "",
+        "REDDIT_CLIENT_SECRET": ""
+      }
+    },
+    "niche-google-trends-mcp": {
+      "type": "local",
+      "command": ["uvx", "niche-google-trends-mcp"],
+      "enabled": true
+    },
+    "niche-producthunt-mcp": {
+      "type": "local",
+      "command": ["uvx", "niche-producthunt-mcp"],
+      "enabled": true,
+      "environment": {
+        "PRODUCTHUNT_TOKEN": ""
+      }
+    },
+    "niche-g2-mcp": {
+      "type": "local",
+      "command": ["uvx", "niche-g2-mcp"],
+      "enabled": true
+    },
+    "niche-github-issues-mcp": {
+      "type": "local",
+      "command": ["uvx", "niche-github-issues-mcp"],
+      "enabled": true,
+      "environment": {
+        "GITHUB_TOKEN": ""
+      }
+    },
+    "niche-hackernews-mcp": {
+      "type": "local",
+      "command": ["uvx", "niche-hackernews-mcp"],
+      "enabled": true
+    },
+    "niche-alternativeto-mcp": {
+      "type": "local",
+      "command": ["uvx", "niche-alternativeto-mcp"],
+      "enabled": true
+    }
+  }
+}

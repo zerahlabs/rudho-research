@@ -1,0 +1,49 @@
+url,domain,title,what_it_shows,grade
+https://hts.usitc.gov/,hts.usitc.gov,"USITC Harmonized Tariff Schedule of the United States (HTSUS)","Official Column 1 MFN duty rates for HTS 9603.21, 7418.10, 4419.90, 9615.19, 6302.60/91/93, 4602.19, 9617.00, 4818, 9608.10, 5601.21, 4421.99, 4910.00, 1209.99, 5609.00, 1404.90",A
+https://www.cbp.gov/,cbp.gov,"U.S. Customs and Border Protection — De Minimis Suspension (EO 14324)","Confirms global suspension of $800 Section 321 de minimis effective Aug 29, 2025; Entry Type 86 closed; formal/informal ACE entries required",A
+https://www.whitehouse.gov/,whitehouse.gov,"Executive Order 14388 (Feb 2026) — De Minimis Continuation","Continues and refines global de minimis suspension for postal and non-postal imports",A
+https://www.federalregister.gov/,federalregister.gov,"Federal Register — Section 232 Copper Tariff Proclamation (2025)","Original July 30, 2025 Section 232 copper tariff determination (effective Aug 1, 2025)",A
+https://www.ey.com/,ey.com,"EY Tax News — Section 232 Copper Proclamation 11021 (April 2026)","Details April 6, 2026 overhaul shifting Section 232 copper duties to 50% of full customs value under Chapter 99 (9903.82), capturing HTS 7418 & 7419 copperware",B
+https://www.greatlakescustomslaw.com/,greatlakescustomslaw.com,"Great Lakes Customs Law — Proclamation 11021 Chapter 99 Analysis","Explains elimination of 2025 dual-line copper-content valuation rule in favor of full customs value 50% duty on 7418/7419",B
+https://www.pib.gov.in/,pib.gov.in,"Press Information Bureau India — US-India Interim Bilateral Trade Agreement & Canada-India CEPA (Dec 2026)","Official Indian government statements on Dec 2026 US-India Interim Bilateral Trade Agreement (17% proposed cap) and Dec 12, 2026 conclusion of Canada-India CEPA negotiations",A
+https://ustariffrates.com/,ustariffrates.com,"US Tariff Rates — India Import Duty Stack 2026","Summarizes MFN + 10% Section 301 duty baseline on Indian imports in mid-2026 post-SCOTUS ruling and ongoing Section 232 overlays",B
+https://www.ftc.gov/,ftc.gov,"Federal Trade Commission — Bamboo Textile & Made in USA Guides","Mandates 'Rayon/Viscose made from bamboo' labelling under Textile Fiber Products Identification Act; bans unqualified 'Made in USA' on imported raw materials",A
+https://www.aphis.usda.gov/,aphis.usda.gov,"USDA APHIS — Lacey Act Phase VII & ISPM 15 WPM Requirements","Phase VII declaration coverage for all remaining plant-product HTS codes including bamboo/wood/rattan; mandatory electronic filing via ACE/LAWGS since Jan 2026; ISPM 15 WPM rules",A
+https://www.ul.com/,ul.com,"UL Solutions — US State Packaging EPR Status 2026","Tracks enacted packaging EPR laws across CA (SB 54), OR (SB 582), CO (HB 22-1355), WA (SB 5284), MN (HF 3911), ME (LD 1541), and MD",B
+https://www.ecoenclose.com/,ecoenclose.com,"EcoEnclose — 2026 US Packaging EPR Compliance Timeline","Details active invoicing in OR/CO, CA SB 54 2027 fees, WA/MN 2029 timelines, and Maine LD 1541 pause (no stewardship bid)",B
+https://www.avalara.com/,avalara.com,"Avalara — US State Sales Tax Economic Nexus Thresholds 2026","Confirms CA ($500k), NY ($500k + 100 txns), TX ($500k), FL ($100k taxable) economic nexus thresholds",B
+https://www.cbsa-asfc.gc.ca/,cbsa-asfc.gc.ca,"Canada Border Services Agency — Customs Tariff Schedule","Official Canadian MFN and GPT tariff rates for 9603.21, 7418.10, 6302.60, 4419.90, 9615.19, 4602.19, 9617.00, 4818 and CAD $20 non-CUSMA de minimis",A
+https://www.international.gc.ca/,international.gc.ca,"Global Affairs Canada — Canada-India CEPA Negotiations Update (Dec 2026)","Confirms conclusion of Canada-India CEPA negotiations on Dec 12, 2026 (97.77% tariff lines to zero duty once signed/ratified in 2027+)",A
+https://www.canada.ca/,canada.ca,"Government of Canada — CFIA Directives D-02-12 & D-98-08, CCPSA, Competition Bureau Labelling, GST/HST","Official Canadian rules for wood/bamboo quarantine (D-02-12), ISPM 15 wood packaging (D-98-08), bilingual EN/FR labelling, textile fibre declarations, and Nova Scotia 14% HST",A
+https://www.circularmaterials.ca/,circularmaterials.ca,"Circular Materials — Ontario Full EPR Transition Jan 1, 2026","Confirms completion of Ontario Blue Box transition to 100% producer-funded EPR and unified statewide material list",A
+https://www.eeq.ca/,eeq.ca,"Éco Entreprises Québec — Individual Producer Responsibility Modernization","Details Quebec packaging EPR modernization and eco-modulated fee framework",A
+https://www.trade.gov/,trade.gov,"US International Trade Administration — Canada Labelling & Quebec Bill 96","Explains federal bilingual EN/FR rules and Quebec Charter of the French Language prominence requirements",A
+https://www.retailcouncil.org/,retailcouncil.org,"Retail Council of Canada — Provincial Sales Tax Rates 2025-2026","Confirms GST/HST/PST/QST rates across all provinces including Nova Scotia reduction to 14% HST on Apr 1, 2025",B
+https://usafacts.org/,usafacts.org,"USAFacts — US Census ACS Tamil-Speaking Population","Documents ~400,000 Tamil speakers (5+) in the US; top states CA (~77,000+), TX (~68,000+), NJ (~27,000+)",B
+https://www.statcan.gc.ca/,statcan.gc.ca,"Statistics Canada — Tamil Diaspora Census Profile (referenced via Wikipedia/SettleCanada)","Documents ~238,000-240,000 Canadian Tamils (150,000+ mother tongue, 112,000+ spoken at home), heavily concentrated in GTA",B
+https://www.cleaninginstitute.org/,cleaninginstitute.org,"American Cleaning Institute — US Cleaning Sector Output","Reports broader US cleaning product sector output at $88.5B annually",B
+https://www.reedintelligence.com/,reedintelligence.com,"Reed Intelligence — North America Natural Household Cleaners Market","Reports North America natural household cleaners market over $2.3B, 31%-41% global share, 8%-12% CAGR",C
+https://www.mordorintelligence.com/,mordorintelligence.com,"Mordor Intelligence — Global Green Cleaning Market Report","Tracks global green cleaning scaling past $37B-$39B and bio-based/refillable trends",C
+https://www.airliftusa.com/,airliftusa.com,"Airlift USA — Ocean Freight Transit Times & US Tariff Updates","Chennai/Tuticorin to US LA/LB (23-42 days), NY/NJ (22-48 days), Savannah (24-58 days); notes GSP remains terminated",C
+https://fetna.org/,fetna.org,"Federation of Tamil Sangams of North America (FeTNA)","Official website with contact@fetna.org and +1 (866) 338-6244 helpline",A
+https://njtamilsangam.net/,njtamilsangam.net,"New Jersey Tamil Sangam (NJTS)","Official site publishing info@njtamilsangam.org and events@njtamilsangam.org",A
+https://dfwmts.org/,dfwmts.org,"Metroplex Tamil Sangam (Dallas-Fort Worth)","Official site publishing info@dfwmts.org and president@dfwmts.org",A
+https://northtexastamil.org/,northtexastamil.org,"North Texas Tamil Sangam (NTTS)","Official site publishing info@NorthTexasTamil.org",A
+https://gatamilsangam.org/,gatamilsangam.org,"Greater Atlanta Tamil Sangam (GATS)","Official site publishing contact@gatamilsangam.org",A
+https://canadatamilsangam.com/,canadatamilsangam.com,"Canada Tamil Sangam","Official site publishing info@canadatamilsangam.com and +1 647-947-7543",A
+https://tamilcentre.ca/,tamilcentre.ca,"Tamil Centre Directory — CTCC & CTC Contacts","Directory listing CTCC (info@ctcc.ca / 416-335-9791) and CTC (info@canadiantamilcongress.ca / 647-300-1973)",B
+https://www.tana.org/,tana.org,"Telugu Association of North America (TANA)","Official site publishing info@tana.org and 1-855-687-8262",A
+https://www.natsworld.org/,natsworld.org,"North America Telugu Society (NATS)","Official site publishing info@natsworld.org and +1-888-483-5848",A
+https://www.hosindia.com/,hosindia.com,"House of Spices (Laxmi) Official Site","Official US importer/distributor site publishing 718-507-4600 and customerservice@houseofspicesindia.com",A
+https://www.quicklly.com/,quicklly.com,"Quicklly Online South Asian Marketplace","Official site publishing newstoresetup@quicklly.com, hello@quicklly.com, +1 (708) 406-9922",A
+https://www.unfi.com/,unfi.com,"UNFI (United Natural Foods Inc.) Supplier Info","Official site publishing UNFIUpNext@unfi.com, 888-401-8634, US warehouse/bank requirements",A
+https://www.kehe.com/,kehe.com,"KeHE Distributors Corporate Site","Official site publishing 630-343-0000 and supplier onboarding portal",A
+https://www.wholefoodsmarket.com/,wholefoodsmarket.com,"Whole Foods Market Supplier Portal","Official site publishing 512-477-4455, 1-844-936-8255, Potential Supplier Portal",A
+https://about.sprouts.com/,about.sprouts.com,"Sprouts Farmers Market Supplier Submissions","Official site publishing submissions@sprouts.com and sample office address",A
+https://earthhero.com/,earthhero.com,"EarthHero Eco-Friendly Online Retailer","Official site publishing hello@earthhero.com and +1 720-213-6404",A
+https://puritylife.com/,puritylife.com,"Purity Life Health Products LP","Official Canadian national distributor site publishing info@puritylife.com and 1-519-853-3511",A
+https://www.healthyplanetcanada.com/,healthyplanetcanada.com,"Healthy Planet Canada","Official Canadian natural retailer site publishing support@healthyplanetcanada.com and 1-888-974-4722",A
+https://well.ca/,well.ca,"Well.ca Canadian Online Retailer","Official Canadian e-commerce site (McKesson Canada) publishing info@well.ca and 1-866-640-3800",A
+https://nynow.com/,nynow.com,"NY NOW 2027 Wholesale Market","Official dates: Winter Jan 31-Feb 2, 2027; Summer Aug 8-10, 2027, Javits Center NYC",A
+https://cosmoprofnorthamerica.com/,cosmoprofnorthamerica.com,"Cosmoprof North America 2027","Official dates: Miami Jan 26-28, 2027; Las Vegas Jul 13-15, 2027",A
+https://chfa.ca/,chfa.ca,"CHFA NOW 2027 Trade Shows (Vancouver & Toronto)","Official dates: Vancouver Apr 30-May 2, 2027; Toronto Sep 24-26, 2027",A

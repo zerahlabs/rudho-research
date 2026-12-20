@@ -1,0 +1,56 @@
+country,category,name,url,what_it_is,notes,source_url,grade
+United Arab Emirates,B2C_marketplace,Amazon.ae,https://www.amazon.ae,Leading B2C marketplace in UAE,"Major fulfillment hub in Abu Dhabi; eco/personal care/kitchenware categories",https://www.marknteladvisors.com,B
+United Arab Emirates,B2C_marketplace,Noon,https://www.noon.com,Regional B2C marketplace,"Strong GCC footprint (UAE, KSA, Egypt); operates Noon Minutes q-commerce",https://www.base.com,B
+United Arab Emirates,B2C_marketplace,Namshi,https://www.namshi.com,Fashion & beauty B2C marketplace,"Owned by Noon; strong beauty/clean personal care audience",https://www.namshi.com,A
+United Arab Emirates,quick_commerce,Talabat Mart / InstaShop,https://www.talabat.com,Q-commerce & grocery delivery,"Talabat absorbed InstaShop in early 2025; USD 2.5B+ combined GMV",https://www.mordorintelligence.com,B
+United Arab Emirates,quick_commerce,Noon Minutes,https://www.noon.com,15-45 min dark-store delivery,"Scaling dark stores incl. ADNOC Distribution station hubs",https://www.mordorintelligence.com,B
+United Arab Emirates,quick_commerce,Careem Quik,https://www.careem.com,Super-app rapid grocery delivery,"Hyper-local dark stores in Dubai/Abu Dhabi",https://www.iwebdatascraping.com,B
+United Arab Emirates,ethnic_grocery_online,Lulu Online UAE,https://www.luluhypermarket.com,Hypermarket & Indian-preferred e-grocery,"Physical hypermarket-backed fulfillment across GCC",https://www.luluhypermarket.com,A
+United Arab Emirates,retail_chain,Carrefour UAE (MAF),https://www.carrefouruae.com,Major hypermarket chain & online,"Majid Al Futtaim operator; sustainable/organic aisles",https://www.iwebdatascraping.com,B
+United Arab Emirates,eco_retail,Shift Eco,https://shifteco.ae,Curated eco & zero-waste store,"Personal care, home essentials, B2B corporate gifts; Dubai HQ, GCC shipping",https://shifteco.ae,A
+United Arab Emirates,eco_retail,Hybrid Hippie,https://hybrid-hippie.com,Zero-waste lifestyle eco store,"Dubai-based; stocks bamboo earbuds, toothbrushes, starter kits",https://hybrid-hippie.com,A
+United Arab Emirates,eco_retail,Eco Living Store,https://ecolivingstore.com,Plastic-free home & personal care store,"UAE-focused sustainable alternatives",https://ecolivingstore.com,A
+United Arab Emirates,eco_retail,Bambuyu,https://bambuyu.com,Bamboo tissue & hygiene brand/store,"Tree-free bamboo toilet paper, facial & kitchen rolls; ships GCC-wide",https://bambuyu.com,A
+United Arab Emirates,eco_retail,BasharaCare,https://www.basharacare.com,Beauty & personal care e-retailer,"Carries eco bamboo brands like Bambuyu",https://www.basharacare.com,A
+United Arab Emirates,eco_retail,Anzu Products,https://anzuproducts.com,Bamboo hygiene & tissue supplier,"B2C & corporate sustainability mandates in UAE/GCC",https://anzuproducts.com,A
+United Arab Emirates,trade_show,Beautyworld Middle East,https://beautyworld-middle-east.ae.messefrankfurt.com,Premier MENA beauty/personal care expo,"2026: Oct 6-8 DWTC; 2027: Oct 19-21 DEC Expo City Dubai",https://www.sofw.com,B
+United Arab Emirates,trade_show,Gulfood,https://www.gulfood.com,Mega F&B & hospitality sourcing expo,"2027: Mar 15-19 DWTC & DEC Expo City Dubai",https://www.dwtc.com,A
+United Arab Emirates,association_platform,Gulf Tamil Sangam,https://www.gulftamilsangam.com,UAE Tamil diaspora umbrella portal,"Connects Tamil community across Dubai, Sharjah, Abu Dhabi",https://www.gulftamilsangam.com,A
+Saudi Arabia,B2C_marketplace,Amazon.sa,https://www.amazon.sa,Leading B2C marketplace in KSA,"Broad household, kitchen, personal care & eco filter",https://www.amazon.sa,A
+Saudi Arabia,B2C_marketplace,Noon KSA,https://www.noon.com/saudi-en/,Top regional B2C marketplace in KSA,"Strong local fulfillment & Noon Minutes",https://www.clickpost.ai,B
+Saudi Arabia,quick_commerce,Keeta,https://www.keeta-global.com,Rapid delivery challenger (Meituan),"Entered Saudi delivery market aggressively in 2025-2026",https://www.redseer.com,B
+Saudi Arabia,quick_commerce,Talabat / Jahez / HungerStation,https://www.talabat.com,Q-commerce & delivery apps,"Multi-category rapid retail expansion beyond food",https://www.redseer.com,B
+Saudi Arabia,retail_chain,Panda Retail Company,https://panda.sa,Largest Saudi grocery retail chain,"Wide consumer reach across KSA",https://panda.sa,A
+Saudi Arabia,retail_chain,Tamimi Markets,https://www.tamimimarkets.com,Upscale supermarket chain,"Strong organic/eco/imported personal care assortment",https://www.tamimimarkets.com,A
+Saudi Arabia,ethnic_grocery_online,Lulu Hypermarket KSA,https://www.luluhypermarket.com/en-sa,South Indian-origin hypermarket online,"Large expat & Saudi family base",https://www.luluhypermarket.com,A
+Saudi Arabia,trade_show,The Saudi Food Show,https://www.thesaudifoodshow.com,F&B & hospitality trade show,"2026: Sep 27-29, Jeddah Superdome",https://www.thesaudifoodshow.com,A
+Saudi Arabia,trade_show,Foodex Saudi,https://www.foodexsaudiexpo.com,Food & retail sourcing exhibition,"2027: Jan 26-28, The Arena Riyadh",https://www.foodexsaudiexpo.com,A
+Saudi Arabia,trade_show,Saudi Food Expo,https://www.saudifoodexpo.com,Saudi F&B & packaging exhibition,"2027: Jun 20-23, Saudi Arabia",https://www.saudifoodexpo.com,A
+Saudi Arabia,directory,SABER Platform (SASO),https://saber.sa,Official conformity certification portal,"Mandatory PCoC & SCoC for regulated imports",https://www.intertek.com,B
+Qatar,retail_chain,Al Meera,https://www.almeera.com.qa,National Qatari supermarket chain,"Largest local retail footprint; online orders",https://www.almeera.com.qa,A
+Qatar,ethnic_grocery_online,Lulu Hypermarket Qatar,https://www.luluhypermarket.com/en-qa,Hypermarket & Indian-preferred online grocery,"Major Doha expat & local buyer",https://www.luluhypermarket.com,A
+Qatar,ethnic_grocery_online,Safari Group Qatar,https://safarigroup.com,South Indian-origin hypermarket group,"Strong FMCG/household importer in Doha",https://safarigroup.com,B
+Qatar,quick_commerce,Talabat Mart Qatar,https://www.talabat.com/qatar,Leading q-commerce & grocery delivery,"Dominant rapid-delivery app in Doha",https://www.mordorintelligence.com,B
+Qatar,trade_show,Hospitality Qatar,https://hospitalityqatar.com,HORECA & hotel supply exhibition,"2027: Oct 26-28, DECC Doha",https://hospitalityqatar.com,A
+Kuwait,retail_chain,The Sultan Center,https://www.sultan-center.com,Leading Kuwaiti supermarket chain,"High share of imported & eco household goods",https://daleeeel.com,B
+Kuwait,ethnic_grocery_online,Lulu Hypermarket Kuwait,https://www.luluhypermarket.com/en-kw,Hypermarket & Indian-preferred online grocery,"Major Kuwait expat & family retailer",https://www.luluhypermarket.com,A
+Kuwait,ethnic_grocery_online,Grand Hyper Kuwait,https://www.grandhyper.com,South Indian-origin hypermarket chain,"Strong value retail footprint in Kuwait",https://www.grandcorporate.com,A
+Kuwait,quick_commerce,Talabat Mart Kuwait,https://www.talabat.com/kuwait,Leading q-commerce platform in Kuwait,"Fast-moving personal care & home staples",https://www.mordorintelligence.com,B
+Kuwait,association_platform,Kuwait Tamil Sangam,https://kuwaittamilsangam.com,Kuwait Tamil diaspora portal,"Embassy-registered community network",https://kuwaittamilsangam.com,A
+Oman,ethnic_grocery_online,Lulu Hypermarket Oman,https://www.luluhypermarket.com/en-om,Leading hypermarket & online grocery in Oman,"Strong nationwide footprint",https://www.luluhypermarket.com,A
+Oman,ethnic_grocery_online,Nesto Hypermarket Oman,https://nestogroup.com,South Indian-origin hypermarket chain,"Growing Oman presence",https://nestogroup.com,B
+Oman,quick_commerce,Talabat Mart Oman,https://www.talabat.com/oman,Leading q-commerce platform in Oman,"Fast delivery of household & personal care items",https://www.mordorintelligence.com,B
+Oman,directory,Oman Chamber of Commerce & Industry,https://chamberoman.om,Official Oman trade chamber portal,"Co-organizes Oman-India Business Forums",https://www.gov.om,A
+Bahrain,retail_chain,Alosra Supermarket,https://www.alosraonline.com,Upscale Bahraini supermarket & e-grocery,"BMMI group; strong eco & specialty assortment",https://www.alosraonline.com,A
+Bahrain,retail_chain,Ramez Group,https://ramezgroup.com,Major value hypermarket & wholesale chain,"Bahrain HQ, regional GCC distribution",https://ramezgroup.com,A
+Bahrain,ethnic_grocery_online,Lulu Hypermarket Bahrain,https://www.luluhypermarket.com/en-bh,Hypermarket & online grocery,"Key Indian/South Asian & mainstream channel",https://www.luluhypermarket.com,A
+Bahrain,quick_commerce,Talabat Mart Bahrain,https://www.talabat.com/bahrain,Leading q-commerce platform in Bahrain,"Dark-store rapid delivery",https://www.mordorintelligence.com,B
+Maldives,eco_retail,Ecolux Maldives,https://ecoluxmv.com,Eco resort & hotel amenity supplier,"Bamboo dental/shaving kits, biodegradable toiletries",https://ecoluxmv.com,A
+Maldives,eco_retail,Lacuna Maldives,https://lacunamaldives.com,Resort supply & eco packaging importer,"In-room amenities tailored for Maldives resorts",https://lacunamaldives.com,A
+Maldives,B2B_marketplace,Bestbuy Maldives (BBM),https://www.bb-mld.com,Leading resort-supply distributor,"Wide F&B & hospitality distribution across atolls",https://www.bb-mld.com,A
+Maldives,trade_show,Hotel Asia Maldives,https://www.hotelasiamaldives.com,Flagship hospitality & resort expo,"2026: Sep 27-30, Hulhumalé / Malé",https://worldchefs.org,B
+Maldives,association_platform,Maldives Tamil Sangam,https://maldivestamils.org,Maldives Tamil diaspora portal,"Community & cultural network in Malé",https://maldivestamils.org,A
+Sri Lanka,B2C_marketplace,Daraz Sri Lanka,https://www.daraz.lk,Leading B2C e-commerce marketplace,"Alibaba-owned; largest online personal care/home platform",https://www.daraz.lk,A
+Sri Lanka,retail_chain,Keells Supermarket,https://www.keellssuper.com,Major supermarket chain & online grocery,"Strong sustainability & bag-reduction initiatives",https://www.keellssuper.com,A
+Sri Lanka,retail_chain,Cargills Food City / Online,https://cargillsonline.com,Largest Sri Lankan supermarket network,"Island-wide FMCG & household reach",https://cargillsonline.com,A
+Sri Lanka,directory,The Ceylon Chamber of Commerce,https://www.chamber.lk,Apex trade chamber & Indo-Lanka desk,"Hosts Indo-Lanka Chamber of Commerce & Industry",https://www.chamber.lk,A

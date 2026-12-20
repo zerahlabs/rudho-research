@@ -1,0 +1,52 @@
+country,category,name,url,what_it_is,notes,source_url,grade
+Germany,B2C_marketplace,Amazon.de,https://www.amazon.de/,Largest B2C marketplace in Germany,Requires GPSR EU RP details & LUCID VerpackG ID on seller listings,https://eur-lex.europa.eu/eli/reg/2023/988,A
+Germany,B2C_marketplace,Otto,https://www.otto.de/,Major German B2C home & lifestyle marketplace,Strong home/kitchenware category; German language & EPR mandatory,https://www.otto.de/,B
+Germany,B2B_marketplace,WLW (Wer liefert was),https://www.wlw.de/,Leading DACH B2B supplier discovery platform,German-language industrial & wholesale directory (Visable group),https://www.wlw.de/,B
+Germany,quick_commerce,Picnic DE,https://picnic.app/,Scheduled EV online supermarket,Operating in NL/DE/FR; high sustainability alignment,https://picnic.app/,A
+Germany,quick_commerce,Flink DE,https://www.goflink.com/,Ultra-fast dark-store grocery delivery,Operating in DE & NL,https://www.goflink.com/,A
+Germany,ethnic_grocery_online,Jamoona,https://www.jamoona.com/,Online Indian & South Asian grocery,Ships across Germany and EU,https://www.jamoona.com/,B
+Germany,ethnic_grocery_online,Namma Markt,https://www.nammamarkt.com/,Indian grocery e-commerce in Germany,Diaspora-targeted online store,https://www.nammamarkt.com/,B
+Germany,eco_retail,dm-drogerie markt,https://www.dm.de/,Drugstore & eco personal-care chain,Major target for bamboo toothbrushes & cotton buds,https://www.dm.de/,A
+Germany,eco_retail,Rossmann,https://unternehmen.rossmann.de/,Drugstore & household chain,Purchasing inbox einkauf@rossmann.de; private label privatelabel@rossmann.de,https://unternehmen.rossmann.de/,A
+Germany,eco_retail,Alnatura,https://www.alnatura.de/,Organic supermarket chain,Key natural retail channel in Germany,https://www.alnatura.de/,A
+Germany,eco_retail,Denns BioMarkt,https://www.biomarkt.de/,Organic supermarket chain (dennree),Strong DE/AT footprint,https://www.biomarkt.de/,A
+Germany,trade_show,Ambiente & Christmasworld 2027,https://www.messefrankfurt.com/,Premier consumer goods/kitchen/eco fair,Frankfurt: 29 Jan – 2 Feb 2027 (co-located),https://www.messefrankfurt.com/,A
+Germany,trade_show,BioFach 2027,https://www.biofach.de/,World's leading organic trade fair,Nuremberg: 16 – 19 Feb 2027,https://www.biofach.de/,A
+France,B2C_marketplace,Amazon.fr,https://www.amazon.fr/,Leading B2C marketplace in France,Triman/Info-tri & SYDEREP IDU compliance strictly enforced,https://www.packintelx.com/,B
+France,B2C_marketplace,Cdiscount,https://www.cdiscount.com/,Major French B2C general marketplace,Strong home & kitchenware traffic,https://www.cdiscount.com/,B
+France,B2C_marketplace,ManoMano,https://www.manomano.fr/,Home improvement & eco home marketplace,High-fit for bamboo/wood kitchen & home items,https://www.manomano.fr/,B
+France,B2B_marketplace,Ankorstore,https://www.ankorstore.com/,European B2B wholesale marketplace (French HQ),Connects zero-waste brands with independent EU/CH boutiques,https://www.ankorstore.com/,B
+France,B2B_marketplace,Europages,https://www.europages.com/,Pan-European B2B sourcing directory,Strong in FR/DE/IT/ES wholesale discovery,https://www.europages.com/,B
+France,ethnic_grocery_online,Annachi,https://www.annachi.fr/,Tamil/Sri Lankan & Indian grocery online + retail,La Courneuve Paris; delivers across France & EU,https://www.annachi.fr/,A
+France,eco_retail,Biocoop,https://www.biocoop.fr/,Leading organic cooperative chain,Dedicated supplier intake portal,https://www.biocoop.fr/,A
+France,eco_retail,Naturalia,https://www.naturalia.fr/,Organic retail chain,Strong urban footprint in Paris & major cities,https://www.naturalia.fr/,A
+France,trade_show,Maison&Objet 2027,https://www.maison-objet.com/,"Premier home, design & lifestyle fair",Paris: Jan 14–18 2027 (winter edition); Sept 2027 autumn,https://www.maison-objet.com/,B
+Netherlands,B2C_marketplace,Bol.com,https://www.bol.com/,Dominant Benelux B2C marketplace,Essential Dutch/Belgian e-commerce channel,https://www.bol.com/,B
+Netherlands,B2C_marketplace,Amazon.nl,https://www.amazon.nl/,Amazon Netherlands marketplace,Growing personal care & kitchenware categories,https://www.amazon.nl/,B
+Netherlands,quick_commerce,Picnic NL,https://picnic.app/,EV-fleet online supermarket,Strong presence across Netherlands,https://picnic.app/,A
+Netherlands,eco_retail,Ekoplaza,https://www.ekoplaza.nl/,Organic supermarket chain (Udea),Leading Dutch organic retail banner,https://www.ekoplaza.nl/,A
+Italy,B2C_marketplace,Amazon.it,https://www.amazon.it/,Leading B2C marketplace in Italy,Requires Italian environmental packaging label codes (e.g. PAP 20),https://www.ecocomply.ai/,B
+Italy,eco_retail,NaturaSì,https://www.naturasi.it/,Leading organic retail chain,Operated by EcorNaturaSì group,https://www.naturasi.it/,A
+Italy,trade_show,Cosmoprof Worldwide Bologna 2027,https://www.cosmoprof.com/,Global beauty & personal-care trade fair,Bologna: 18 – 21 Mar 2027,https://www.cosmoprof.com/,A
+Italy,trade_show,SANA Bologna 2027,https://www.sana.it/,Natural & organic products fair,BolognaFiere: 21 – 23 Feb 2027,https://www.sana.it/,B
+Spain,B2C_marketplace,Amazon.es,https://www.amazon.es/,Leading B2C marketplace in Spain,Requires MITECO EPR producer registration & GPSR RP,https://www.packintelx.com/,B
+Spain,eco_retail,Supermercados Veritas,https://www.veritas.es/,Leading Spanish organic supermarket chain,Requires organic/bio certification,https://www.veritas.es/,A
+Spain,trade_show,BioCultura Madrid,https://www.biocultura.org/,Premier Spanish organic & eco-lifestyle fair,IFEMA Madrid: 26–29 Nov 2026; 2027 edition Nov 2027,https://www.biocultura.org/,A
+Poland,B2C_marketplace,Allegro,https://allegro.pl/,Dominant Polish B2C marketplace,Requests Poland BDO EPR ID from sellers,https://www.packintelx.com/,B
+Poland,B2C_marketplace,Amazon.pl,https://www.amazon.pl/,Amazon Poland marketplace,Alternative cross-border EU fulfillment hub,https://www.amazon.pl/,B
+Poland,eco_retail,Hebe,https://www.hebe.pl/,Major Polish health & beauty retail chain,Owned by Jerónimo Martins Group,https://www.hebe.pl/,B
+Poland,trade_show,Warsaw Home Green 2027,https://warsawhome.eu/,Green interior/lifestyle trade fair,Ptak Warsaw Expo Nadarzyn: 9 – 11 Feb 2027,https://warsawhome.eu/,B
+Sweden,B2C_marketplace,Amazon.se,https://www.amazon.se/,Amazon Sweden marketplace,Requires Naturvårdsverket/NPA EPR compliance,https://www.npa.se/,A
+Sweden,eco_retail,Apoteket AB,https://www.apoteket.se/,Swedish pharmacy & wellness chain,Uses supplierportal.apoteket.se & Validoo,https://www.apoteket.se/,A
+Sweden,trade_show,Formex 2027,https://www.formex.se/,Leading Nordic interior & lifestyle fair,Stockholmsmässan: 19 – 21 Jan 2027,https://www.formex.se/,B
+Denmark,eco_retail,Matas,https://www.matas.dk/,Leading Danish beauty & personal-care chain,Key retail target for sustainable personal care,https://matasgroup.com/,A
+Denmark,trade_show,Formland 2027,https://www.formland.com/,Nordic design & sustainable lifestyle fair,MCH Herning: 31 Jan – 2 Feb 2027 & 15 – 17 Aug 2027,https://www.formland.com/,A
+Switzerland,B2C_marketplace,Galaxus (Digitec Galaxus),https://www.galaxus.ch/,Dominant Swiss online department store,Primary Swiss B2C e-commerce channel; CHF pricing & German/French/Italian listings,https://www.galaxus.ch/,B
+Switzerland,retail_chain,Migros,https://www.migros.ch/,Largest Swiss retail cooperative,Asia sourcing via migros-asia.com,https://www.migrosasia.com/,A
+Switzerland,retail_chain,Coop Switzerland,https://www.coop.ch/,Major Swiss retail cooperative,Strong sustainability/eco private label line,https://www.coop.ch/,B
+Switzerland,ethnic_grocery_online,Aggarwal,https://aggarwal.ch/,Indian grocery importer & retail chain,"Stores in Bern, Zurich, Basel, Baden + wholesale",https://aggarwal.ch/,A
+Switzerland,ethnic_grocery_online,Salpers,https://salpers.ch/,Sri Lankan / South Asian online grocery,Nationwide Swiss delivery,https://salpers.ch/,B
+EU-wide,B2B_marketplace,Faire Europe,https://www.faire.com/,Global/EU B2B wholesale marketplace,Widely used by independent zero-waste & concept stores,https://www.faire.com/,B
+EU-wide,B2B_marketplace,Kompass,https://www.kompass.com/,Global/EU B2B company directory,Useful for finding regional importers/distributors,https://www.kompass.com/,B
+EU-wide,ethnic_grocery_online,Indian Grocery Europe,https://indiangroceryeurope.com/,Pan-EU online Indian grocery platform,"Ships to 30 European countries incl. ES, IT, PL, SE, DK, NL",https://indiangroceryeurope.com/,B
+EU-wide,ethnic_grocery_online,Little India Europe,https://littleindiaeurope.nl/,Pan-EU Indian grocery supplier,"NL-based fulfillment covering PL, ES, DK, IT, SE",https://littleindiaeurope.nl/,B

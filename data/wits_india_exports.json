@@ -1,0 +1,3410 @@
+{
+ "961519": {
+  "2025": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_value_kusd": 903.3,
+   "world_qty": 149486.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 311.86,
+     "qty": 7593.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 130.84,
+     "qty": 4292.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 69.51,
+     "qty": 42360.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 46.74,
+     "qty": 41453.0
+    },
+    {
+     "partner": "Fiji",
+     "value_kusd": 30.87,
+     "qty": 1914.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 25.62,
+     "qty": 993.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 24.75,
+     "qty": 473.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 23.08,
+     "qty": 443.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 18.28,
+     "qty": 1132.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 17.65,
+     "qty": 2623.0
+    },
+    {
+     "partner": "Malaysia",
+     "value_kusd": 16.22,
+     "qty": 1499.0
+    },
+    {
+     "partner": "Mauritius",
+     "value_kusd": 14.96,
+     "qty": 5883.0
+    }
+   ],
+   "n_partners": 83
+  },
+  "2024": {
+   "desc": "Combs, hair-slides and the like of other materi",
+   "world_value_kusd": 1094.98,
+   "world_qty": 139654.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 309.35,
+     "qty": 9590.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 182.12,
+     "qty": 5844.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 78.03,
+     "qty": 4975.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 68.97,
+     "qty": 24820.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 62.79,
+     "qty": 36396.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 34.4,
+     "qty": 2018.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 31.1,
+     "qty": 1226.0
+    },
+    {
+     "partner": "Belgium",
+     "value_kusd": 28.98,
+     "qty": 1830.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 25.25,
+     "qty": 240.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 22.12,
+     "qty": 406.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 20.96,
+     "qty": 1906.0
+    },
+    {
+     "partner": "Mauritius",
+     "value_kusd": 18.39,
+     "qty": 7165.0
+    }
+   ],
+   "n_partners": 80
+  }
+ },
+ "960321": {
+  "2025": {
+   "desc": "Tooth brushes, including dental-plate brushes",
+   "world_value_kusd": 92039.83,
+   "world_qty": 436296000.0,
+   "qty_unit": "Item",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 15893.41,
+     "qty": 74566700.0
+    },
+    {
+     "partner": "Belgium",
+     "value_kusd": 13776.17,
+     "qty": 70483200.0
+    },
+    {
+     "partner": "Brazil",
+     "value_kusd": 7297.8,
+     "qty": 55296200.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 6307.49,
+     "qty": 21323100.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 4506.19,
+     "qty": 22424600.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 4000.81,
+     "qty": 21136500.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 3672.4,
+     "qty": 26201500.0
+    },
+    {
+     "partner": "Korea, Rep.",
+     "value_kusd": 3350.79,
+     "qty": 7448950.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 3100.05,
+     "qty": 10075800.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 2813.94,
+     "qty": 8679340.0
+    },
+    {
+     "partner": "Indonesia",
+     "value_kusd": 2234.56,
+     "qty": 11796700.0
+    },
+    {
+     "partner": "Russian Federation",
+     "value_kusd": 2153.56,
+     "qty": 9061600.0
+    }
+   ],
+   "n_partners": 110
+  },
+  "2024": {
+   "desc": "Tooth brushes, including dental-plate brushes",
+   "world_value_kusd": 74509.15,
+   "world_qty": 363063000.0,
+   "qty_unit": "Item",
+   "top_partners": [
+    {
+     "partner": "Belgium",
+     "value_kusd": 11951.77,
+     "qty": 66679300.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 11304.55,
+     "qty": 39544400.0
+    },
+    {
+     "partner": "Brazil",
+     "value_kusd": 6813.08,
+     "qty": 64141600.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 4846.61,
+     "qty": 23170800.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 3498.5,
+     "qty": 12783200.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 3144.99,
+     "qty": 12913600.0
+    },
+    {
+     "partner": "Korea, Rep.",
+     "value_kusd": 2699.94,
+     "qty": 6411510.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 2467.93,
+     "qty": 8565210.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 2387.51,
+     "qty": 19856900.0
+    },
+    {
+     "partner": "Indonesia",
+     "value_kusd": 2085.35,
+     "qty": 11937400.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 1599.49,
+     "qty": 2201940.0
+    },
+    {
+     "partner": "Colombia",
+     "value_kusd": 1468.5,
+     "qty": 10655900.0
+    }
+   ],
+   "n_partners": 111
+  }
+ },
+ "741810": {
+  "2025": {
+   "desc": "Table, kitchen or other household articles and",
+   "world_value_kusd": 22248.29,
+   "world_qty": 1666750.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 5802.03,
+     "qty": 324239.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 3879.24,
+     "qty": 494994.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 1419.19,
+     "qty": 71627.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1205.1,
+     "qty": 67949.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 1076.65,
+     "qty": 59378.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 1023.56,
+     "qty": 37922.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 933.95,
+     "qty": 66109.0
+    },
+    {
+     "partner": "Malaysia",
+     "value_kusd": 680.5,
+     "qty": 73586.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 593.5,
+     "qty": 24492.0
+    },
+    {
+     "partner": "Turkey",
+     "value_kusd": 421.42,
+     "qty": 46805.0
+    },
+    {
+     "partner": "China",
+     "value_kusd": 318.87,
+     "qty": 15577.0
+    },
+    {
+     "partner": "Qatar",
+     "value_kusd": 291.57,
+     "qty": 8183.0
+    }
+   ],
+   "n_partners": 134
+  },
+  "2024": {
+   "desc": "Table, kitchen or other household articles and",
+   "world_value_kusd": 19620.39,
+   "world_qty": 1387350.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 5244.49,
+     "qty": 259120.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 3341.23,
+     "qty": 410561.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 1138.63,
+     "qty": 53929.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1017.11,
+     "qty": 55172.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 941.12,
+     "qty": 38561.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 788.47,
+     "qty": 48784.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 713.69,
+     "qty": 43302.0
+    },
+    {
+     "partner": "Malaysia",
+     "value_kusd": 693.89,
+     "qty": 76211.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 507.78,
+     "qty": 22239.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 419.13,
+     "qty": 15898.0
+    },
+    {
+     "partner": "Turkey",
+     "value_kusd": 298.44,
+     "qty": 38973.0
+    },
+    {
+     "partner": "Algeria",
+     "value_kusd": 267.7,
+     "qty": 25934.0
+    }
+   ],
+   "n_partners": 128
+  }
+ },
+ "392690": {
+  "2025": {
+   "desc": "Other articles of plastics, nes",
+   "world_value_kusd": 1066332.9,
+   "world_qty": 328793000.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 378778.92,
+     "qty": 134181000.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 58361.77,
+     "qty": 23096100.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 51763.64,
+     "qty": 19812000.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 50767.52,
+     "qty": 10826600.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 40160.69,
+     "qty": 4710380.0
+    },
+    {
+     "partner": "Brazil",
+     "value_kusd": 39187.4,
+     "qty": 23420500.0
+    },
+    {
+     "partner": "Japan",
+     "value_kusd": 23300.83,
+     "qty": 4440150.0
+    },
+    {
+     "partner": "Russian Federation",
+     "value_kusd": 20261.79,
+     "qty": 1104580.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 18853.13,
+     "qty": 6593670.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 18682.33,
+     "qty": 7920900.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 16681.46,
+     "qty": 2658720.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 15663.61,
+     "qty": 8165350.0
+    }
+   ],
+   "n_partners": 196
+  },
+  "2024": {
+   "desc": "Other articles of plastics, nes",
+   "world_value_kusd": 1008986.35,
+   "world_qty": 331448000.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 416323.63,
+     "qty": 169188000.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 51847.35,
+     "qty": 18790100.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 44635.83,
+     "qty": 16882100.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 38248.72,
+     "qty": 8452990.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 35161.64,
+     "qty": 3362370.0
+    },
+    {
+     "partner": "Brazil",
+     "value_kusd": 34236.16,
+     "qty": 20022500.0
+    },
+    {
+     "partner": "Japan",
+     "value_kusd": 21970.65,
+     "qty": 3998920.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 18658.38,
+     "qty": 7853800.0
+    },
+    {
+     "partner": "Bangladesh",
+     "value_kusd": 14398.57,
+     "qty": 1048930.0
+    },
+    {
+     "partner": "Russian Federation",
+     "value_kusd": 14335.94,
+     "qty": 1178380.0
+    },
+    {
+     "partner": "Thailand",
+     "value_kusd": 14096.09,
+     "qty": 4432670.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 13899.89,
+     "qty": 2489490.0
+    }
+   ],
+   "n_partners": 199
+  }
+ },
+ "960329": {
+  "2025": {
+   "desc": "Shaving, hair, nail, eyelash and oth toilet bru",
+   "world_value_kusd": 2377.03,
+   "world_qty": 103732000.0,
+   "qty_unit": "Item",
+   "top_partners": [
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 416.39,
+     "qty": 9217190.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 283.0,
+     "qty": 4962450.0
+    },
+    {
+     "partner": "Philippines",
+     "value_kusd": 178.57,
+     "qty": 14001300.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 165.98,
+     "qty": 9691320.0
+    },
+    {
+     "partner": "Portugal",
+     "value_kusd": 148.86,
+     "qty": 7400560.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 131.95,
+     "qty": 4868620.0
+    },
+    {
+     "partner": "Peru",
+     "value_kusd": 96.64,
+     "qty": 3608010.0
+    },
+    {
+     "partner": "Guatemala",
+     "value_kusd": 94.78,
+     "qty": 10598500.0
+    },
+    {
+     "partner": "Turkey",
+     "value_kusd": 64.52,
+     "qty": 3798990.0
+    },
+    {
+     "partner": "Russian Federation",
+     "value_kusd": 59.89,
+     "qty": 3755460.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 50.88,
+     "qty": 270405.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 50.77,
+     "qty": 2952640.0
+    }
+   ],
+   "n_partners": 100
+  },
+  "2024": {
+   "desc": "Shaving, hair, nail, eyelash and oth toilet bru",
+   "world_value_kusd": 2141.82,
+   "world_qty": 91552300.0,
+   "qty_unit": "Item",
+   "top_partners": [
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 411.79,
+     "qty": 9790470.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 259.71,
+     "qty": 1662560.0
+    },
+    {
+     "partner": "Philippines",
+     "value_kusd": 162.81,
+     "qty": 13163900.0
+    },
+    {
+     "partner": "Portugal",
+     "value_kusd": 155.79,
+     "qty": 7913040.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 154.38,
+     "qty": 6983300.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 96.96,
+     "qty": 6269040.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 87.28,
+     "qty": 6647180.0
+    },
+    {
+     "partner": "Turkey",
+     "value_kusd": 81.12,
+     "qty": 3912050.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 74.44,
+     "qty": 3247330.0
+    },
+    {
+     "partner": "Russian Federation",
+     "value_kusd": 46.94,
+     "qty": 3343090.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 35.85,
+     "qty": 1820920.0
+    },
+    {
+     "partner": "Yemen",
+     "value_kusd": 33.06,
+     "qty": 974300.0
+    }
+   ],
+   "n_partners": 92
+  }
+ },
+ "460219": {
+  "2025": {
+   "error": "bad table",
+   "cols": [
+    0,
+    1
+   ]
+  },
+  "2024": {
+   "error": "bad table",
+   "cols": [
+    0,
+    1
+   ]
+  }
+ },
+ "140490": {
+  "2025": {
+   "desc": "Vegetable products, nes",
+   "world_value_kusd": 33135.59,
+   "world_qty": 28269200.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Spain",
+     "value_kusd": 2749.2,
+     "qty": 1091160.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 2506.34,
+     "qty": 3456010.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 2318.84,
+     "qty": 1006330.0
+    },
+    {
+     "partner": "Sri Lanka",
+     "value_kusd": 2244.58,
+     "qty": 831999.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 2175.8,
+     "qty": 5050410.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 1957.61,
+     "qty": 719826.0
+    },
+    {
+     "partner": "Bhutan",
+     "value_kusd": 1950.27,
+     "qty": 649047.0
+    },
+    {
+     "partner": "Turkey",
+     "value_kusd": 1632.22,
+     "qty": 1096260.0
+    },
+    {
+     "partner": "China",
+     "value_kusd": 1480.9,
+     "qty": 1013610.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 1252.81,
+     "qty": 677480.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 1237.61,
+     "qty": 594476.0
+    },
+    {
+     "partner": "Somalia",
+     "value_kusd": 1009.81,
+     "qty": 758470.0
+    }
+   ],
+   "n_partners": 120
+  },
+  "2024": {
+   "desc": "Vegetable products, nes",
+   "world_value_kusd": 30638.45,
+   "world_qty": 25682200.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Sri Lanka",
+     "value_kusd": 3205.83,
+     "qty": 1160960.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 3132.49,
+     "qty": 7125470.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 3110.01,
+     "qty": 1032330.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 2633.06,
+     "qty": 2601310.0
+    },
+    {
+     "partner": "Bhutan",
+     "value_kusd": 1990.95,
+     "qty": 559932.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 1508.41,
+     "qty": 517427.0
+    },
+    {
+     "partner": "China",
+     "value_kusd": 1428.97,
+     "qty": 828099.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 1249.91,
+     "qty": 1360860.0
+    },
+    {
+     "partner": "Turkey",
+     "value_kusd": 1150.47,
+     "qty": 894141.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 1139.31,
+     "qty": 762842.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 1050.3,
+     "qty": 704527.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 977.42,
+     "qty": 553037.0
+    }
+   ],
+   "n_partners": 112
+  }
+ },
+ "560900": {
+  "2025": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_value_kusd": 18121.66,
+   "world_qty": 4092880.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 5511.31,
+     "qty": 871955.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 2126.66,
+     "qty": 191163.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1423.81,
+     "qty": 383152.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 913.89,
+     "qty": 145489.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 902.7,
+     "qty": 100927.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 765.57,
+     "qty": 113464.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 756.48,
+     "qty": 161882.0
+    },
+    {
+     "partner": "Panama",
+     "value_kusd": 567.91,
+     "qty": 39436.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 470.76,
+     "qty": 1268780.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 399.3,
+     "qty": 68717.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 390.6,
+     "qty": 38912.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 367.26,
+     "qty": 47467.0
+    }
+   ],
+   "n_partners": 97
+  },
+  "2024": {
+   "desc": "Articles of yarn, strip, etc, twine, cordage, r",
+   "world_value_kusd": 19693.55,
+   "world_qty": 4422890.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 5572.1,
+     "qty": 866839.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 2487.39,
+     "qty": 236347.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1311.28,
+     "qty": 455030.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 998.98,
+     "qty": 196396.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 889.68,
+     "qty": 125596.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 848.69,
+     "qty": 194512.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 744.06,
+     "qty": 95684.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 564.46,
+     "qty": 63438.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 546.33,
+     "qty": 49348.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 539.77,
+     "qty": 102917.0
+    },
+    {
+     "partner": "Chile",
+     "value_kusd": 498.27,
+     "qty": 218178.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 375.89,
+     "qty": 921364.0
+    }
+   ],
+   "n_partners": 111
+  }
+ },
+ "630260": {
+  "2025": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_value_kusd": 1154848.36,
+   "world_qty": 203348000.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 697733.47,
+     "qty": 119323000.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 55146.59,
+     "qty": 8925190.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 40365.08,
+     "qty": 7446510.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 32299.18,
+     "qty": 6948180.0
+    },
+    {
+     "partner": "Japan",
+     "value_kusd": 27620.75,
+     "qty": 3868600.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 25252.64,
+     "qty": 3994320.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 23643.69,
+     "qty": 4632600.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 21858.28,
+     "qty": 4255460.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 21271.93,
+     "qty": 3336560.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 20074.59,
+     "qty": 4475180.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 19636.03,
+     "qty": 4102800.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 18687.44,
+     "qty": 3725190.0
+    }
+   ],
+   "n_partners": 140
+  },
+  "2024": {
+   "desc": "Toilet linen and kitchen linen, of terry fabric",
+   "world_value_kusd": 1151475.73,
+   "world_qty": 201385000.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 709201.32,
+     "qty": 120270000.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 57408.14,
+     "qty": 9196910.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 47059.24,
+     "qty": 8432920.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 28654.19,
+     "qty": 6618560.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 28298.5,
+     "qty": 4358590.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 27202.94,
+     "qty": 4472480.0
+    },
+    {
+     "partner": "Japan",
+     "value_kusd": 27127.48,
+     "qty": 3848480.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 23910.04,
+     "qty": 4836430.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 20836.75,
+     "qty": 4164870.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 19817.02,
+     "qty": 3759900.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 19012.65,
+     "qty": 4213040.0
+    },
+    {
+     "partner": "New Zealand",
+     "value_kusd": 12387.11,
+     "qty": 2100100.0
+    }
+   ],
+   "n_partners": 138
+  }
+ },
+ "630293": {
+  "2025": {
+   "desc": "Toilet linen and kitchen linen of man-made fibr",
+   "world_value_kusd": 2607.56,
+   "world_qty": 463566.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 750.6,
+     "qty": 92137.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 695.78,
+     "qty": 135048.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 287.85,
+     "qty": 51364.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 124.71,
+     "qty": 25001.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 116.48,
+     "qty": 20363.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 95.3,
+     "qty": 24370.0
+    },
+    {
+     "partner": "Panama",
+     "value_kusd": 70.43,
+     "qty": 25394.0
+    },
+    {
+     "partner": "Dominican Republic",
+     "value_kusd": 65.62,
+     "qty": 17620.0
+    },
+    {
+     "partner": "Portugal",
+     "value_kusd": 63.29,
+     "qty": 11342.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 61.98,
+     "qty": 17823.0
+    },
+    {
+     "partner": "Qatar",
+     "value_kusd": 34.14,
+     "qty": 8162.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 28.61,
+     "qty": 1951.0
+    }
+   ],
+   "n_partners": 38
+  },
+  "2024": {
+   "desc": "Toilet linen and kitchen linen of man-made fibr",
+   "world_value_kusd": 1268.52,
+   "world_qty": 232412.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Netherlands",
+     "value_kusd": 313.42,
+     "qty": 60000.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 242.99,
+     "qty": 27128.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 184.98,
+     "qty": 44230.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 135.85,
+     "qty": 47277.0
+    },
+    {
+     "partner": "Malaysia",
+     "value_kusd": 78.75,
+     "qty": 11575.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 66.62,
+     "qty": 12859.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 36.36,
+     "qty": 2345.0
+    },
+    {
+     "partner": "Qatar",
+     "value_kusd": 31.18,
+     "qty": 7440.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 29.89,
+     "qty": 4828.0
+    },
+    {
+     "partner": "Norway",
+     "value_kusd": 29.84,
+     "qty": 2040.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 24.46,
+     "qty": 1678.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 21.04,
+     "qty": 3767.0
+    }
+   ],
+   "n_partners": 37
+  }
+ },
+ "630291": {
+  "2025": {
+   "desc": "Toilet linen and kitchen linen of cotton, nes",
+   "world_value_kusd": 138616.65,
+   "world_qty": 18270700.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 54264.08,
+     "qty": 6975370.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 8067.88,
+     "qty": 961420.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 7791.59,
+     "qty": 928027.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 7762.59,
+     "qty": 859425.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 7105.61,
+     "qty": 940985.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 5106.31,
+     "qty": 848258.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 4418.19,
+     "qty": 613572.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 4165.12,
+     "qty": 704504.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 4022.82,
+     "qty": 427977.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 3565.55,
+     "qty": 421529.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 3387.9,
+     "qty": 380419.0
+    },
+    {
+     "partner": "Denmark",
+     "value_kusd": 3000.56,
+     "qty": 361012.0
+    }
+   ],
+   "n_partners": 115
+  },
+  "2024": {
+   "desc": "Toilet linen and kitchen linen of cotton, nes",
+   "world_value_kusd": 87481.52,
+   "world_qty": 11140200.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 40154.48,
+     "qty": 4728190.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 5554.59,
+     "qty": 633101.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 4208.93,
+     "qty": 584191.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 3651.65,
+     "qty": 436618.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 3407.52,
+     "qty": 408995.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 3329.0,
+     "qty": 595028.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 2784.5,
+     "qty": 454844.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 2665.7,
+     "qty": 368476.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 2318.88,
+     "qty": 282992.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 1516.08,
+     "qty": 206780.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 1478.9,
+     "qty": 177004.0
+    },
+    {
+     "partner": "Denmark",
+     "value_kusd": 1470.93,
+     "qty": 147876.0
+    }
+   ],
+   "n_partners": 97
+  }
+ },
+ "630221": {
+  "2025": {
+   "desc": "Printed bed-linen of cotton (excl. knitted or c",
+   "world_value_kusd": 111262.53,
+   "world_qty": 11267500.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 93257.9,
+     "qty": 9313800.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 3756.86,
+     "qty": 414965.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 1772.57,
+     "qty": 214061.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 1500.23,
+     "qty": 146086.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 1173.63,
+     "qty": 145381.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 928.89,
+     "qty": 84546.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 924.57,
+     "qty": 134243.0
+    },
+    {
+     "partner": "Denmark",
+     "value_kusd": 837.03,
+     "qty": 75366.0
+    },
+    {
+     "partner": "Norway",
+     "value_kusd": 824.56,
+     "qty": 95979.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 762.75,
+     "qty": 59614.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 511.01,
+     "qty": 55441.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 452.91,
+     "qty": 48324.0
+    }
+   ],
+   "n_partners": 64
+  },
+  "2024": {
+   "desc": "Printed bed-linen of cotton (excl. knitted or c",
+   "world_value_kusd": 107441.66,
+   "world_qty": 10682700.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 92228.39,
+     "qty": 9025230.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 2991.53,
+     "qty": 284336.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 2101.46,
+     "qty": 291813.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 1841.53,
+     "qty": 194159.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 978.1,
+     "qty": 97747.0
+    },
+    {
+     "partner": "Norway",
+     "value_kusd": 918.67,
+     "qty": 100157.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 820.94,
+     "qty": 110937.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 629.32,
+     "qty": 47225.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 561.65,
+     "qty": 48966.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 524.0,
+     "qty": 56825.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 472.03,
+     "qty": 56621.0
+    },
+    {
+     "partner": "China",
+     "value_kusd": 409.97,
+     "qty": 49069.0
+    }
+   ],
+   "n_partners": 47
+  }
+ },
+ "481810": {
+  "2025": {
+   "desc": "Toilet paper",
+   "world_value_kusd": 1163.39,
+   "world_qty": 581265.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Bhutan",
+     "value_kusd": 378.67,
+     "qty": 181563.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 352.51,
+     "qty": 202709.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 117.12,
+     "qty": 48232.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 56.4,
+     "qty": 24542.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 42.27,
+     "qty": 8392.0
+    },
+    {
+     "partner": "Sri Lanka",
+     "value_kusd": 20.48,
+     "qty": 7241.0
+    },
+    {
+     "partner": "Ghana",
+     "value_kusd": 18.17,
+     "qty": 19007.0
+    },
+    {
+     "partner": "Seychelles",
+     "value_kusd": 17.88,
+     "qty": 8700.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 16.85,
+     "qty": 7616.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 16.16,
+     "qty": 8179.0
+    },
+    {
+     "partner": "Congo, Rep.",
+     "value_kusd": 14.21,
+     "qty": 7300.0
+    },
+    {
+     "partner": "Papua New Guinea",
+     "value_kusd": 13.22,
+     "qty": 6779.0
+    }
+   ],
+   "n_partners": 46
+  },
+  "2024": {
+   "desc": "Toilet paper",
+   "world_value_kusd": 1330.24,
+   "world_qty": 662182.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Bhutan",
+     "value_kusd": 324.04,
+     "qty": 150442.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 224.89,
+     "qty": 114990.0
+    },
+    {
+     "partner": "Congo, Dem. Rep.",
+     "value_kusd": 176.11,
+     "qty": 116140.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 134.23,
+     "qty": 67890.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 124.93,
+     "qty": 58126.0
+    },
+    {
+     "partner": "Tanzania",
+     "value_kusd": 98.29,
+     "qty": 58949.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 46.71,
+     "qty": 6197.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 41.73,
+     "qty": 20986.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 28.19,
+     "qty": 10452.0
+    },
+    {
+     "partner": "Gabon",
+     "value_kusd": 17.31,
+     "qty": 6399.0
+    },
+    {
+     "partner": "Rwanda",
+     "value_kusd": 13.63,
+     "qty": 8548.0
+    },
+    {
+     "partner": "South Sudan",
+     "value_kusd": 12.09,
+     "qty": 4995.0
+    }
+   ],
+   "n_partners": 48
+  }
+ },
+ "481820": {
+  "2025": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_value_kusd": 1628.86,
+   "world_qty": 550099.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Cayman Islands",
+     "value_kusd": 392.38,
+     "qty": 23039.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 159.89,
+     "qty": 71887.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 151.0,
+     "qty": 42410.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 116.0,
+     "qty": 45913.0
+    },
+    {
+     "partner": "Nigeria",
+     "value_kusd": 112.74,
+     "qty": 33021.0
+    },
+    {
+     "partner": "Malaysia",
+     "value_kusd": 83.96,
+     "qty": 54886.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 76.84,
+     "qty": 33637.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 75.53,
+     "qty": 47026.0
+    },
+    {
+     "partner": "Thailand",
+     "value_kusd": 58.55,
+     "qty": 27504.0
+    },
+    {
+     "partner": "Bhutan",
+     "value_kusd": 57.98,
+     "qty": 15234.0
+    },
+    {
+     "partner": "Sri Lanka",
+     "value_kusd": 48.28,
+     "qty": 10298.0
+    },
+    {
+     "partner": "Oman",
+     "value_kusd": 43.3,
+     "qty": 15252.0
+    }
+   ],
+   "n_partners": 73
+  },
+  "2024": {
+   "desc": "Handkerchiefs and cleansing or facial tissues o",
+   "world_value_kusd": 1161.34,
+   "world_qty": 356242.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Cayman Islands",
+     "value_kusd": 206.51,
+     "qty": 8267.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 168.76,
+     "qty": 74219.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 95.37,
+     "qty": 30941.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 92.27,
+     "qty": 27071.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 65.38,
+     "qty": 30820.0
+    },
+    {
+     "partner": "Thailand",
+     "value_kusd": 57.44,
+     "qty": 28483.0
+    },
+    {
+     "partner": "Bhutan",
+     "value_kusd": 54.48,
+     "qty": 16027.0
+    },
+    {
+     "partner": "Oman",
+     "value_kusd": 49.92,
+     "qty": 16958.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 46.8,
+     "qty": 4767.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 45.54,
+     "qty": 17653.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 44.15,
+     "qty": 12069.0
+    },
+    {
+     "partner": "Mauritius",
+     "value_kusd": 27.7,
+     "qty": 15992.0
+    }
+   ],
+   "n_partners": 71
+  }
+ },
+ "481830": {
+  "2025": {
+   "desc": "Tablecloths and serviettes of paper",
+   "world_value_kusd": 1391.85,
+   "world_qty": 724957.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 423.25,
+     "qty": 297258.0
+    },
+    {
+     "partner": "Ireland",
+     "value_kusd": 374.17,
+     "qty": 144032.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 353.68,
+     "qty": 190192.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 59.56,
+     "qty": 20097.0
+    },
+    {
+     "partner": "Bhutan",
+     "value_kusd": 59.22,
+     "qty": 18375.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 48.63,
+     "qty": 20536.0
+    },
+    {
+     "partner": "Norway",
+     "value_kusd": 19.82,
+     "qty": 10568.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 12.24,
+     "qty": 3305.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 9.58,
+     "qty": 5240.0
+    },
+    {
+     "partner": "Cura\u00e7ao",
+     "value_kusd": 4.32,
+     "qty": 2768.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 4.11,
+     "qty": 742.0
+    },
+    {
+     "partner": "Mauritania",
+     "value_kusd": 4.04,
+     "qty": 2025.0
+    }
+   ],
+   "n_partners": 30
+  },
+  "2024": {
+   "desc": "Tablecloths and serviettes of paper",
+   "world_value_kusd": 1514.27,
+   "world_qty": 821311.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 488.4,
+     "qty": 361863.0
+    },
+    {
+     "partner": "Ireland",
+     "value_kusd": 324.53,
+     "qty": 129901.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 295.81,
+     "qty": 126594.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 159.98,
+     "qty": 92205.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 55.94,
+     "qty": 28070.0
+    },
+    {
+     "partner": "Bhutan",
+     "value_kusd": 42.56,
+     "qty": 30704.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 26.16,
+     "qty": 12491.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 25.59,
+     "qty": 580.0
+    },
+    {
+     "partner": "Kuwait",
+     "value_kusd": 23.85,
+     "qty": 12660.0
+    },
+    {
+     "partner": "Congo, Dem. Rep.",
+     "value_kusd": 20.74,
+     "qty": 11755.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 18.44,
+     "qty": 3961.0
+    },
+    {
+     "partner": "Indonesia",
+     "value_kusd": 8.57,
+     "qty": 2181.0
+    }
+   ],
+   "n_partners": 31
+  }
+ },
+ "481890": {
+  "2025": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_value_kusd": 7929.24,
+   "world_qty": 6326700.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Sri Lanka",
+     "value_kusd": 4146.22,
+     "qty": 3659610.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1388.92,
+     "qty": 1115920.0
+    },
+    {
+     "partner": "Somalia",
+     "value_kusd": 304.56,
+     "qty": 270023.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 287.75,
+     "qty": 141612.0
+    },
+    {
+     "partner": "Kenya",
+     "value_kusd": 230.87,
+     "qty": 202213.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 228.31,
+     "qty": 97044.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 203.94,
+     "qty": 164273.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 175.25,
+     "qty": 110820.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 116.56,
+     "qty": 79542.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 116.38,
+     "qty": 98833.0
+    },
+    {
+     "partner": "Ireland",
+     "value_kusd": 105.89,
+     "qty": 45474.0
+    },
+    {
+     "partner": "Malaysia",
+     "value_kusd": 103.2,
+     "qty": 10158.0
+    }
+   ],
+   "n_partners": 79
+  },
+  "2024": {
+   "desc": "Household, sanitary or hospital articles of pap",
+   "world_value_kusd": 7639.74,
+   "world_qty": 5324160.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Sri Lanka",
+     "value_kusd": 3138.99,
+     "qty": 2649490.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1325.75,
+     "qty": 1054660.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 406.3,
+     "qty": 130137.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 399.77,
+     "qty": 182228.0
+    },
+    {
+     "partner": "Somalia",
+     "value_kusd": 368.13,
+     "qty": 285528.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 239.78,
+     "qty": 95342.0
+    },
+    {
+     "partner": "Kenya",
+     "value_kusd": 212.58,
+     "qty": 119535.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 205.11,
+     "qty": 157801.0
+    },
+    {
+     "partner": "Maldives",
+     "value_kusd": 123.33,
+     "qty": 61642.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 111.43,
+     "qty": 26541.0
+    },
+    {
+     "partner": "Ireland",
+     "value_kusd": 109.61,
+     "qty": 51058.0
+    },
+    {
+     "partner": "Malaysia",
+     "value_kusd": 108.35,
+     "qty": 6596.0
+    }
+   ],
+   "n_partners": 92
+  }
+ },
+ "560121": {
+  "2025": {
+   "desc": "Cotton wadding and articles thereof",
+   "world_value_kusd": 85913.81,
+   "world_qty": 26067900.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 21505.81,
+     "qty": 3415530.0
+    },
+    {
+     "partner": "Belgium",
+     "value_kusd": 11429.58,
+     "qty": 5750240.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 8264.2,
+     "qty": 1533780.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 8174.61,
+     "qty": 3145080.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 5598.02,
+     "qty": 2829000.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 4584.31,
+     "qty": 682591.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 4461.72,
+     "qty": 2264650.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 3406.27,
+     "qty": 1695300.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 2565.67,
+     "qty": 381792.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 1799.28,
+     "qty": 233369.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 1574.85,
+     "qty": 342932.0
+    },
+    {
+     "partner": "Latvia",
+     "value_kusd": 1482.15,
+     "qty": 761600.0
+    }
+   ],
+   "n_partners": 108
+  },
+  "2024": {
+   "desc": "Cotton wadding and articles thereof",
+   "world_value_kusd": 86763.63,
+   "world_qty": 26029900.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 21508.14,
+     "qty": 3330960.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 10251.45,
+     "qty": 4800420.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 8347.85,
+     "qty": 1573810.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 7044.66,
+     "qty": 2467490.0
+    },
+    {
+     "partner": "Belgium",
+     "value_kusd": 6636.51,
+     "qty": 3132140.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 6257.59,
+     "qty": 2800420.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 4962.68,
+     "qty": 2299160.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 4661.36,
+     "qty": 690290.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 2455.06,
+     "qty": 340715.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 1978.23,
+     "qty": 627259.0
+    },
+    {
+     "partner": "Greece",
+     "value_kusd": 1563.91,
+     "qty": 724883.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 1475.04,
+     "qty": 588770.0
+    }
+   ],
+   "n_partners": 110
+  }
+ },
+ "960810": {
+  "2025": {
+   "desc": "Ball point pens",
+   "world_value_kusd": 150075.47,
+   "world_qty": 3603700000.0,
+   "qty_unit": "Item",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 13425.08,
+     "qty": 207964000.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 9428.67,
+     "qty": 210946000.0
+    },
+    {
+     "partner": "Thailand",
+     "value_kusd": 8700.33,
+     "qty": 213038000.0
+    },
+    {
+     "partner": "Brazil",
+     "value_kusd": 7449.85,
+     "qty": 166792000.0
+    },
+    {
+     "partner": "Colombia",
+     "value_kusd": 6492.99,
+     "qty": 161293000.0
+    },
+    {
+     "partner": "Kenya",
+     "value_kusd": 5318.17,
+     "qty": 254392000.0
+    },
+    {
+     "partner": "Russian Federation",
+     "value_kusd": 4906.65,
+     "qty": 74498800.0
+    },
+    {
+     "partner": "Tanzania",
+     "value_kusd": 4859.5,
+     "qty": 253696000.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 4727.7,
+     "qty": 120043000.0
+    },
+    {
+     "partner": "Algeria",
+     "value_kusd": 4612.36,
+     "qty": 86456800.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 4143.41,
+     "qty": 84147000.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 4098.4,
+     "qty": 59763000.0
+    }
+   ],
+   "n_partners": 172
+  },
+  "2024": {
+   "desc": "Ball point pens",
+   "world_value_kusd": 165150.68,
+   "world_qty": 3667020000.0,
+   "qty_unit": "Item",
+   "top_partners": [
+    {
+     "partner": "France",
+     "value_kusd": 14955.66,
+     "qty": 15372700.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 13752.49,
+     "qty": 221791000.0
+    },
+    {
+     "partner": "Brazil",
+     "value_kusd": 10281.81,
+     "qty": 231103000.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 10006.5,
+     "qty": 257693000.0
+    },
+    {
+     "partner": "Thailand",
+     "value_kusd": 7285.83,
+     "qty": 184727000.0
+    },
+    {
+     "partner": "Algeria",
+     "value_kusd": 6437.11,
+     "qty": 120318000.0
+    },
+    {
+     "partner": "Colombia",
+     "value_kusd": 6323.24,
+     "qty": 159401000.0
+    },
+    {
+     "partner": "Russian Federation",
+     "value_kusd": 5707.62,
+     "qty": 90165200.0
+    },
+    {
+     "partner": "Mexico",
+     "value_kusd": 4449.76,
+     "qty": 112960000.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 4284.13,
+     "qty": 86934300.0
+    },
+    {
+     "partner": "Kenya",
+     "value_kusd": 4222.07,
+     "qty": 205318000.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 4137.68,
+     "qty": 41364200.0
+    }
+   ],
+   "n_partners": 178
+  }
+ },
+ "491000": {
+  "2025": {
+   "desc": "Calendars of any kind, printed, including calen",
+   "world_value_kusd": 8227.49,
+   "world_qty": 768038.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 3865.85,
+     "qty": 360878.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 748.51,
+     "qty": 69874.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 732.04,
+     "qty": 68336.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 457.51,
+     "qty": 42709.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 423.11,
+     "qty": 39498.0
+    },
+    {
+     "partner": "Congo, Dem. Rep.",
+     "value_kusd": 206.12,
+     "qty": 19241.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 160.0,
+     "qty": 14936.0
+    },
+    {
+     "partner": "Greece",
+     "value_kusd": 154.58,
+     "qty": 14430.0
+    },
+    {
+     "partner": "Tanzania",
+     "value_kusd": 146.06,
+     "qty": 13635.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 115.81,
+     "qty": 10811.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 103.94,
+     "qty": 9702.0
+    },
+    {
+     "partner": "Bhutan",
+     "value_kusd": 101.32,
+     "qty": 9458.0
+    }
+   ],
+   "n_partners": 152
+  },
+  "2024": {
+   "desc": "Calendars of any kind, printed, including calen",
+   "world_value_kusd": 5876.08,
+   "world_qty": 474438.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 1414.63,
+     "qty": 114218.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 737.42,
+     "qty": 59540.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 620.14,
+     "qty": 50070.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 569.35,
+     "qty": 45969.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 351.99,
+     "qty": 28420.0
+    },
+    {
+     "partner": "Congo, Dem. Rep.",
+     "value_kusd": 231.44,
+     "qty": 18687.0
+    },
+    {
+     "partner": "Tanzania",
+     "value_kusd": 183.93,
+     "qty": 14850.0
+    },
+    {
+     "partner": "Greece",
+     "value_kusd": 152.06,
+     "qty": 12277.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 137.01,
+     "qty": 11062.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 117.24,
+     "qty": 9466.0
+    },
+    {
+     "partner": "Angola",
+     "value_kusd": 106.23,
+     "qty": 8577.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 103.37,
+     "qty": 8346.0
+    }
+   ],
+   "n_partners": 155
+  }
+ },
+ "120999": {
+  "2025": {
+   "desc": "Other seeds, fruit and spores, of a kind used f",
+   "world_value_kusd": 23770.69,
+   "world_qty": 5675030.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Malaysia",
+     "value_kusd": 4433.98,
+     "qty": 233085.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 4404.62,
+     "qty": 152216.0
+    },
+    {
+     "partner": "Bangladesh",
+     "value_kusd": 3732.39,
+     "qty": 4093740.0
+    },
+    {
+     "partner": "Tanzania",
+     "value_kusd": 1514.53,
+     "qty": 33712.0
+    },
+    {
+     "partner": "Thailand",
+     "value_kusd": 1402.29,
+     "qty": 29076.0
+    },
+    {
+     "partner": "Other Asia, nes",
+     "value_kusd": 1401.36,
+     "qty": 611238.0
+    },
+    {
+     "partner": "Kenya",
+     "value_kusd": 1229.39,
+     "qty": 32936.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 1113.45,
+     "qty": 15736.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 751.67,
+     "qty": 10044.0
+    },
+    {
+     "partner": "Lebanon",
+     "value_kusd": 369.2,
+     "qty": 4166.0
+    },
+    {
+     "partner": "Jordan",
+     "value_kusd": 334.91,
+     "qty": 5473.0
+    },
+    {
+     "partner": "Uganda",
+     "value_kusd": 294.44,
+     "qty": 7327.0
+    }
+   ],
+   "n_partners": 84
+  },
+  "2024": {
+   "desc": "Other seeds, fruit and spores, of a kind used f",
+   "world_value_kusd": 20769.06,
+   "world_qty": 5016620.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 5051.22,
+     "qty": 388209.0
+    },
+    {
+     "partner": "Malaysia",
+     "value_kusd": 3317.44,
+     "qty": 204552.0
+    },
+    {
+     "partner": "Bangladesh",
+     "value_kusd": 2089.28,
+     "qty": 3066320.0
+    },
+    {
+     "partner": "Kenya",
+     "value_kusd": 1419.42,
+     "qty": 37932.0
+    },
+    {
+     "partner": "Tanzania",
+     "value_kusd": 1004.62,
+     "qty": 18721.0
+    },
+    {
+     "partner": "Thailand",
+     "value_kusd": 902.78,
+     "qty": 39806.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 885.14,
+     "qty": 12850.0
+    },
+    {
+     "partner": "Other Asia, nes",
+     "value_kusd": 692.96,
+     "qty": 706258.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 441.17,
+     "qty": 135680.0
+    },
+    {
+     "partner": "Jordan",
+     "value_kusd": 415.75,
+     "qty": 16415.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 398.0,
+     "qty": 859.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 391.4,
+     "qty": 7745.0
+    }
+   ],
+   "n_partners": 75
+  }
+ },
+ "441990": {
+  "2025": {
+   "error": "bad table",
+   "cols": [
+    0,
+    1
+   ]
+  },
+  "2024": {
+   "error": "bad table",
+   "cols": [
+    0,
+    1
+   ]
+  }
+ },
+ "961700": {
+  "2025": {
+   "desc": "Vacuum flasks/vacuum vessels complete w/cases;",
+   "world_value_kusd": 7421.62,
+   "world_qty": 1413860.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 1180.81,
+     "qty": 239003.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1036.94,
+     "qty": 198125.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 735.37,
+     "qty": 96699.0
+    },
+    {
+     "partner": "Kuwait",
+     "value_kusd": 629.12,
+     "qty": 189504.0
+    },
+    {
+     "partner": "Argentina",
+     "value_kusd": 383.0,
+     "qty": 49119.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 295.56,
+     "qty": 16137.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 273.71,
+     "qty": 19403.0
+    },
+    {
+     "partner": "Sudan",
+     "value_kusd": 260.67,
+     "qty": 72068.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 252.92,
+     "qty": 80063.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 220.58,
+     "qty": 36315.0
+    },
+    {
+     "partner": "China",
+     "value_kusd": 189.13,
+     "qty": 55463.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 161.95,
+     "qty": 28647.0
+    }
+   ],
+   "n_partners": 119
+  },
+  "2024": {
+   "desc": "Vacuum flasks/vacuum vessels complete w/cases;",
+   "world_value_kusd": 8007.73,
+   "world_qty": 1456840.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1298.55,
+     "qty": 225647.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 853.28,
+     "qty": 203793.0
+    },
+    {
+     "partner": "United States",
+     "value_kusd": 751.65,
+     "qty": 119186.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 727.42,
+     "qty": 169235.0
+    },
+    {
+     "partner": "Kuwait",
+     "value_kusd": 605.29,
+     "qty": 149336.0
+    },
+    {
+     "partner": "Bangladesh",
+     "value_kusd": 306.43,
+     "qty": 13728.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 280.71,
+     "qty": 5241.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 270.21,
+     "qty": 86325.0
+    },
+    {
+     "partner": "China",
+     "value_kusd": 243.44,
+     "qty": 72077.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 225.29,
+     "qty": 18764.0
+    },
+    {
+     "partner": "Qatar",
+     "value_kusd": 222.74,
+     "qty": 27490.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 218.56,
+     "qty": 21681.0
+    }
+   ],
+   "n_partners": 110
+  }
+ },
+ "732393": {
+  "2025": {
+   "desc": "Table, kitchen or oth household art&parts there",
+   "world_value_kusd": 426536.23,
+   "world_qty": 29949800.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 105013.31,
+     "qty": 7373660.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 40063.96,
+     "qty": 2813150.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 34958.25,
+     "qty": 2454640.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 19690.71,
+     "qty": 1382610.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 15676.22,
+     "qty": 1100730.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 12319.48,
+     "qty": 865030.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 11466.25,
+     "qty": 805119.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 11225.27,
+     "qty": 788198.0
+    },
+    {
+     "partner": "Nigeria",
+     "value_kusd": 9642.15,
+     "qty": 677037.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 9215.18,
+     "qty": 647057.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 8802.92,
+     "qty": 618109.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 7112.37,
+     "qty": 499405.0
+    }
+   ],
+   "n_partners": 168
+  },
+  "2024": {
+   "desc": "Table, kitchen or oth household art&parts there",
+   "world_value_kusd": 406959.88,
+   "world_qty": 28797600.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 110506.6,
+     "qty": 7819750.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 35612.93,
+     "qty": 2520070.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 28707.84,
+     "qty": 2031450.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 18347.98,
+     "qty": 1298350.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 16316.91,
+     "qty": 1154630.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 12725.79,
+     "qty": 900512.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 11626.88,
+     "qty": 822750.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 10534.86,
+     "qty": 745476.0
+    },
+    {
+     "partner": "Nigeria",
+     "value_kusd": 9127.6,
+     "qty": 645894.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 8441.56,
+     "qty": 597348.0
+    },
+    {
+     "partner": "Senegal",
+     "value_kusd": 8288.04,
+     "qty": 586484.0
+    },
+    {
+     "partner": "Nepal",
+     "value_kusd": 7282.46,
+     "qty": 515327.0
+    }
+   ],
+   "n_partners": 158
+  }
+ },
+ "460211": {
+  "2025": {
+   "error": "bad table",
+   "cols": [
+    0,
+    1
+   ]
+  },
+  "2024": {
+   "error": "bad table",
+   "cols": [
+    0,
+    1
+   ]
+  }
+ },
+ "630419": {
+  "2025": {
+   "desc": "Bedspreads (excl. knitted or crocheted)",
+   "world_value_kusd": 820138.99,
+   "world_qty": 79233600.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 535854.78,
+     "qty": 51768900.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 33832.33,
+     "qty": 3268540.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 29877.33,
+     "qty": 2886450.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 25606.81,
+     "qty": 2473870.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 22796.32,
+     "qty": 2202350.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 16969.12,
+     "qty": 1639390.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 15676.22,
+     "qty": 1514480.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 15286.52,
+     "qty": 1476830.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 11543.8,
+     "qty": 1115250.0
+    },
+    {
+     "partner": "New Zealand",
+     "value_kusd": 10265.7,
+     "qty": 991769.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 9977.19,
+     "qty": 963896.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 9922.68,
+     "qty": 958630.0
+    }
+   ],
+   "n_partners": 158
+  },
+  "2024": {
+   "desc": "Bedspreads (excl. knitted or crocheted)",
+   "world_value_kusd": 916629.84,
+   "world_qty": 81899600.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 611652.38,
+     "qty": 54650300.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 45592.94,
+     "qty": 4073670.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 38079.79,
+     "qty": 3402380.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 29422.53,
+     "qty": 2628860.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 19009.75,
+     "qty": 1698490.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 18870.2,
+     "qty": 1686030.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 15939.03,
+     "qty": 1424130.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 12540.92,
+     "qty": 1120510.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 11273.29,
+     "qty": 1007250.0
+    },
+    {
+     "partner": "Norway",
+     "value_kusd": 8309.17,
+     "qty": 742413.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 8075.34,
+     "qty": 721521.0
+    },
+    {
+     "partner": "New Zealand",
+     "value_kusd": 7975.46,
+     "qty": 712596.0
+    }
+   ],
+   "n_partners": 151
+  }
+ },
+ "4602": {
+  "2025": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_value_kusd": 25257.57,
+   "world_qty": 6773810.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 8547.88,
+     "qty": 2198640.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 3686.56,
+     "qty": 914973.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 1936.3,
+     "qty": 686313.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 1819.35,
+     "qty": 967390.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 1417.99,
+     "qty": 340379.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 1131.16,
+     "qty": 228403.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 993.16,
+     "qty": 241950.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 631.17,
+     "qty": 81280.0
+    },
+    {
+     "partner": "Belgium",
+     "value_kusd": 606.86,
+     "qty": 146275.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 490.55,
+     "qty": 134280.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 451.32,
+     "qty": 95364.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 373.73,
+     "qty": 87349.0
+    }
+   ],
+   "n_partners": 96
+  },
+  "2024": {
+   "desc": "Basketwork, wickerwork and other articles, made directly to shape from plaiting materials or made up from goods of heading no. 4601; articles of loofah",
+   "world_value_kusd": 29304.32,
+   "world_qty": 8835510.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 11904.43,
+     "qty": 3526650.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 2899.13,
+     "qty": 858195.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 2227.3,
+     "qty": 1176660.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 2070.27,
+     "qty": 962163.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 2005.09,
+     "qty": 547502.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 1492.97,
+     "qty": 284037.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 1287.25,
+     "qty": 194552.0
+    },
+    {
+     "partner": "Belgium",
+     "value_kusd": 728.69,
+     "qty": 173242.0
+    },
+    {
+     "partner": "Italy",
+     "value_kusd": 710.86,
+     "qty": 145389.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 652.51,
+     "qty": 202064.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 479.62,
+     "qty": 142613.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 460.47,
+     "qty": 117258.0
+    }
+   ],
+   "n_partners": 85
+  }
+ },
+ "4419": {
+  "2025": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_value_kusd": 77220.78,
+   "world_qty": 16790300.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 40452.23,
+     "qty": 8780180.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 5148.93,
+     "qty": 892235.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 5044.78,
+     "qty": 1516030.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 3284.34,
+     "qty": 617720.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 3032.99,
+     "qty": 718181.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 2562.95,
+     "qty": 468532.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 2364.73,
+     "qty": 585749.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 1631.69,
+     "qty": 470602.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 1599.94,
+     "qty": 347389.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 1117.33,
+     "qty": 166655.0
+    },
+    {
+     "partner": "Israel",
+     "value_kusd": 944.84,
+     "qty": 186954.0
+    },
+    {
+     "partner": "South Africa",
+     "value_kusd": 937.99,
+     "qty": 199216.0
+    }
+   ],
+   "n_partners": 137
+  },
+  "2024": {
+   "desc": "Tableware and kitchenware, of wood",
+   "world_value_kusd": 68051.31,
+   "world_qty": 14474600.0,
+   "qty_unit": "Kg",
+   "top_partners": [
+    {
+     "partner": "United States",
+     "value_kusd": 38231.36,
+     "qty": 7884640.0
+    },
+    {
+     "partner": "Netherlands",
+     "value_kusd": 5375.6,
+     "qty": 1612630.0
+    },
+    {
+     "partner": "United Kingdom",
+     "value_kusd": 4804.94,
+     "qty": 838564.0
+    },
+    {
+     "partner": "Canada",
+     "value_kusd": 2230.38,
+     "qty": 465059.0
+    },
+    {
+     "partner": "France",
+     "value_kusd": 1857.69,
+     "qty": 511907.0
+    },
+    {
+     "partner": "United Arab Emirates",
+     "value_kusd": 1784.3,
+     "qty": 435026.0
+    },
+    {
+     "partner": "Germany",
+     "value_kusd": 1683.39,
+     "qty": 395954.0
+    },
+    {
+     "partner": "Poland",
+     "value_kusd": 1288.96,
+     "qty": 287464.0
+    },
+    {
+     "partner": "Sweden",
+     "value_kusd": 1064.85,
+     "qty": 277072.0
+    },
+    {
+     "partner": "Australia",
+     "value_kusd": 1036.73,
+     "qty": 194760.0
+    },
+    {
+     "partner": "Spain",
+     "value_kusd": 1025.92,
+     "qty": 133592.0
+    },
+    {
+     "partner": "Saudi Arabia",
+     "value_kusd": 844.64,
+     "qty": 131806.0
+    }
+   ],
+   "n_partners": 130
+  }
+ }
+}
